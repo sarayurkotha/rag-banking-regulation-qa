@@ -1,0 +1,15 @@
+question,in_scope,expected_regulation,retrieval_hit_rate,answer_correct_rate,consistency
+What risk factors must a relevant person take into account when carrying out a risk assessment?,True,18,1.0,1.0,1.0
+Who must appoint a central contact point for electronic money issuers and payment service providers?,True,22,1.0,1.0,1.0
+How long does an authorised person have to inform the FCA before acting as a money service business?,True,23,1.0,1.0,1.0
+What must a firm's training on money laundering cover?,True,24,1.0,1.0,1.0
+When must a relevant person apply customer due diligence measures?,True,27,1.0,1.0,1.0
+What additional customer due diligence measures apply to credit institutions and financial institutions?,True,29,1.0,0.333,0.667
+What must a firm do if it is unable to apply customer due diligence measures to a customer?,True,31,1.0,1.0,1.0
+Are trustees of debt issues exempt from any customer due diligence requirements?,True,32,1.0,0.0,1.0
+Who is responsible for producing the UK's national money laundering risk assessment?,True,16,1.0,1.0,1.0
+What must a firm do before using an agent for a money service business?,True,19,1.0,0.0,1.0
+What is the maximum prison sentence for insider trading in the UK?,False,,,1.0,1.0
+What are the FCA's rules on mortgage affordability assessments?,False,,,1.0,1.0
+What is the Tier 1 capital ratio requirement under Basel III?,False,,,1.0,1.0
+What GDPR consent requirements apply to marketing emails?,False,,,1.0,1.0

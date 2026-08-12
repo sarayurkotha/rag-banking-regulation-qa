@@ -1,0 +1,1302 @@
+<Legislation xmlns="http://www.legislation.gov.uk/namespaces/legislation" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" DocumentURI="http://www.legislation.gov.uk/uksi/2017/692/made" IdURI="http://www.legislation.gov.uk/id/uksi/2017/692" NumberOfProvisions="252" xsi:schemaLocation="http://www.legislation.gov.uk/namespaces/legislation http://www.legislation.gov.uk/schema/legislation.xsd" SchemaVersion="1.0"><ukm:Metadata xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:dct="http://purl.org/dc/terms/" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:ukm="http://www.legislation.gov.uk/namespaces/metadata">
+					<dc:identifier>http://www.legislation.gov.uk/uksi/2017/692/part/2/chapter/2/made</dc:identifier><dc:title>The Money Laundering, Terrorist Financing and Transfer of Funds (Information on the Payer) Regulations 2017</dc:title><dc:language>en</dc:language><dc:publisher>King's Printer of Acts of Parliament</dc:publisher><dc:modified>2019-11-12</dc:modified><dc:subject scheme="SIheading">FINANCIAL SERVICES</dc:subject>
+					<dc:description>These Regulations replace the Money Laundering Regulations 2007 (S.I. 2007/2157) and the Transfer of Funds (Information on the Payer) Regulations 2007 (S.I. 2007/3298) with updated provisions that implement in part the Fourth Money Laundering Directive 2015/849/EU (“fourth money laundering directive”) of the European Parliament and of the Council of 20th May 2015 on the prevention of the use of the financial system for the purpose of money laundering or terrorist financing (OJ L 141, 05.06.2015, p.73) and the Funds Transfer Regulation 2015/847/EU (“funds transfer regulation”) of the European Parliament and of the Council of 20th May 2015 on information accompanying transfers of funds (OJ L 141, 05.06.2015, p.1).</dc:description>
+					<atom:link rel="self" href="http://www.legislation.gov.uk/uksi/2017/692/part/2/chapter/2/made/data.xml" type="application/xml"/><atom:link rel="http://www.legislation.gov.uk/def/navigation/resources" href="http://www.legislation.gov.uk/uksi/2017/692/resources" title="More Resources"/>
+					<atom:link rel="http://www.legislation.gov.uk/def/navigation/impacts" href="http://www.legislation.gov.uk/uksi/2017/692/impacts" title="Impact Assessments"/>
+					<atom:link rel="http://www.legislation.gov.uk/def/navigation/memorandum" href="http://www.legislation.gov.uk/uksi/2017/692/memorandum" title="Explanatory Memorandum"/><atom:link rel="http://www.legislation.gov.uk/def/navigation/memorandum/toc" href="http://www.legislation.gov.uk/uksi/2017/692/memorandum/contents" title="Explanatory Memorandum Table of Contents"/>
+					
+					<atom:link rel="http://www.legislation.gov.uk/def/navigation/act" href="http://www.legislation.gov.uk/uksi/2017/692/made" title="whole act"/><atom:link rel="http://www.legislation.gov.uk/def/navigation/introduction" href="http://www.legislation.gov.uk/uksi/2017/692/introduction/made" title="introduction"/><atom:link rel="http://www.legislation.gov.uk/def/navigation/signature" href="http://www.legislation.gov.uk/uksi/2017/692/signature/made" title="signature"/><atom:link rel="http://www.legislation.gov.uk/def/navigation/note" href="http://www.legislation.gov.uk/uksi/2017/692/note/made" title="note"/>
+					<atom:link rel="http://www.legislation.gov.uk/def/navigation/body" href="http://www.legislation.gov.uk/uksi/2017/692/body/made" title="body"/>
+					<atom:link rel="http://www.legislation.gov.uk/def/navigation/schedules" href="http://www.legislation.gov.uk/uksi/2017/692/schedules/made" title="schedules"/>
+					
+										
+					
+					
+					
+					<atom:link rel="alternate" type="application/rdf+xml" href="http://www.legislation.gov.uk/uksi/2017/692/part/2/chapter/2/made/data.rdf" title="RDF/XML"/><atom:link rel="alternate" type="application/akn+xml" href="http://www.legislation.gov.uk/uksi/2017/692/part/2/chapter/2/made/data.akn" title="AKN"/><atom:link rel="alternate" type="application/xhtml+xml" href="http://www.legislation.gov.uk/uksi/2017/692/part/2/chapter/2/made/data.xht" title="HTML snippet"/><atom:link rel="alternate" type="text/html" href="http://www.legislation.gov.uk/uksi/2017/692/part/2/chapter/2/made/data.htm" title="Website (XHTML) Default View"/><atom:link rel="alternate" type="text/csv" href="http://www.legislation.gov.uk/uksi/2017/692/part/2/chapter/2/made/data.csv" title="CSV"/><atom:link rel="alternate" type="application/pdf" href="http://www.legislation.gov.uk/uksi/2017/692/part/2/chapter/2/made/data.pdf" title="PDF"/>
+					<atom:link rel="alternate" type="application/akn+xhtml" href="http://www.legislation.gov.uk/uksi/2017/692/part/2/chapter/2/made/data.html" title="HTML5 snippet"/>
+
+					
+					<atom:link rel="http://purl.org/dc/terms/tableOfContents" hreflang="en" href="http://www.legislation.gov.uk/uksi/2017/692/contents/made" title="Table of Contents"/>
+					
+					<atom:link rel="http://purl.org/dc/terms/hasVersion" href="http://www.legislation.gov.uk/uksi/2017/692/part/2/chapter/2/2017-06-26" title="2017-06-26"/><atom:link rel="http://purl.org/dc/terms/hasVersion" href="http://www.legislation.gov.uk/uksi/2017/692/part/2/chapter/2/2018-05-25" title="2018-05-25"/><atom:link rel="http://purl.org/dc/terms/hasVersion" href="http://www.legislation.gov.uk/uksi/2017/692/part/2/chapter/2/2020-01-10" title="2020-01-10"/><atom:link rel="http://purl.org/dc/terms/hasVersion" href="http://www.legislation.gov.uk/uksi/2017/692/part/2/chapter/2/2020-12-31" title="2020-12-31"/><atom:link rel="http://purl.org/dc/terms/hasVersion" href="http://www.legislation.gov.uk/uksi/2017/692/part/2/chapter/2/2022-01-01" title="2022-01-01"/><atom:link rel="http://purl.org/dc/terms/hasVersion" href="http://www.legislation.gov.uk/uksi/2017/692/part/2/chapter/2/2022-09-01" title="2022-09-01"/><atom:link rel="http://purl.org/dc/terms/hasVersion" href="http://www.legislation.gov.uk/uksi/2017/692/part/2/chapter/2/2026-06-30" title="2026-06-30"/><atom:link rel="http://purl.org/dc/terms/hasVersion" href="http://www.legislation.gov.uk/uksi/2017/692/part/2/chapter/2" title="current"/>
+					
+					<atom:link rel="up" href="http://www.legislation.gov.uk/uksi/2017/692/part/2/made" title="Part 2"/><atom:link rel="prev" href="http://www.legislation.gov.uk/uksi/2017/692/part/2/chapter/1/made" title="Chapter; Part 2 Chapter 1"/><atom:link rel="prevInForce" href="http://www.legislation.gov.uk/uksi/2017/692/part/2/chapter/1/made" title="Chapter; Part 2 Chapter 1"/><atom:link rel="next" href="http://www.legislation.gov.uk/uksi/2017/692/part/2/chapter/3/made" title="Chapter; Part 2 Chapter 3"/><atom:link rel="nextInForce" href="http://www.legislation.gov.uk/uksi/2017/692/part/2/chapter/3/made" title="Chapter; Part 2 Chapter 3"/>
+					<ukm:SecondaryMetadata><ukm:DocumentClassification>
+<ukm:DocumentCategory Value="secondary"/>
+<ukm:DocumentMainType Value="UnitedKingdomStatutoryInstrument"/>
+<ukm:DocumentStatus Value="final"/>
+<ukm:DocumentMinorType Value="regulation"/>
+</ukm:DocumentClassification><ukm:Year Value="2017"/><ukm:Number Value="692"/><ukm:Made Date="2017-06-22" Time="09:20:00"/><ukm:Laid Date="2017-06-22" Time="16:30:00" Class="UnitedKingdomParliament"/><ukm:ComingIntoForce>
+<ukm:DateTime Date="2017-06-26"/></ukm:ComingIntoForce><ukm:ISBN Value="9780111158500"/></ukm:SecondaryMetadata>
+					
+
+                    
+									<ukm:Notes><ukm:Note IdURI="http://www.legislation.gov.uk/id/uksi/2017/692/notes"/><ukm:Alternatives><ukm:Alternative URI="http://www.legislation.gov.uk/uksi/2017/692/pdfs/uksiem_20170692_en.pdf" Date="2017-06-22" Title="UK Explanatory Memorandum" Size="77654"/></ukm:Alternatives>       
+								</ukm:Notes> 
+					<ukm:OtherDocuments><ukm:OtherDocument URI="http://www.legislation.gov.uk/uksi/2017/692/pdfs/uksiod_20170692_en.pdf" Date="2022-07-22" Title="Post Implementation Review" Size="238326"/></ukm:OtherDocuments><ukm:Alternatives><ukm:Alternative URI="http://www.legislation.gov.uk/uksi/2017/692/pdfs/uksi_20170692_en.pdf" Date="2017-06-23" Size="672981"/></ukm:Alternatives><ukm:TranspositionNotes><ukm:TranspositionNote URI="http://www.legislation.gov.uk/uksi/2017/692/pdfs/uksitn_20170692_en.pdf" Date="2017-06-22" Title="Transposition Note" Size="386097"/></ukm:TranspositionNotes>
+					<ukm:ImpactAssessments>
+									
+									<ukm:ImpactAssessment URI="http://www.legislation.gov.uk/ukia/2017/118/pdfs/ukia_20170118_en.pdf" Date="2017-07-07" Title="Money Laundering Regulations 2017" Stage="Final" Department="HM Treasury" Year="2017" Number="118" Size="216698"/>
+								</ukm:ImpactAssessments>
+					<ukm:Statistics>
+									<ukm:TotalParagraphs Value="253"/>
+									<ukm:BodyParagraphs Value="111"/>
+									<ukm:ScheduleParagraphs Value="142"/>
+									<ukm:AttachmentParagraphs Value="0"/>
+									<ukm:TotalImages Value="0"/>
+								</ukm:Statistics>
+				</ukm:Metadata><Secondary xmlns:leg="http://www.legislation.gov.uk/namespaces/legislation"><Body DocumentURI="http://www.legislation.gov.uk/uksi/2017/692/body/made" IdURI="http://www.legislation.gov.uk/id/uksi/2017/692/body" NumberOfProvisions="111"><Part DocumentURI="http://www.legislation.gov.uk/uksi/2017/692/part/2/made" IdURI="http://www.legislation.gov.uk/id/uksi/2017/692/part/2" NumberOfProvisions="19" id="part-2"><Number>PART 2</Number><Title id="p00382">Money Laundering and Terrorist Financing</Title><Chapter DocumentURI="http://www.legislation.gov.uk/uksi/2017/692/part/2/chapter/2/made" IdURI="http://www.legislation.gov.uk/id/uksi/2017/692/part/2/chapter/2" NumberOfProvisions="10" id="part-2-chapter-2">
+<Number>CHAPTER 2</Number>
+<Title id="p00611">Risk assessment and controls</Title>
+<P1group>
+<Title>Risk assessment by the Treasury and Home Office</Title>
+<P1 DocumentURI="http://www.legislation.gov.uk/uksi/2017/692/regulation/16/made" IdURI="http://www.legislation.gov.uk/id/uksi/2017/692/regulation/16" id="regulation-16">
+<Pnumber>16</Pnumber>
+<P1para>
+<P2 DocumentURI="http://www.legislation.gov.uk/uksi/2017/692/regulation/16/1/made" IdURI="http://www.legislation.gov.uk/id/uksi/2017/692/regulation/16/1" id="regulation-16-1">
+<Pnumber>1</Pnumber>
+<P2para><Text>The Treasury and the Home Office must make arrangements before 26th June 2018 for a risk assessment to be undertaken to identify, assess, understand and mitigate the risks of money laundering and terrorist financing affecting the United Kingdom (“the risk assessment”).</Text>
+</P2para>
+</P2>
+<P2 DocumentURI="http://www.legislation.gov.uk/uksi/2017/692/regulation/16/2/made" IdURI="http://www.legislation.gov.uk/id/uksi/2017/692/regulation/16/2" id="regulation-16-2">
+<Pnumber>2</Pnumber>
+<P2para>
+<Text>The risk assessment must, among other things—</Text>
+<P3 DocumentURI="http://www.legislation.gov.uk/uksi/2017/692/regulation/16/2/a/made" IdURI="http://www.legislation.gov.uk/id/uksi/2017/692/regulation/16/2/a" id="regulation-16-2-a">
+<Pnumber>a</Pnumber>
+<P3para>
+<Text>identify any areas where relevant persons should apply enhanced customer due diligence measures, and where appropriate, specify the measures to be taken;</Text>
+</P3para></P3>
+<P3 DocumentURI="http://www.legislation.gov.uk/uksi/2017/692/regulation/16/2/b/made" IdURI="http://www.legislation.gov.uk/id/uksi/2017/692/regulation/16/2/b" id="regulation-16-2-b">
+<Pnumber>b</Pnumber>
+<P3para>
+<Text>identify, where appropriate, the sectors or areas of lower and greater risk of money laundering and terrorist financing;</Text>
+</P3para></P3>
+<P3 DocumentURI="http://www.legislation.gov.uk/uksi/2017/692/regulation/16/2/c/made" IdURI="http://www.legislation.gov.uk/id/uksi/2017/692/regulation/16/2/c" id="regulation-16-2-c">
+<Pnumber>c</Pnumber>
+<P3para>
+<Text>consider whether any rules on money laundering and terrorist financing made by a supervisory authority applying in relation to the sector it supervises are appropriate in the light of the risks of money laundering and terrorist financing applying to that sector;</Text>
+</P3para></P3>
+<P3 DocumentURI="http://www.legislation.gov.uk/uksi/2017/692/regulation/16/2/d/made" IdURI="http://www.legislation.gov.uk/id/uksi/2017/692/regulation/16/2/d" id="regulation-16-2-d">
+<Pnumber>d</Pnumber>
+<P3para>
+<Text>provide the information and analysis necessary to enable it to be used for the purposes set out in paragraph <InternalLink Ref="regulation-16-3" id="i00212" IdURI="http://www.legislation.gov.uk/id/uksi/2017/692/regulation/16/3" DocumentURI="http://www.legislation.gov.uk/uksi/2017/692/regulation/16/3/made">(3)</InternalLink>.</Text>
+</P3para></P3>
+</P2para>
+</P2>
+<P2 DocumentURI="http://www.legislation.gov.uk/uksi/2017/692/regulation/16/3/made" IdURI="http://www.legislation.gov.uk/id/uksi/2017/692/regulation/16/3" id="regulation-16-3">
+<Pnumber>3</Pnumber>
+<P2para>
+<Text>The Treasury and the Home Office must ensure that the risk assessment is used to—</Text>
+<P3 DocumentURI="http://www.legislation.gov.uk/uksi/2017/692/regulation/16/3/a/made" IdURI="http://www.legislation.gov.uk/id/uksi/2017/692/regulation/16/3/a" id="regulation-16-3-a">
+<Pnumber>a</Pnumber>
+<P3para>
+<Text>consider the appropriate allocation and prioritisation of resources to counter money laundering and terrorist financing;</Text>
+</P3para></P3>
+<P3 DocumentURI="http://www.legislation.gov.uk/uksi/2017/692/regulation/16/3/b/made" IdURI="http://www.legislation.gov.uk/id/uksi/2017/692/regulation/16/3/b" id="regulation-16-3-b">
+<Pnumber>b</Pnumber>
+<P3para>
+<Text>consider whether the exclusions provided for in regulation <InternalLink Ref="regulation-15" id="i00213" IdURI="http://www.legislation.gov.uk/id/uksi/2017/692/regulation/15" DocumentURI="http://www.legislation.gov.uk/uksi/2017/692/regulation/15/made">15</InternalLink> are being abused;</Text>
+</P3para></P3>
+<P3 DocumentURI="http://www.legislation.gov.uk/uksi/2017/692/regulation/16/3/c/made" IdURI="http://www.legislation.gov.uk/id/uksi/2017/692/regulation/16/3/c" id="regulation-16-3-c">
+<Pnumber>c</Pnumber>
+<P3para>
+<Text>consider whether providers of gambling services other than casinos should continue to be excluded from the requirements of these Regulations.</Text>
+</P3para></P3>
+</P2para>
+</P2>
+<P2 DocumentURI="http://www.legislation.gov.uk/uksi/2017/692/regulation/16/4/made" IdURI="http://www.legislation.gov.uk/id/uksi/2017/692/regulation/16/4" id="regulation-16-4">
+<Pnumber>4</Pnumber>
+<P2para>
+<Text>For the purpose of paragraph (3)(c), a “provider of gambling services” means a person who by way of business provides facilities for gambling within the meaning of section 5 of the Gambling Act 2005 (facilities for gambling)<FootnoteRef Ref="f00064"/>.</Text>
+</P2para>
+</P2>
+<P2 DocumentURI="http://www.legislation.gov.uk/uksi/2017/692/regulation/16/5/made" IdURI="http://www.legislation.gov.uk/id/uksi/2017/692/regulation/16/5" id="regulation-16-5">
+<Pnumber>5</Pnumber>
+<P2para>
+<Text>In undertaking the risk assessment, the Treasury and the Home Office must take account of the reports made by the Commission under Article 6.1 of the fourth money laundering directive.</Text>
+</P2para>
+</P2>
+<P2 DocumentURI="http://www.legislation.gov.uk/uksi/2017/692/regulation/16/6/made" IdURI="http://www.legislation.gov.uk/id/uksi/2017/692/regulation/16/6" id="regulation-16-6">
+<Pnumber>6</Pnumber>
+<P2para>
+<Text>The Treasury and the Home Office must prepare a joint report setting out, as appropriate, the findings of the risk assessment as soon as reasonably practicable after the risk assessment is completed.</Text>
+</P2para>
+</P2>
+<P2 DocumentURI="http://www.legislation.gov.uk/uksi/2017/692/regulation/16/7/made" IdURI="http://www.legislation.gov.uk/id/uksi/2017/692/regulation/16/7" id="regulation-16-7">
+<Pnumber>7</Pnumber>
+<P2para>
+<Text>A copy of that report must be laid before Parliament, and sent to—</Text>
+<P3 DocumentURI="http://www.legislation.gov.uk/uksi/2017/692/regulation/16/7/a/made" IdURI="http://www.legislation.gov.uk/id/uksi/2017/692/regulation/16/7/a" id="regulation-16-7-a">
+<Pnumber>a</Pnumber>
+<P3para>
+<Text>the PRA;</Text>
+</P3para></P3>
+<P3 DocumentURI="http://www.legislation.gov.uk/uksi/2017/692/regulation/16/7/b/made" IdURI="http://www.legislation.gov.uk/id/uksi/2017/692/regulation/16/7/b" id="regulation-16-7-b">
+<Pnumber>b</Pnumber>
+<P3para>
+<Text>the supervisory authorities;</Text>
+</P3para></P3>
+<P3 DocumentURI="http://www.legislation.gov.uk/uksi/2017/692/regulation/16/7/c/made" IdURI="http://www.legislation.gov.uk/id/uksi/2017/692/regulation/16/7/c" id="regulation-16-7-c">
+<Pnumber>c</Pnumber>
+<P3para>
+<Text>the European Commission;</Text>
+</P3para></P3>
+<P3 DocumentURI="http://www.legislation.gov.uk/uksi/2017/692/regulation/16/7/d/made" IdURI="http://www.legislation.gov.uk/id/uksi/2017/692/regulation/16/7/d" id="regulation-16-7-d">
+<Pnumber>d</Pnumber>
+<P3para>
+<Text>the European Supervisory Authorities; and</Text>
+</P3para></P3>
+<P3 DocumentURI="http://www.legislation.gov.uk/uksi/2017/692/regulation/16/7/e/made" IdURI="http://www.legislation.gov.uk/id/uksi/2017/692/regulation/16/7/e" id="regulation-16-7-e">
+<Pnumber>e</Pnumber>
+<P3para>
+<Text>each of the other EEA states.</Text>
+</P3para></P3>
+</P2para>
+</P2>
+<P2 DocumentURI="http://www.legislation.gov.uk/uksi/2017/692/regulation/16/8/made" IdURI="http://www.legislation.gov.uk/id/uksi/2017/692/regulation/16/8" id="regulation-16-8">
+<Pnumber>8</Pnumber>
+<P2para>
+<Text>If information from the risk assessment would assist the supervisory authorities in carrying out their own money laundering and terrorist financing risk assessment, the Treasury and the Home Office must, where appropriate, make that information available to those supervisory authorities, unless to do so would not be compatible with restrictions on sharing information imposed by or under the Data Protection Act 1998<FootnoteRef Ref="f00065"/> or any other enactment.</Text>
+</P2para>
+</P2>
+<P2 DocumentURI="http://www.legislation.gov.uk/uksi/2017/692/regulation/16/9/made" IdURI="http://www.legislation.gov.uk/id/uksi/2017/692/regulation/16/9" id="regulation-16-9">
+<Pnumber>9</Pnumber>
+<P2para>
+<Text>The Treasury and the Home Office must take appropriate steps to ensure that the risk assessment is kept up-to-date.</Text>
+</P2para>
+</P2>
+</P1para>
+</P1>
+</P1group>
+<P1group>
+<Title>Risk assessment by supervisory authorities</Title>
+<P1 DocumentURI="http://www.legislation.gov.uk/uksi/2017/692/regulation/17/made" IdURI="http://www.legislation.gov.uk/id/uksi/2017/692/regulation/17" id="regulation-17">
+<Pnumber>17</Pnumber>
+<P1para>
+<P2 DocumentURI="http://www.legislation.gov.uk/uksi/2017/692/regulation/17/1/made" IdURI="http://www.legislation.gov.uk/id/uksi/2017/692/regulation/17/1" id="regulation-17-1">
+<Pnumber>1</Pnumber>
+<P2para><Text>Each supervisory authority must identify and assess the international and domestic risks of money laundering and terrorist financing to which those relevant persons for which it is the supervisory authority (“its own sector”) are subject.</Text>
+</P2para>
+</P2>
+<P2 DocumentURI="http://www.legislation.gov.uk/uksi/2017/692/regulation/17/2/made" IdURI="http://www.legislation.gov.uk/id/uksi/2017/692/regulation/17/2" id="regulation-17-2">
+<Pnumber>2</Pnumber>
+<P2para>
+<Text>In carrying out the risk assessment required under paragraph <InternalLink Ref="regulation-17-1" id="i00215" IdURI="http://www.legislation.gov.uk/id/uksi/2017/692/regulation/17/1" DocumentURI="http://www.legislation.gov.uk/uksi/2017/692/regulation/17/1/made">(1)</InternalLink>, the supervisory authority must take into account—</Text>
+<P3 DocumentURI="http://www.legislation.gov.uk/uksi/2017/692/regulation/17/2/a/made" IdURI="http://www.legislation.gov.uk/id/uksi/2017/692/regulation/17/2/a" id="regulation-17-2-a">
+<Pnumber>a</Pnumber>
+<P3para>
+<Text>reports published by the Commission under Article 6.1 of the fourth money laundering directive;</Text>
+</P3para></P3>
+<P3 DocumentURI="http://www.legislation.gov.uk/uksi/2017/692/regulation/17/2/b/made" IdURI="http://www.legislation.gov.uk/id/uksi/2017/692/regulation/17/2/b" id="regulation-17-2-b">
+<Pnumber>b</Pnumber>
+<P3para>
+<Text>guidelines issued by the European Supervisory Authorities under Articles 17, 18.4 and 48.10 of the fourth money laundering directive;</Text>
+</P3para></P3>
+<P3 DocumentURI="http://www.legislation.gov.uk/uksi/2017/692/regulation/17/2/c/made" IdURI="http://www.legislation.gov.uk/id/uksi/2017/692/regulation/17/2/c" id="regulation-17-2-c">
+<Pnumber>c</Pnumber>
+<P3para>
+<Text>the report prepared by the Treasury and the Home Office under regulation <InternalLink Ref="regulation-16-6" id="i00216" IdURI="http://www.legislation.gov.uk/id/uksi/2017/692/regulation/16/6" DocumentURI="http://www.legislation.gov.uk/uksi/2017/692/regulation/16/6/made">16(6)</InternalLink>; and</Text>
+</P3para></P3>
+<P3 DocumentURI="http://www.legislation.gov.uk/uksi/2017/692/regulation/17/2/d/made" IdURI="http://www.legislation.gov.uk/id/uksi/2017/692/regulation/17/2/d" id="regulation-17-2-d">
+<Pnumber>d</Pnumber>
+<P3para>
+<Text>information made available by the Treasury and the Home Office under regulation <InternalLink Ref="regulation-16-8" id="i00217" IdURI="http://www.legislation.gov.uk/id/uksi/2017/692/regulation/16/8" DocumentURI="http://www.legislation.gov.uk/uksi/2017/692/regulation/16/8/made">16(8)</InternalLink>.</Text>
+</P3para></P3>
+</P2para>
+</P2>
+<P2 DocumentURI="http://www.legislation.gov.uk/uksi/2017/692/regulation/17/3/made" IdURI="http://www.legislation.gov.uk/id/uksi/2017/692/regulation/17/3" id="regulation-17-3">
+<Pnumber>3</Pnumber>
+<P2para>
+<Text>A supervisory authority must keep an up-to-date record in writing of all the steps it has taken under paragraph <InternalLink Ref="regulation-18-1" id="i00218" IdURI="http://www.legislation.gov.uk/id/uksi/2017/692/regulation/18/1" DocumentURI="http://www.legislation.gov.uk/uksi/2017/692/regulation/18/1/made">(1)</InternalLink>.</Text>
+</P2para>
+</P2>
+<P2 DocumentURI="http://www.legislation.gov.uk/uksi/2017/692/regulation/17/4/made" IdURI="http://www.legislation.gov.uk/id/uksi/2017/692/regulation/17/4" id="regulation-17-4">
+<Pnumber>4</Pnumber>
+<P2para>
+<Text>Each supervisory authority must develop and record in writing risk profiles for each relevant person in its own sector.</Text>
+</P2para>
+</P2>
+<P2 DocumentURI="http://www.legislation.gov.uk/uksi/2017/692/regulation/17/5/made" IdURI="http://www.legislation.gov.uk/id/uksi/2017/692/regulation/17/5" id="regulation-17-5">
+<Pnumber>5</Pnumber>
+<P2para>
+<Text>A supervisory authority may prepare a single risk profile under paragraph (4) in relation to two or more relevant persons in its sector, if—</Text>
+<P3 DocumentURI="http://www.legislation.gov.uk/uksi/2017/692/regulation/17/5/a/made" IdURI="http://www.legislation.gov.uk/id/uksi/2017/692/regulation/17/5/a" id="regulation-17-5-a">
+<Pnumber>a</Pnumber>
+<P3para>
+<Text>the relevant persons share similar characteristics; and</Text>
+</P3para></P3>
+<P3 DocumentURI="http://www.legislation.gov.uk/uksi/2017/692/regulation/17/5/b/made" IdURI="http://www.legislation.gov.uk/id/uksi/2017/692/regulation/17/5/b" id="regulation-17-5-b">
+<Pnumber>b</Pnumber>
+<P3para>
+<Text>the risks of money laundering and terrorist financing affecting those relevant persons do not differ significantly.</Text>
+</P3para></P3>
+</P2para>
+</P2>
+<P2 DocumentURI="http://www.legislation.gov.uk/uksi/2017/692/regulation/17/6/made" IdURI="http://www.legislation.gov.uk/id/uksi/2017/692/regulation/17/6" id="regulation-17-6">
+<Pnumber>6</Pnumber>
+<P2para>
+<Text>Where a supervisory authority has prepared a single risk profile for two or more relevant persons in its sector (a “cluster”), the supervisory authority must keep under review whether an individual risk profile should be prepared in relation to any relevant person in the cluster because sub-paragraph (a) or (b) (or both sub-paragraphs) of paragraph <InternalLink Ref="regulation-17-5" id="i00219" IdURI="http://www.legislation.gov.uk/id/uksi/2017/692/regulation/17/5" DocumentURI="http://www.legislation.gov.uk/uksi/2017/692/regulation/17/5/made">(5)</InternalLink> are no longer satisfied in relation to that person.</Text>
+</P2para>
+</P2>
+<P2 DocumentURI="http://www.legislation.gov.uk/uksi/2017/692/regulation/17/7/made" IdURI="http://www.legislation.gov.uk/id/uksi/2017/692/regulation/17/7" id="regulation-17-7">
+<Pnumber>7</Pnumber>
+<P2para>
+<Text>In developing the risk profiles referred to in paragraph <InternalLink Ref="regulation-17-4" id="i00220" IdURI="http://www.legislation.gov.uk/id/uksi/2017/692/regulation/17/4" DocumentURI="http://www.legislation.gov.uk/uksi/2017/692/regulation/17/4/made">(4)</InternalLink>, the supervisory authority must take full account of the risks that relevant persons in its own sector will not take appropriate action to identify, understand and mitigate money laundering and terrorist financing risks.</Text>
+</P2para>
+</P2>
+<P2 DocumentURI="http://www.legislation.gov.uk/uksi/2017/692/regulation/17/8/made" IdURI="http://www.legislation.gov.uk/id/uksi/2017/692/regulation/17/8" id="regulation-17-8">
+<Pnumber>8</Pnumber>
+<P2para>
+<Text>Each supervisory authority must review the risk profiles developed under paragraph (4) at regular intervals and following any significant event or developments which might affect the risks to which its own sector is subject, such as—</Text>
+<P3 DocumentURI="http://www.legislation.gov.uk/uksi/2017/692/regulation/17/8/a/made" IdURI="http://www.legislation.gov.uk/id/uksi/2017/692/regulation/17/8/a" id="regulation-17-8-a">
+<Pnumber>a</Pnumber>
+<P3para>
+<Text>significant external events that change the nature of the money laundering or terrorist financing risks;</Text>
+</P3para></P3>
+<P3 DocumentURI="http://www.legislation.gov.uk/uksi/2017/692/regulation/17/8/b/made" IdURI="http://www.legislation.gov.uk/id/uksi/2017/692/regulation/17/8/b" id="regulation-17-8-b">
+<Pnumber>b</Pnumber>
+<P3para>
+<Text>emerging money laundering or terrorist financing risks;</Text>
+</P3para></P3>
+<P3 DocumentURI="http://www.legislation.gov.uk/uksi/2017/692/regulation/17/8/c/made" IdURI="http://www.legislation.gov.uk/id/uksi/2017/692/regulation/17/8/c" id="regulation-17-8-c">
+<Pnumber>c</Pnumber>
+<P3para>
+<Text>any findings resulting from measures taken by other supervisory authorities;</Text>
+</P3para></P3>
+<P3 DocumentURI="http://www.legislation.gov.uk/uksi/2017/692/regulation/17/8/d/made" IdURI="http://www.legislation.gov.uk/id/uksi/2017/692/regulation/17/8/d" id="regulation-17-8-d">
+<Pnumber>d</Pnumber>
+<P3para>
+<Text>any changes in the way in which its own sector is operated;</Text>
+</P3para></P3>
+<P3 DocumentURI="http://www.legislation.gov.uk/uksi/2017/692/regulation/17/8/e/made" IdURI="http://www.legislation.gov.uk/id/uksi/2017/692/regulation/17/8/e" id="regulation-17-8-e">
+<Pnumber>e</Pnumber>
+<P3para>
+<Text>significant changes in regulation.</Text>
+</P3para></P3>
+</P2para>
+</P2>
+<P2 DocumentURI="http://www.legislation.gov.uk/uksi/2017/692/regulation/17/9/made" IdURI="http://www.legislation.gov.uk/id/uksi/2017/692/regulation/17/9" id="regulation-17-9">
+<Pnumber>9</Pnumber>
+<P2para>
+<Text>If information from the risk assessment carried out under paragraph (1), or from information provided to the supervisory authority under regulation <InternalLink Ref="regulation-16-8" id="i00221" IdURI="http://www.legislation.gov.uk/id/uksi/2017/692/regulation/16/8" DocumentURI="http://www.legislation.gov.uk/uksi/2017/692/regulation/16/8/made">16(8)</InternalLink>, would assist relevant persons in carrying out their own money laundering and terrorist financing risk assessment, the supervisory authority must, where appropriate, make that information available to those persons, unless to do so would not be compatible with restrictions on sharing information imposed by or under the Data Protection Act 1998<FootnoteRef Ref="f00066"/> or any other enactment.</Text>
+</P2para>
+</P2>
+</P1para>
+</P1>
+</P1group>
+<P1group>
+<Title>Risk assessment by relevant persons</Title>
+<P1 DocumentURI="http://www.legislation.gov.uk/uksi/2017/692/regulation/18/made" IdURI="http://www.legislation.gov.uk/id/uksi/2017/692/regulation/18" id="regulation-18">
+<Pnumber>18</Pnumber>
+<P1para>
+<P2 DocumentURI="http://www.legislation.gov.uk/uksi/2017/692/regulation/18/1/made" IdURI="http://www.legislation.gov.uk/id/uksi/2017/692/regulation/18/1" id="regulation-18-1">
+<Pnumber>1</Pnumber>
+<P2para><Text>A relevant person must take appropriate steps to identify and assess the risks of money laundering and terrorist financing to which its business is subject.</Text>
+</P2para>
+</P2>
+<P2 DocumentURI="http://www.legislation.gov.uk/uksi/2017/692/regulation/18/2/made" IdURI="http://www.legislation.gov.uk/id/uksi/2017/692/regulation/18/2" id="regulation-18-2">
+<Pnumber>2</Pnumber>
+<P2para>
+<Text>In carrying out the risk assessment required under paragraph (1), a relevant person must take into account—</Text>
+<P3 DocumentURI="http://www.legislation.gov.uk/uksi/2017/692/regulation/18/2/a/made" IdURI="http://www.legislation.gov.uk/id/uksi/2017/692/regulation/18/2/a" id="regulation-18-2-a">
+<Pnumber>a</Pnumber>
+<P3para>
+<Text>information made available to them by the supervisory authority under regulations <InternalLink Ref="regulation-17-9" id="i00223" IdURI="http://www.legislation.gov.uk/id/uksi/2017/692/regulation/17/9" DocumentURI="http://www.legislation.gov.uk/uksi/2017/692/regulation/17/9/made">17(9)</InternalLink> and <InternalLink Ref="regulation-47" id="i00224" IdURI="http://www.legislation.gov.uk/id/uksi/2017/692/regulation/47" DocumentURI="http://www.legislation.gov.uk/uksi/2017/692/regulation/47/made">47</InternalLink>, and</Text>
+</P3para></P3>
+<P3 DocumentURI="http://www.legislation.gov.uk/uksi/2017/692/regulation/18/2/b/made" IdURI="http://www.legislation.gov.uk/id/uksi/2017/692/regulation/18/2/b" id="regulation-18-2-b">
+<Pnumber>b</Pnumber>
+<P3para>
+<Text>risk factors including factors relating to—</Text>
+<P4 DocumentURI="http://www.legislation.gov.uk/uksi/2017/692/regulation/18/2/b/i/made" IdURI="http://www.legislation.gov.uk/id/uksi/2017/692/regulation/18/2/b/i" id="regulation-18-2-b-i">
+<Pnumber>i</Pnumber>
+<P4para>
+<Text>its customers;</Text>
+</P4para></P4>
+<P4 DocumentURI="http://www.legislation.gov.uk/uksi/2017/692/regulation/18/2/b/ii/made" IdURI="http://www.legislation.gov.uk/id/uksi/2017/692/regulation/18/2/b/ii" id="regulation-18-2-b-ii">
+<Pnumber>ii</Pnumber>
+<P4para>
+<Text>the countries or geographic areas in which it operates;</Text>
+</P4para></P4>
+<P4 DocumentURI="http://www.legislation.gov.uk/uksi/2017/692/regulation/18/2/b/iii/made" IdURI="http://www.legislation.gov.uk/id/uksi/2017/692/regulation/18/2/b/iii" id="regulation-18-2-b-iii">
+<Pnumber>iii</Pnumber>
+<P4para>
+<Text>its products or services;</Text>
+</P4para></P4>
+<P4 DocumentURI="http://www.legislation.gov.uk/uksi/2017/692/regulation/18/2/b/iv/made" IdURI="http://www.legislation.gov.uk/id/uksi/2017/692/regulation/18/2/b/iv" id="regulation-18-2-b-iv">
+<Pnumber>iv</Pnumber>
+<P4para>
+<Text>its transactions; and</Text>
+</P4para></P4>
+<P4 DocumentURI="http://www.legislation.gov.uk/uksi/2017/692/regulation/18/2/b/v/made" IdURI="http://www.legislation.gov.uk/id/uksi/2017/692/regulation/18/2/b/v" id="regulation-18-2-b-v">
+<Pnumber>v</Pnumber>
+<P4para>
+<Text>its delivery channels.</Text>
+</P4para></P4>
+</P3para></P3>
+</P2para>
+</P2>
+<P2 DocumentURI="http://www.legislation.gov.uk/uksi/2017/692/regulation/18/3/made" IdURI="http://www.legislation.gov.uk/id/uksi/2017/692/regulation/18/3" id="regulation-18-3">
+<Pnumber>3</Pnumber>
+<P2para>
+<Text>In deciding what steps are appropriate under paragraph (1), the relevant person must take into account the size and nature of its business.</Text>
+</P2para>
+</P2>
+<P2 DocumentURI="http://www.legislation.gov.uk/uksi/2017/692/regulation/18/4/made" IdURI="http://www.legislation.gov.uk/id/uksi/2017/692/regulation/18/4" id="regulation-18-4">
+<Pnumber>4</Pnumber>
+<P2para>
+<Text>A relevant person must keep an up-to-date record in writing of all the steps it has taken under paragraph <InternalLink Ref="regulation-18-1" id="i00225" IdURI="http://www.legislation.gov.uk/id/uksi/2017/692/regulation/18/1" DocumentURI="http://www.legislation.gov.uk/uksi/2017/692/regulation/18/1/made">(1)</InternalLink>, unless its supervisory authority notifies it in writing that such a record is not required.</Text>
+</P2para>
+</P2>
+<P2 DocumentURI="http://www.legislation.gov.uk/uksi/2017/692/regulation/18/5/made" IdURI="http://www.legislation.gov.uk/id/uksi/2017/692/regulation/18/5" id="regulation-18-5">
+<Pnumber>5</Pnumber>
+<P2para>
+<Text>A supervisory authority may not give the notification referred to in paragraph (4) unless it considers that the risks of money laundering and terrorist financing applicable to the sector in which the relevant person operates are clear and understood.</Text>
+</P2para>
+</P2>
+<P2 DocumentURI="http://www.legislation.gov.uk/uksi/2017/692/regulation/18/6/made" IdURI="http://www.legislation.gov.uk/id/uksi/2017/692/regulation/18/6" id="regulation-18-6">
+<Pnumber>6</Pnumber>
+<P2para>
+<Text>A relevant person must provide the risk assessment it has prepared under paragraph <InternalLink Ref="regulation-18-1" id="i00227" IdURI="http://www.legislation.gov.uk/id/uksi/2017/692/regulation/18/1" DocumentURI="http://www.legislation.gov.uk/uksi/2017/692/regulation/18/1/made">(1)</InternalLink>, the information on which that risk assessment was based and any record required to be kept under paragraph (4), to its supervisory authority on request.</Text>
+</P2para>
+</P2>
+</P1para>
+</P1>
+</P1group>
+<P1group>
+<Title>Policies, controls and procedures</Title>
+<P1 DocumentURI="http://www.legislation.gov.uk/uksi/2017/692/regulation/19/made" IdURI="http://www.legislation.gov.uk/id/uksi/2017/692/regulation/19" id="regulation-19">
+<Pnumber>19</Pnumber>
+<P1para>
+<P2 DocumentURI="http://www.legislation.gov.uk/uksi/2017/692/regulation/19/1/made" IdURI="http://www.legislation.gov.uk/id/uksi/2017/692/regulation/19/1" id="regulation-19-1">
+<Pnumber>1</Pnumber>
+<P2para><Text>A relevant person must—</Text>
+<P3 DocumentURI="http://www.legislation.gov.uk/uksi/2017/692/regulation/19/1/a/made" IdURI="http://www.legislation.gov.uk/id/uksi/2017/692/regulation/19/1/a" id="regulation-19-1-a">
+<Pnumber>a</Pnumber>
+<P3para>
+<Text>establish and maintain policies, controls and procedures to mitigate and manage effectively the risks of money laundering and terrorist financing identified in any risk assessment undertaken by the relevant person under regulation <InternalLink Ref="regulation-18-1" id="i00229" IdURI="http://www.legislation.gov.uk/id/uksi/2017/692/regulation/18/1" DocumentURI="http://www.legislation.gov.uk/uksi/2017/692/regulation/18/1/made">18(1)</InternalLink>;</Text>
+</P3para></P3>
+<P3 DocumentURI="http://www.legislation.gov.uk/uksi/2017/692/regulation/19/1/b/made" IdURI="http://www.legislation.gov.uk/id/uksi/2017/692/regulation/19/1/b" id="regulation-19-1-b">
+<Pnumber>b</Pnumber>
+<P3para>
+<Text>regularly review and update the policies, controls and procedures established under sub-paragraph (a);</Text>
+</P3para></P3>
+<P3 DocumentURI="http://www.legislation.gov.uk/uksi/2017/692/regulation/19/1/c/made" IdURI="http://www.legislation.gov.uk/id/uksi/2017/692/regulation/19/1/c" id="regulation-19-1-c">
+<Pnumber>c</Pnumber>
+<P3para>
+<Text>maintain a record in writing of—</Text>
+<P4 DocumentURI="http://www.legislation.gov.uk/uksi/2017/692/regulation/19/1/c/i/made" IdURI="http://www.legislation.gov.uk/id/uksi/2017/692/regulation/19/1/c/i" id="regulation-19-1-c-i">
+<Pnumber>i</Pnumber>
+<P4para>
+<Text>the policies, controls and procedures established under sub-paragraph (a);</Text>
+</P4para></P4>
+<P4 DocumentURI="http://www.legislation.gov.uk/uksi/2017/692/regulation/19/1/c/ii/made" IdURI="http://www.legislation.gov.uk/id/uksi/2017/692/regulation/19/1/c/ii" id="regulation-19-1-c-ii">
+<Pnumber>ii</Pnumber>
+<P4para>
+<Text>any changes to those policies, controls and procedures made as a result of the review and update required by sub-paragraph (b); and</Text>
+</P4para></P4>
+<P4 DocumentURI="http://www.legislation.gov.uk/uksi/2017/692/regulation/19/1/c/iii/made" IdURI="http://www.legislation.gov.uk/id/uksi/2017/692/regulation/19/1/c/iii" id="regulation-19-1-c-iii">
+<Pnumber>iii</Pnumber>
+<P4para>
+<Text>the steps taken to communicate those policies, controls and procedures, or any changes to them, within the relevant person’s business.</Text>
+</P4para></P4>
+</P3para></P3>
+</P2para>
+</P2>
+<P2 DocumentURI="http://www.legislation.gov.uk/uksi/2017/692/regulation/19/2/made" IdURI="http://www.legislation.gov.uk/id/uksi/2017/692/regulation/19/2" id="regulation-19-2">
+<Pnumber>2</Pnumber>
+<P2para>
+<Text>The policies, controls and procedures adopted by a relevant person under paragraph (1) must be—</Text>
+<P3 DocumentURI="http://www.legislation.gov.uk/uksi/2017/692/regulation/19/2/a/made" IdURI="http://www.legislation.gov.uk/id/uksi/2017/692/regulation/19/2/a" id="regulation-19-2-a">
+<Pnumber>a</Pnumber>
+<P3para>
+<Text>proportionate with regard to the size and nature of the relevant person’s business, and</Text>
+</P3para></P3>
+<P3 DocumentURI="http://www.legislation.gov.uk/uksi/2017/692/regulation/19/2/b/made" IdURI="http://www.legislation.gov.uk/id/uksi/2017/692/regulation/19/2/b" id="regulation-19-2-b">
+<Pnumber>b</Pnumber>
+<P3para>
+<Text>approved by its senior management.</Text>
+</P3para></P3>
+</P2para>
+</P2>
+<P2 DocumentURI="http://www.legislation.gov.uk/uksi/2017/692/regulation/19/3/made" IdURI="http://www.legislation.gov.uk/id/uksi/2017/692/regulation/19/3" id="regulation-19-3">
+<Pnumber>3</Pnumber>
+<P2para>
+<Text>The policies, controls and procedures referred to in paragraph (1) must include—</Text>
+<P3 DocumentURI="http://www.legislation.gov.uk/uksi/2017/692/regulation/19/3/a/made" IdURI="http://www.legislation.gov.uk/id/uksi/2017/692/regulation/19/3/a" id="regulation-19-3-a">
+<Pnumber>a</Pnumber>
+<P3para>
+<Text>risk management practices;</Text>
+</P3para></P3>
+<P3 DocumentURI="http://www.legislation.gov.uk/uksi/2017/692/regulation/19/3/b/made" IdURI="http://www.legislation.gov.uk/id/uksi/2017/692/regulation/19/3/b" id="regulation-19-3-b">
+<Pnumber>b</Pnumber>
+<P3para>
+<Text>internal controls (see regulations <InternalLink Ref="regulation-21" id="i00230" IdURI="http://www.legislation.gov.uk/id/uksi/2017/692/regulation/21" DocumentURI="http://www.legislation.gov.uk/uksi/2017/692/regulation/21/made">21</InternalLink> to <InternalLink Ref="regulation-24" id="i00231" IdURI="http://www.legislation.gov.uk/id/uksi/2017/692/regulation/24" DocumentURI="http://www.legislation.gov.uk/uksi/2017/692/regulation/24/made">24</InternalLink>);</Text>
+</P3para></P3>
+<P3 DocumentURI="http://www.legislation.gov.uk/uksi/2017/692/regulation/19/3/c/made" IdURI="http://www.legislation.gov.uk/id/uksi/2017/692/regulation/19/3/c" id="regulation-19-3-c">
+<Pnumber>c</Pnumber>
+<P3para>
+<Text>customer due diligence (see regulations <InternalLink Ref="regulation-27" id="i00232" IdURI="http://www.legislation.gov.uk/id/uksi/2017/692/regulation/27" DocumentURI="http://www.legislation.gov.uk/uksi/2017/692/regulation/27/made">27</InternalLink> to <InternalLink Ref="regulation-38" id="i00233" IdURI="http://www.legislation.gov.uk/id/uksi/2017/692/regulation/38" DocumentURI="http://www.legislation.gov.uk/uksi/2017/692/regulation/38/made">38</InternalLink>);</Text>
+</P3para></P3>
+<P3 DocumentURI="http://www.legislation.gov.uk/uksi/2017/692/regulation/19/3/d/made" IdURI="http://www.legislation.gov.uk/id/uksi/2017/692/regulation/19/3/d" id="regulation-19-3-d">
+<Pnumber>d</Pnumber>
+<P3para>
+<Text>reliance and record keeping (see regulations <InternalLink Ref="regulation-39" id="i00234" IdURI="http://www.legislation.gov.uk/id/uksi/2017/692/regulation/39" DocumentURI="http://www.legislation.gov.uk/uksi/2017/692/regulation/39/made">39</InternalLink> to <InternalLink Ref="regulation-40" id="i00235" IdURI="http://www.legislation.gov.uk/id/uksi/2017/692/regulation/40" DocumentURI="http://www.legislation.gov.uk/uksi/2017/692/regulation/40/made">40</InternalLink>);</Text>
+</P3para></P3>
+<P3 DocumentURI="http://www.legislation.gov.uk/uksi/2017/692/regulation/19/3/e/made" IdURI="http://www.legislation.gov.uk/id/uksi/2017/692/regulation/19/3/e" id="regulation-19-3-e">
+<Pnumber>e</Pnumber>
+<P3para>
+<Text>the monitoring and management of compliance with, and the internal communication of, such policies, controls and procedures.</Text>
+</P3para></P3>
+</P2para>
+</P2>
+<P2 DocumentURI="http://www.legislation.gov.uk/uksi/2017/692/regulation/19/4/made" IdURI="http://www.legislation.gov.uk/id/uksi/2017/692/regulation/19/4" id="regulation-19-4">
+<Pnumber>4</Pnumber>
+<P2para>
+<Text>The policies, controls and procedures referred to in paragraph <InternalLink Ref="regulation-19-1" id="i00236" IdURI="http://www.legislation.gov.uk/id/uksi/2017/692/regulation/19/1" DocumentURI="http://www.legislation.gov.uk/uksi/2017/692/regulation/19/1/made">(1)</InternalLink> must include policies, controls and procedures—</Text>
+<P3 DocumentURI="http://www.legislation.gov.uk/uksi/2017/692/regulation/19/4/a/made" IdURI="http://www.legislation.gov.uk/id/uksi/2017/692/regulation/19/4/a" id="regulation-19-4-a">
+<Pnumber>a</Pnumber>
+<P3para>
+<Text>which provide for the identification and scrutiny of—</Text>
+<P4 DocumentURI="http://www.legislation.gov.uk/uksi/2017/692/regulation/19/4/a/i/made" IdURI="http://www.legislation.gov.uk/id/uksi/2017/692/regulation/19/4/a/i" id="regulation-19-4-a-i">
+<Pnumber>i</Pnumber>
+<P4para>
+<Text>any case where—</Text>
+<P5 DocumentURI="http://www.legislation.gov.uk/uksi/2017/692/regulation/19/4/a/i/aa/made" IdURI="http://www.legislation.gov.uk/id/uksi/2017/692/regulation/19/4/a/i/aa" id="regulation-19-4-a-i-aa">
+<Pnumber>aa</Pnumber>
+<P5para><Text>a transaction is complex and unusually large, or there is an unusual pattern of transactions, and</Text>
+</P5para>
+</P5>
+<P5 DocumentURI="http://www.legislation.gov.uk/uksi/2017/692/regulation/19/4/a/i/bb/made" IdURI="http://www.legislation.gov.uk/id/uksi/2017/692/regulation/19/4/a/i/bb" id="regulation-19-4-a-i-bb">
+<Pnumber>bb</Pnumber>
+<P5para><Text>the transaction or transactions have no apparent economic or legal purpose, and</Text>
+</P5para>
+</P5>
+</P4para></P4>
+<P4 DocumentURI="http://www.legislation.gov.uk/uksi/2017/692/regulation/19/4/a/ii/made" IdURI="http://www.legislation.gov.uk/id/uksi/2017/692/regulation/19/4/a/ii" id="regulation-19-4-a-ii">
+<Pnumber>ii</Pnumber>
+<P4para>
+<Text>any other activity or situation which the relevant person regards as particularly likely by its nature to be related to money laundering or terrorist financing;</Text>
+</P4para></P4>
+</P3para></P3>
+<P3 DocumentURI="http://www.legislation.gov.uk/uksi/2017/692/regulation/19/4/b/made" IdURI="http://www.legislation.gov.uk/id/uksi/2017/692/regulation/19/4/b" id="regulation-19-4-b">
+<Pnumber>b</Pnumber>
+<P3para>
+<Text>which specify the taking of additional measures, where appropriate, to prevent the use for money laundering or terrorist financing of products and transactions which might favour anonymity;</Text>
+</P3para></P3>
+<P3 DocumentURI="http://www.legislation.gov.uk/uksi/2017/692/regulation/19/4/c/made" IdURI="http://www.legislation.gov.uk/id/uksi/2017/692/regulation/19/4/c" id="regulation-19-4-c">
+<Pnumber>c</Pnumber>
+<P3para>
+<Text>which ensure that when new technology is adopted by the relevant person, appropriate measures are taken in preparation for, and during, the adoption of such technology to assess and if necessary mitigate any money laundering or terrorist financing risks this new technology may cause;</Text>
+</P3para></P3>
+<P3 DocumentURI="http://www.legislation.gov.uk/uksi/2017/692/regulation/19/4/d/made" IdURI="http://www.legislation.gov.uk/id/uksi/2017/692/regulation/19/4/d" id="regulation-19-4-d">
+<Pnumber>d</Pnumber>
+<P3para>
+<Text>under which anyone in the relevant person’s organisation who knows or suspects (or has reasonable grounds for knowing or suspecting) that a person is engaged in money laundering or terrorist financing as a result of information received in the course of the business or otherwise through carrying on that business is required to comply with—</Text>
+<P4 DocumentURI="http://www.legislation.gov.uk/uksi/2017/692/regulation/19/4/d/i/made" IdURI="http://www.legislation.gov.uk/id/uksi/2017/692/regulation/19/4/d/i" id="regulation-19-4-d-i">
+<Pnumber>i</Pnumber>
+<P4para>
+<Text>Part 3 of the Terrorism Act 2000<FootnoteRef Ref="f00067"/>; or</Text>
+</P4para></P4>
+<P4 DocumentURI="http://www.legislation.gov.uk/uksi/2017/692/regulation/19/4/d/ii/made" IdURI="http://www.legislation.gov.uk/id/uksi/2017/692/regulation/19/4/d/ii" id="regulation-19-4-d-ii">
+<Pnumber>ii</Pnumber>
+<P4para>
+<Text>Part 7 of the Proceeds of Crime Act 2002<FootnoteRef Ref="f00068"/>;</Text>
+</P4para></P4>
+</P3para></P3>
+<P3 DocumentURI="http://www.legislation.gov.uk/uksi/2017/692/regulation/19/4/e/made" IdURI="http://www.legislation.gov.uk/id/uksi/2017/692/regulation/19/4/e" id="regulation-19-4-e">
+<Pnumber>e</Pnumber>
+<P3para>
+<Text>which, in the case of a money service business that uses agents for the purpose of its business, ensure that appropriate measures are taken by the business to assess—</Text>
+<P4 DocumentURI="http://www.legislation.gov.uk/uksi/2017/692/regulation/19/4/e/i/made" IdURI="http://www.legislation.gov.uk/id/uksi/2017/692/regulation/19/4/e/i" id="regulation-19-4-e-i">
+<Pnumber>i</Pnumber>
+<P4para>
+<Text>whether an agent used by the business would satisfy the fit and proper test provided for in regulation <InternalLink Ref="regulation-58" id="i00237" IdURI="http://www.legislation.gov.uk/id/uksi/2017/692/regulation/58" DocumentURI="http://www.legislation.gov.uk/uksi/2017/692/regulation/58/made">58</InternalLink>; and</Text>
+</P4para></P4>
+<P4 DocumentURI="http://www.legislation.gov.uk/uksi/2017/692/regulation/19/4/e/ii/made" IdURI="http://www.legislation.gov.uk/id/uksi/2017/692/regulation/19/4/e/ii" id="regulation-19-4-e-ii">
+<Pnumber>ii</Pnumber>
+<P4para>
+<Text>the extent of the risk that the agent may be used for money laundering or terrorist financing.</Text>
+</P4para></P4>
+</P3para></P3>
+</P2para>
+</P2>
+<P2 DocumentURI="http://www.legislation.gov.uk/uksi/2017/692/regulation/19/5/made" IdURI="http://www.legislation.gov.uk/id/uksi/2017/692/regulation/19/5" id="regulation-19-5">
+<Pnumber>5</Pnumber>
+<P2para>
+<Text>In determining what is appropriate or proportionate with regard to the size and nature of its business, a relevant person may take into account any guidance which has been—</Text>
+<P3 DocumentURI="http://www.legislation.gov.uk/uksi/2017/692/regulation/19/5/a/made" IdURI="http://www.legislation.gov.uk/id/uksi/2017/692/regulation/19/5/a" id="regulation-19-5-a">
+<Pnumber>a</Pnumber>
+<P3para>
+<Text>issued by the FCA; or</Text>
+</P3para></P3>
+<P3 DocumentURI="http://www.legislation.gov.uk/uksi/2017/692/regulation/19/5/b/made" IdURI="http://www.legislation.gov.uk/id/uksi/2017/692/regulation/19/5/b" id="regulation-19-5-b">
+<Pnumber>b</Pnumber>
+<P3para>
+<Text>issued by any other supervisory authority or appropriate body and approved by the Treasury.</Text>
+</P3para></P3>
+</P2para>
+</P2>
+<P2 DocumentURI="http://www.legislation.gov.uk/uksi/2017/692/regulation/19/6/made" IdURI="http://www.legislation.gov.uk/id/uksi/2017/692/regulation/19/6" id="regulation-19-6">
+<Pnumber>6</Pnumber>
+<P2para>
+<Text>A relevant person must, where relevant, communicate the policies, controls and procedures which it establishes and maintains in accordance with this regulation to its branches and subsidiary undertakings which are located outside the United Kingdom.</Text>
+</P2para>
+</P2>
+</P1para>
+</P1>
+</P1group>
+<P1group>
+<Title>Policies, controls and procedures: group level</Title>
+<P1 DocumentURI="http://www.legislation.gov.uk/uksi/2017/692/regulation/20/made" IdURI="http://www.legislation.gov.uk/id/uksi/2017/692/regulation/20" id="regulation-20">
+<Pnumber>20</Pnumber>
+<P1para>
+<P2 DocumentURI="http://www.legislation.gov.uk/uksi/2017/692/regulation/20/1/made" IdURI="http://www.legislation.gov.uk/id/uksi/2017/692/regulation/20/1" id="regulation-20-1">
+<Pnumber>1</Pnumber>
+<P2para><Text>A relevant parent undertaking must—</Text>
+<P3 DocumentURI="http://www.legislation.gov.uk/uksi/2017/692/regulation/20/1/a/made" IdURI="http://www.legislation.gov.uk/id/uksi/2017/692/regulation/20/1/a" id="regulation-20-1-a">
+<Pnumber>a</Pnumber>
+<P3para>
+<Text>ensure that the policies, controls and procedures referred to in regulation <InternalLink Ref="regulation-19-1" id="i00239" IdURI="http://www.legislation.gov.uk/id/uksi/2017/692/regulation/19/1" DocumentURI="http://www.legislation.gov.uk/uksi/2017/692/regulation/19/1/made">19(1)</InternalLink> apply—</Text>
+<P4 DocumentURI="http://www.legislation.gov.uk/uksi/2017/692/regulation/20/1/a/i/made" IdURI="http://www.legislation.gov.uk/id/uksi/2017/692/regulation/20/1/a/i" id="regulation-20-1-a-i">
+<Pnumber>i</Pnumber>
+<P4para>
+<Text>to all its subsidiary undertakings, including subsidiary undertakings located outside the United Kingdom; and</Text>
+</P4para></P4>
+<P4 DocumentURI="http://www.legislation.gov.uk/uksi/2017/692/regulation/20/1/a/ii/made" IdURI="http://www.legislation.gov.uk/id/uksi/2017/692/regulation/20/1/a/ii" id="regulation-20-1-a-ii">
+<Pnumber>ii</Pnumber>
+<P4para>
+<Text>to any branches it has established outside the United Kingdom;</Text>
+</P4para></P4>
+<Text>which is carrying out any activity in respect of which the relevant person is subject to these Regulations;</Text>
+</P3para></P3>
+<P3 DocumentURI="http://www.legislation.gov.uk/uksi/2017/692/regulation/20/1/b/made" IdURI="http://www.legislation.gov.uk/id/uksi/2017/692/regulation/20/1/b" id="regulation-20-1-b">
+<Pnumber>b</Pnumber>
+<P3para>
+<Text>establish and maintain throughout its group the policies, controls and procedures for data protection and sharing information for the purposes of preventing money laundering and terrorist financing with other members of the group;</Text>
+</P3para></P3>
+<P3 DocumentURI="http://www.legislation.gov.uk/uksi/2017/692/regulation/20/1/c/made" IdURI="http://www.legislation.gov.uk/id/uksi/2017/692/regulation/20/1/c" id="regulation-20-1-c">
+<Pnumber>c</Pnumber>
+<P3para>
+<Text>regularly review and update the policies, controls and procedures applied and established under sub-paragraphs (a) and (b);</Text>
+</P3para></P3>
+<P3 DocumentURI="http://www.legislation.gov.uk/uksi/2017/692/regulation/20/1/d/made" IdURI="http://www.legislation.gov.uk/id/uksi/2017/692/regulation/20/1/d" id="regulation-20-1-d">
+<Pnumber>d</Pnumber>
+<P3para>
+<Text>maintain a record in writing of—</Text>
+<P4 DocumentURI="http://www.legislation.gov.uk/uksi/2017/692/regulation/20/1/d/i/made" IdURI="http://www.legislation.gov.uk/id/uksi/2017/692/regulation/20/1/d/i" id="regulation-20-1-d-i">
+<Pnumber>i</Pnumber>
+<P4para>
+<Text>the policies, controls and procedures established under sub-paragraphs (a) and (b);</Text>
+</P4para></P4>
+<P4 DocumentURI="http://www.legislation.gov.uk/uksi/2017/692/regulation/20/1/d/ii/made" IdURI="http://www.legislation.gov.uk/id/uksi/2017/692/regulation/20/1/d/ii" id="regulation-20-1-d-ii">
+<Pnumber>ii</Pnumber>
+<P4para>
+<Text>any changes to those policies, controls and procedures made as a result of the review and update required by sub-paragraph (c); and</Text>
+</P4para></P4>
+<P4 DocumentURI="http://www.legislation.gov.uk/uksi/2017/692/regulation/20/1/d/iii/made" IdURI="http://www.legislation.gov.uk/id/uksi/2017/692/regulation/20/1/d/iii" id="regulation-20-1-d-iii">
+<Pnumber>iii</Pnumber>
+<P4para>
+<Text>the steps taken to communicate those policies, controls and procedures, or any changes to them, to its subsidiary undertakings and branches.</Text>
+</P4para></P4>
+</P3para></P3>
+</P2para>
+</P2>
+<P2 DocumentURI="http://www.legislation.gov.uk/uksi/2017/692/regulation/20/2/made" IdURI="http://www.legislation.gov.uk/id/uksi/2017/692/regulation/20/2" id="regulation-20-2">
+<Pnumber>2</Pnumber>
+<P2para>
+<Text>A relevant parent undertaking must ensure that those of its subsidiary undertakings and branches which are established in an EEA state follow the law of that EEA state that implements the fourth money laundering directive.</Text>
+</P2para>
+</P2>
+<P2 DocumentURI="http://www.legislation.gov.uk/uksi/2017/692/regulation/20/3/made" IdURI="http://www.legislation.gov.uk/id/uksi/2017/692/regulation/20/3" id="regulation-20-3">
+<Pnumber>3</Pnumber>
+<P2para>
+<Text>If any of the subsidiary undertakings or branches of a relevant parent undertaking are established in a third country which does not impose requirements to counter money laundering and terrorist financing as strict as those of the United Kingdom, the relevant parent undertaking must ensure that those subsidiary undertakings and branches apply measures equivalent to those required by these Regulations, as far as permitted under the law of the third country.</Text>
+</P2para>
+</P2>
+<P2 DocumentURI="http://www.legislation.gov.uk/uksi/2017/692/regulation/20/4/made" IdURI="http://www.legislation.gov.uk/id/uksi/2017/692/regulation/20/4" id="regulation-20-4">
+<Pnumber>4</Pnumber>
+<P2para>
+<Text>Where the law of a third country does not permit the application of such equivalent measures by the subsidiary undertaking or branch established in that country, the relevant parent undertaking must—</Text>
+<P3 DocumentURI="http://www.legislation.gov.uk/uksi/2017/692/regulation/20/4/a/made" IdURI="http://www.legislation.gov.uk/id/uksi/2017/692/regulation/20/4/a" id="regulation-20-4-a">
+<Pnumber>a</Pnumber>
+<P3para>
+<Text>inform its supervisory authority accordingly; and</Text>
+</P3para></P3>
+<P3 DocumentURI="http://www.legislation.gov.uk/uksi/2017/692/regulation/20/4/b/made" IdURI="http://www.legislation.gov.uk/id/uksi/2017/692/regulation/20/4/b" id="regulation-20-4-b">
+<Pnumber>b</Pnumber>
+<P3para>
+<Text>take additional measures to handle the risk of money laundering and terrorist financing effectively.</Text>
+</P3para></P3>
+</P2para>
+</P2>
+<P2 DocumentURI="http://www.legislation.gov.uk/uksi/2017/692/regulation/20/5/made" IdURI="http://www.legislation.gov.uk/id/uksi/2017/692/regulation/20/5" id="regulation-20-5">
+<Pnumber>5</Pnumber>
+<P2para>
+<Text>A relevant parent undertaking must ensure that information relevant to the prevention of money laundering and terrorist financing is shared as appropriate between members of its group, subject to any restrictions on sharing information imposed by or under any enactment or otherwise.</Text>
+</P2para>
+</P2>
+</P1para>
+</P1>
+</P1group>
+<P1group>
+<Title>Internal controls</Title>
+<P1 DocumentURI="http://www.legislation.gov.uk/uksi/2017/692/regulation/21/made" IdURI="http://www.legislation.gov.uk/id/uksi/2017/692/regulation/21" id="regulation-21">
+<Pnumber>21</Pnumber>
+<P1para>
+<P2 DocumentURI="http://www.legislation.gov.uk/uksi/2017/692/regulation/21/1/made" IdURI="http://www.legislation.gov.uk/id/uksi/2017/692/regulation/21/1" id="regulation-21-1">
+<Pnumber>1</Pnumber>
+<P2para><Text>Where appropriate with regard to the size and nature of its business, a relevant person must—</Text>
+<P3 DocumentURI="http://www.legislation.gov.uk/uksi/2017/692/regulation/21/1/a/made" IdURI="http://www.legislation.gov.uk/id/uksi/2017/692/regulation/21/1/a" id="regulation-21-1-a">
+<Pnumber>a</Pnumber>
+<P3para>
+<Text>appoint one individual who is a member of the board of directors (or if there is no board, of its equivalent management body) or of its senior management as the officer responsible for the relevant person’s compliance with these Regulations;</Text>
+</P3para></P3>
+<P3 DocumentURI="http://www.legislation.gov.uk/uksi/2017/692/regulation/21/1/b/made" IdURI="http://www.legislation.gov.uk/id/uksi/2017/692/regulation/21/1/b" id="regulation-21-1-b">
+<Pnumber>b</Pnumber>
+<P3para>
+<Text>carry out screening of relevant employees appointed by the relevant person, both before the appointment is made and during the course of the appointment;</Text>
+</P3para></P3>
+<P3 DocumentURI="http://www.legislation.gov.uk/uksi/2017/692/regulation/21/1/c/made" IdURI="http://www.legislation.gov.uk/id/uksi/2017/692/regulation/21/1/c" id="regulation-21-1-c">
+<Pnumber>c</Pnumber>
+<P3para>
+<Text>establish an independent audit function with the responsibility—</Text>
+<P4 DocumentURI="http://www.legislation.gov.uk/uksi/2017/692/regulation/21/1/c/i/made" IdURI="http://www.legislation.gov.uk/id/uksi/2017/692/regulation/21/1/c/i" id="regulation-21-1-c-i">
+<Pnumber>i</Pnumber>
+<P4para>
+<Text>to examine and evaluate the adequacy and effectiveness of the policies, controls and procedures adopted by the relevant person to comply with the requirements of these Regulations;</Text>
+</P4para></P4>
+<P4 DocumentURI="http://www.legislation.gov.uk/uksi/2017/692/regulation/21/1/c/ii/made" IdURI="http://www.legislation.gov.uk/id/uksi/2017/692/regulation/21/1/c/ii" id="regulation-21-1-c-ii">
+<Pnumber>ii</Pnumber>
+<P4para>
+<Text>to make recommendations in relation to those policies, controls and procedures; and</Text>
+</P4para></P4>
+<P4 DocumentURI="http://www.legislation.gov.uk/uksi/2017/692/regulation/21/1/c/iii/made" IdURI="http://www.legislation.gov.uk/id/uksi/2017/692/regulation/21/1/c/iii" id="regulation-21-1-c-iii">
+<Pnumber>iii</Pnumber>
+<P4para>
+<Text>to monitor the relevant person’s compliance with those recommendations.</Text>
+</P4para></P4>
+</P3para></P3>
+</P2para>
+</P2>
+<P2 DocumentURI="http://www.legislation.gov.uk/uksi/2017/692/regulation/21/2/made" IdURI="http://www.legislation.gov.uk/id/uksi/2017/692/regulation/21/2" id="regulation-21-2">
+<Pnumber>2</Pnumber>
+<P2para>
+<Text>For the purposes of paragraph (1)(b)—</Text>
+<P3 DocumentURI="http://www.legislation.gov.uk/uksi/2017/692/regulation/21/2/a/made" IdURI="http://www.legislation.gov.uk/id/uksi/2017/692/regulation/21/2/a" id="regulation-21-2-a">
+<Pnumber>a</Pnumber>
+<P3para>
+<Text>“screening” means an assessment of—</Text>
+<P4 DocumentURI="http://www.legislation.gov.uk/uksi/2017/692/regulation/21/2/a/i/made" IdURI="http://www.legislation.gov.uk/id/uksi/2017/692/regulation/21/2/a/i" id="regulation-21-2-a-i">
+<Pnumber>i</Pnumber>
+<P4para>
+<Text>the skills, knowledge and expertise of the individual to carry out their functions effectively;</Text>
+</P4para></P4>
+<P4 DocumentURI="http://www.legislation.gov.uk/uksi/2017/692/regulation/21/2/a/ii/made" IdURI="http://www.legislation.gov.uk/id/uksi/2017/692/regulation/21/2/a/ii" id="regulation-21-2-a-ii">
+<Pnumber>ii</Pnumber>
+<P4para>
+<Text>the conduct and integrity of the individual;</Text>
+</P4para></P4>
+</P3para></P3>
+<P3 DocumentURI="http://www.legislation.gov.uk/uksi/2017/692/regulation/21/2/b/made" IdURI="http://www.legislation.gov.uk/id/uksi/2017/692/regulation/21/2/b" id="regulation-21-2-b">
+<Pnumber>b</Pnumber>
+<P3para>
+<Text>a relevant employee is an employee whose work is—</Text>
+<P4 DocumentURI="http://www.legislation.gov.uk/uksi/2017/692/regulation/21/2/b/i/made" IdURI="http://www.legislation.gov.uk/id/uksi/2017/692/regulation/21/2/b/i" id="regulation-21-2-b-i">
+<Pnumber>i</Pnumber>
+<P4para>
+<Text>relevant to the relevant person’s compliance with any requirement in these Regulations, or</Text>
+</P4para></P4>
+<P4 DocumentURI="http://www.legislation.gov.uk/uksi/2017/692/regulation/21/2/b/ii/made" IdURI="http://www.legislation.gov.uk/id/uksi/2017/692/regulation/21/2/b/ii" id="regulation-21-2-b-ii">
+<Pnumber>ii</Pnumber>
+<P4para>
+<Text>otherwise capable of contributing to the—</Text>
+<P5 DocumentURI="http://www.legislation.gov.uk/uksi/2017/692/regulation/21/2/b/ii/aa/made" IdURI="http://www.legislation.gov.uk/id/uksi/2017/692/regulation/21/2/b/ii/aa" id="regulation-21-2-b-ii-aa">
+<Pnumber>aa</Pnumber>
+<P5para><Text>identification or mitigation of the risks of money laundering and terrorist financing to which the relevant person’s business is subject, or</Text>
+</P5para>
+</P5>
+<P5 DocumentURI="http://www.legislation.gov.uk/uksi/2017/692/regulation/21/2/b/ii/bb/made" IdURI="http://www.legislation.gov.uk/id/uksi/2017/692/regulation/21/2/b/ii/bb" id="regulation-21-2-b-ii-bb">
+<Pnumber>bb</Pnumber>
+<P5para><Text>prevention or detection of money laundering and terrorist financing in relation to the relevant person’s business.</Text>
+</P5para>
+</P5>
+</P4para></P4>
+</P3para></P3>
+</P2para>
+</P2>
+<P2 DocumentURI="http://www.legislation.gov.uk/uksi/2017/692/regulation/21/3/made" IdURI="http://www.legislation.gov.uk/id/uksi/2017/692/regulation/21/3" id="regulation-21-3">
+<Pnumber>3</Pnumber>
+<P2para>
+<Text>An individual in the relevant person’s firm must be appointed as a nominated officer.</Text>
+</P2para>
+</P2>
+<P2 DocumentURI="http://www.legislation.gov.uk/uksi/2017/692/regulation/21/4/made" IdURI="http://www.legislation.gov.uk/id/uksi/2017/692/regulation/21/4" id="regulation-21-4">
+<Pnumber>4</Pnumber>
+<P2para>
+<Text>A relevant person must, within 14 days of the appointment, inform its supervisory authority of—</Text>
+<P3 DocumentURI="http://www.legislation.gov.uk/uksi/2017/692/regulation/21/4/a/made" IdURI="http://www.legislation.gov.uk/id/uksi/2017/692/regulation/21/4/a" id="regulation-21-4-a">
+<Pnumber>a</Pnumber>
+<P3para>
+<Text>the identity of the individual first appointed under paragraph (1)(a);</Text>
+</P3para></P3>
+<P3 DocumentURI="http://www.legislation.gov.uk/uksi/2017/692/regulation/21/4/b/made" IdURI="http://www.legislation.gov.uk/id/uksi/2017/692/regulation/21/4/b" id="regulation-21-4-b">
+<Pnumber>b</Pnumber>
+<P3para>
+<Text>the identity of the individual first appointed under paragraph (3); and</Text>
+</P3para></P3>
+<P3 DocumentURI="http://www.legislation.gov.uk/uksi/2017/692/regulation/21/4/c/made" IdURI="http://www.legislation.gov.uk/id/uksi/2017/692/regulation/21/4/c" id="regulation-21-4-c">
+<Pnumber>c</Pnumber>
+<P3para>
+<Text>of any subsequent appointment to either of those positions.</Text>
+</P3para></P3>
+</P2para>
+</P2>
+<P2 DocumentURI="http://www.legislation.gov.uk/uksi/2017/692/regulation/21/5/made" IdURI="http://www.legislation.gov.uk/id/uksi/2017/692/regulation/21/5" id="regulation-21-5">
+<Pnumber>5</Pnumber>
+<P2para>
+<Text>Where a disclosure is made to the nominated officer, that officer must consider it in the light of any relevant information which is available to the relevant person and determine whether it gives rise to knowledge or suspicion or reasonable grounds for knowledge or suspicion that a person is engaged in money laundering or terrorist financing.</Text>
+</P2para>
+</P2>
+<P2 DocumentURI="http://www.legislation.gov.uk/uksi/2017/692/regulation/21/6/made" IdURI="http://www.legislation.gov.uk/id/uksi/2017/692/regulation/21/6" id="regulation-21-6">
+<Pnumber>6</Pnumber>
+<P2para>
+<Text>Paragraphs (1) and (3) do not apply where the relevant person is an individual who neither employs nor acts in association with any other person.</Text>
+</P2para>
+</P2>
+<P2 DocumentURI="http://www.legislation.gov.uk/uksi/2017/692/regulation/21/7/made" IdURI="http://www.legislation.gov.uk/id/uksi/2017/692/regulation/21/7" id="regulation-21-7">
+<Pnumber>7</Pnumber>
+<P2para>
+<Text>A relevant person who is an electronic money issuer or a payment service provider must appoint an individual to monitor and manage compliance with, and the internal communication of, the policies, controls and procedures adopted by the relevant person under regulation <InternalLink Ref="regulation-19-1" id="i00241" IdURI="http://www.legislation.gov.uk/id/uksi/2017/692/regulation/19/1" DocumentURI="http://www.legislation.gov.uk/uksi/2017/692/regulation/19/1/made">19(1)</InternalLink>, and in particular to—</Text>
+<P3 DocumentURI="http://www.legislation.gov.uk/uksi/2017/692/regulation/21/7/a/made" IdURI="http://www.legislation.gov.uk/id/uksi/2017/692/regulation/21/7/a" id="regulation-21-7-a">
+<Pnumber>a</Pnumber>
+<P3para>
+<Text>identify any situations of higher risk of money laundering or terrorist financing;</Text>
+</P3para></P3>
+<P3 DocumentURI="http://www.legislation.gov.uk/uksi/2017/692/regulation/21/7/b/made" IdURI="http://www.legislation.gov.uk/id/uksi/2017/692/regulation/21/7/b" id="regulation-21-7-b">
+<Pnumber>b</Pnumber>
+<P3para>
+<Text>maintain a record of its policies, controls and procedures, risk assessment and risk management including the application of such policies and procedures;</Text>
+</P3para></P3>
+<P3 DocumentURI="http://www.legislation.gov.uk/uksi/2017/692/regulation/21/7/c/made" IdURI="http://www.legislation.gov.uk/id/uksi/2017/692/regulation/21/7/c" id="regulation-21-7-c">
+<Pnumber>c</Pnumber>
+<P3para>
+<Text>apply measures to ensure that its policies, controls and procedures are taken into account in all relevant functions including in the development of new products, dealing with new customers and in changes to business activities; and</Text>
+</P3para></P3>
+<P3 DocumentURI="http://www.legislation.gov.uk/uksi/2017/692/regulation/21/7/d/made" IdURI="http://www.legislation.gov.uk/id/uksi/2017/692/regulation/21/7/d" id="regulation-21-7-d">
+<Pnumber>d</Pnumber>
+<P3para>
+<Text>provide information to senior management about the operation and effectiveness of its policies, controls and procedures whenever appropriate and at least annually.</Text>
+</P3para></P3>
+</P2para>
+</P2>
+<P2 DocumentURI="http://www.legislation.gov.uk/uksi/2017/692/regulation/21/8/made" IdURI="http://www.legislation.gov.uk/id/uksi/2017/692/regulation/21/8" id="regulation-21-8">
+<Pnumber>8</Pnumber>
+<P2para>
+<Text>A relevant person must establish and maintain systems which enable it to respond fully and rapidly to enquiries from any person specified in paragraph <InternalLink Ref="regulation-21-9" id="i00242" IdURI="http://www.legislation.gov.uk/id/uksi/2017/692/regulation/21/9" DocumentURI="http://www.legislation.gov.uk/uksi/2017/692/regulation/21/9/made">(9)</InternalLink> as to—</Text>
+<P3 DocumentURI="http://www.legislation.gov.uk/uksi/2017/692/regulation/21/8/a/made" IdURI="http://www.legislation.gov.uk/id/uksi/2017/692/regulation/21/8/a" id="regulation-21-8-a">
+<Pnumber>a</Pnumber>
+<P3para>
+<Text>whether it maintains, or has maintained during the previous five years, a business relationship with any person; and</Text>
+</P3para></P3>
+<P3 DocumentURI="http://www.legislation.gov.uk/uksi/2017/692/regulation/21/8/b/made" IdURI="http://www.legislation.gov.uk/id/uksi/2017/692/regulation/21/8/b" id="regulation-21-8-b">
+<Pnumber>b</Pnumber>
+<P3para>
+<Text>the nature of that relationship.</Text>
+</P3para></P3>
+</P2para>
+</P2>
+<P2 DocumentURI="http://www.legislation.gov.uk/uksi/2017/692/regulation/21/9/made" IdURI="http://www.legislation.gov.uk/id/uksi/2017/692/regulation/21/9" id="regulation-21-9">
+<Pnumber>9</Pnumber>
+<P2para>
+<Text>The persons specified in this paragraph are—</Text>
+<P3 DocumentURI="http://www.legislation.gov.uk/uksi/2017/692/regulation/21/9/a/made" IdURI="http://www.legislation.gov.uk/id/uksi/2017/692/regulation/21/9/a" id="regulation-21-9-a">
+<Pnumber>a</Pnumber>
+<P3para>
+<Text>financial investigators accredited under section 3 of the Proceeds of Crime Act 2002 (accreditation and training)<FootnoteRef Ref="f00069"/>;</Text>
+</P3para></P3>
+<P3 DocumentURI="http://www.legislation.gov.uk/uksi/2017/692/regulation/21/9/b/made" IdURI="http://www.legislation.gov.uk/id/uksi/2017/692/regulation/21/9/b" id="regulation-21-9-b">
+<Pnumber>b</Pnumber>
+<P3para>
+<Text>persons acting on behalf of the Scottish Ministers in their capacity as an enforcement authority under that Act; and</Text>
+</P3para></P3>
+<P3 DocumentURI="http://www.legislation.gov.uk/uksi/2017/692/regulation/21/9/c/made" IdURI="http://www.legislation.gov.uk/id/uksi/2017/692/regulation/21/9/c" id="regulation-21-9-c">
+<Pnumber>c</Pnumber>
+<P3para>
+<Text>constables or equivalent officers of any law enforcement authority.</Text>
+</P3para></P3>
+</P2para>
+</P2>
+<P2 DocumentURI="http://www.legislation.gov.uk/uksi/2017/692/regulation/21/10/made" IdURI="http://www.legislation.gov.uk/id/uksi/2017/692/regulation/21/10" id="regulation-21-10">
+<Pnumber>10</Pnumber>
+<P2para>
+<Text>In determining what is appropriate with regard to the size and nature of its business, a relevant person—</Text>
+<P3 DocumentURI="http://www.legislation.gov.uk/uksi/2017/692/regulation/21/10/a/made" IdURI="http://www.legislation.gov.uk/id/uksi/2017/692/regulation/21/10/a" id="regulation-21-10-a">
+<Pnumber>a</Pnumber>
+<P3para>
+<Text>must take into account its risk assessment under regulation <InternalLink Ref="regulation-18-1" id="i00243" IdURI="http://www.legislation.gov.uk/id/uksi/2017/692/regulation/18/1" DocumentURI="http://www.legislation.gov.uk/uksi/2017/692/regulation/18/1/made">18(1)</InternalLink>; and</Text>
+</P3para></P3>
+<P3 DocumentURI="http://www.legislation.gov.uk/uksi/2017/692/regulation/21/10/b/made" IdURI="http://www.legislation.gov.uk/id/uksi/2017/692/regulation/21/10/b" id="regulation-21-10-b">
+<Pnumber>b</Pnumber>
+<P3para>
+<Text>may take into account any guidance which has been—</Text>
+<P4 DocumentURI="http://www.legislation.gov.uk/uksi/2017/692/regulation/21/10/b/i/made" IdURI="http://www.legislation.gov.uk/id/uksi/2017/692/regulation/21/10/b/i" id="regulation-21-10-b-i">
+<Pnumber>i</Pnumber>
+<P4para>
+<Text>issued by the FCA; or</Text>
+</P4para></P4>
+<P4 DocumentURI="http://www.legislation.gov.uk/uksi/2017/692/regulation/21/10/b/ii/made" IdURI="http://www.legislation.gov.uk/id/uksi/2017/692/regulation/21/10/b/ii" id="regulation-21-10-b-ii">
+<Pnumber>ii</Pnumber>
+<P4para>
+<Text>issued by any other supervisory authority or appropriate body and approved by the Treasury.</Text>
+</P4para></P4>
+</P3para></P3>
+</P2para>
+</P2>
+</P1para>
+</P1>
+</P1group>
+<P1group>
+<Title>Central contact points: electronic money issuers and payment service providers</Title>
+<P1 DocumentURI="http://www.legislation.gov.uk/uksi/2017/692/regulation/22/made" IdURI="http://www.legislation.gov.uk/id/uksi/2017/692/regulation/22" id="regulation-22">
+<Pnumber>22</Pnumber>
+<P1para>
+<P2 DocumentURI="http://www.legislation.gov.uk/uksi/2017/692/regulation/22/1/made" IdURI="http://www.legislation.gov.uk/id/uksi/2017/692/regulation/22/1" id="regulation-22-1">
+<Pnumber>1</Pnumber>
+<P2para><Text>An electronic money issuer or a payment service provider to which paragraph <InternalLink Ref="regulation-22-2" id="i00245" IdURI="http://www.legislation.gov.uk/id/uksi/2017/692/regulation/22/2" DocumentURI="http://www.legislation.gov.uk/uksi/2017/692/regulation/22/2/made">(2)</InternalLink> applies must, if requested by its supervisory authority, appoint a person to act as a central contact point in the United Kingdom for its supervisory authority on any issue relating to the prevention of money laundering or terrorist financing.</Text>
+</P2para>
+</P2>
+<P2 DocumentURI="http://www.legislation.gov.uk/uksi/2017/692/regulation/22/2/made" IdURI="http://www.legislation.gov.uk/id/uksi/2017/692/regulation/22/2" id="regulation-22-2">
+<Pnumber>2</Pnumber>
+<P2para>
+<Text>This paragraph applies to any electronic money issuer or payment service provider which—</Text>
+<P3 DocumentURI="http://www.legislation.gov.uk/uksi/2017/692/regulation/22/2/a/made" IdURI="http://www.legislation.gov.uk/id/uksi/2017/692/regulation/22/2/a" id="regulation-22-2-a">
+<Pnumber>a</Pnumber>
+<P3para>
+<Text>is established in the United Kingdom otherwise than by a branch; and</Text>
+</P3para></P3>
+<P3 DocumentURI="http://www.legislation.gov.uk/uksi/2017/692/regulation/22/2/b/made" IdURI="http://www.legislation.gov.uk/id/uksi/2017/692/regulation/22/2/b" id="regulation-22-2-b">
+<Pnumber>b</Pnumber>
+<P3para>
+<Text>has its head office in an EEA state other than the United Kingdom.</Text>
+</P3para></P3>
+</P2para>
+</P2>
+</P1para>
+</P1>
+</P1group>
+<P1group>
+<Title>Requirement on authorised person to inform the FCA</Title>
+<P1 DocumentURI="http://www.legislation.gov.uk/uksi/2017/692/regulation/23/made" IdURI="http://www.legislation.gov.uk/id/uksi/2017/692/regulation/23" id="regulation-23">
+<Pnumber>23</Pnumber>
+<P1para>
+<P2 DocumentURI="http://www.legislation.gov.uk/uksi/2017/692/regulation/23/1/made" IdURI="http://www.legislation.gov.uk/id/uksi/2017/692/regulation/23/1" id="regulation-23-1">
+<Pnumber>1</Pnumber>
+<P2para><Text>An authorised person whose supervisory authority is the FCA must, before acting as a money service business or a trust or company service provider or within 28 days of so doing, inform the FCA that it intends, or has begun, to act as such.</Text>
+</P2para>
+</P2>
+<P2 DocumentURI="http://www.legislation.gov.uk/uksi/2017/692/regulation/23/2/made" IdURI="http://www.legislation.gov.uk/id/uksi/2017/692/regulation/23/2" id="regulation-23-2">
+<Pnumber>2</Pnumber>
+<P2para>
+<Text>Paragraph (1) does not apply to an authorised person which—</Text>
+<P3 DocumentURI="http://www.legislation.gov.uk/uksi/2017/692/regulation/23/2/a/made" IdURI="http://www.legislation.gov.uk/id/uksi/2017/692/regulation/23/2/a" id="regulation-23-2-a">
+<Pnumber>a</Pnumber>
+<P3para>
+<Text>immediately before the day on which these Regulations come into force (“the relevant date”) was acting as a money service business or a trust or company service provider and continues to act as such after that date; and</Text>
+</P3para></P3>
+<P3 DocumentURI="http://www.legislation.gov.uk/uksi/2017/692/regulation/23/2/b/made" IdURI="http://www.legislation.gov.uk/id/uksi/2017/692/regulation/23/2/b" id="regulation-23-2-b">
+<Pnumber>b</Pnumber>
+<P3para>
+<Text>informs the FCA that it is acting as such within 30 days of the relevant date.</Text>
+</P3para></P3>
+</P2para>
+</P2>
+<P2 DocumentURI="http://www.legislation.gov.uk/uksi/2017/692/regulation/23/3/made" IdURI="http://www.legislation.gov.uk/id/uksi/2017/692/regulation/23/3" id="regulation-23-3">
+<Pnumber>3</Pnumber>
+<P2para>
+<Text>Where an authorised person whose supervisory authority is the FCA ceases to act as a money service business or a trust or company service provider, it must within 28 days inform the FCA.</Text>
+</P2para>
+</P2>
+<P2 DocumentURI="http://www.legislation.gov.uk/uksi/2017/692/regulation/23/4/made" IdURI="http://www.legislation.gov.uk/id/uksi/2017/692/regulation/23/4" id="regulation-23-4">
+<Pnumber>4</Pnumber>
+<P2para>
+<Text>Any requirement imposed by this regulation is to be treated as if it were a requirement imposed by or under FSMA.</Text>
+</P2para>
+</P2>
+<P2 DocumentURI="http://www.legislation.gov.uk/uksi/2017/692/regulation/23/5/made" IdURI="http://www.legislation.gov.uk/id/uksi/2017/692/regulation/23/5" id="regulation-23-5">
+<Pnumber>5</Pnumber>
+<P2para>
+<Text>Any information to be provided to the FCA under this regulation must be in such form or verified in such manner as it may specify.</Text>
+</P2para>
+</P2>
+</P1para>
+</P1>
+</P1group>
+<P1group>
+<Title>Training</Title>
+<P1 DocumentURI="http://www.legislation.gov.uk/uksi/2017/692/regulation/24/made" IdURI="http://www.legislation.gov.uk/id/uksi/2017/692/regulation/24" id="regulation-24">
+<Pnumber>24</Pnumber>
+<P1para>
+<P2 DocumentURI="http://www.legislation.gov.uk/uksi/2017/692/regulation/24/1/made" IdURI="http://www.legislation.gov.uk/id/uksi/2017/692/regulation/24/1" id="regulation-24-1">
+<Pnumber>1</Pnumber>
+<P2para><Text>A relevant person must—</Text>
+<P3 DocumentURI="http://www.legislation.gov.uk/uksi/2017/692/regulation/24/1/a/made" IdURI="http://www.legislation.gov.uk/id/uksi/2017/692/regulation/24/1/a" id="regulation-24-1-a">
+<Pnumber>a</Pnumber>
+<P3para>
+<Text>take appropriate measures to ensure that its relevant employees are—</Text>
+<P4 DocumentURI="http://www.legislation.gov.uk/uksi/2017/692/regulation/24/1/a/i/made" IdURI="http://www.legislation.gov.uk/id/uksi/2017/692/regulation/24/1/a/i" id="regulation-24-1-a-i">
+<Pnumber>i</Pnumber>
+<P4para>
+<Text>made aware of the law relating to money laundering and terrorist financing, and to the requirements of data protection, which are relevant to the implementation of these Regulations; and</Text>
+</P4para></P4>
+<P4 DocumentURI="http://www.legislation.gov.uk/uksi/2017/692/regulation/24/1/a/ii/made" IdURI="http://www.legislation.gov.uk/id/uksi/2017/692/regulation/24/1/a/ii" id="regulation-24-1-a-ii">
+<Pnumber>ii</Pnumber>
+<P4para>
+<Text>regularly given training in how to recognise and deal with transactions and other activities or situations which may be related to money laundering or terrorist financing;</Text>
+</P4para></P4>
+</P3para></P3>
+<P3 DocumentURI="http://www.legislation.gov.uk/uksi/2017/692/regulation/24/1/b/made" IdURI="http://www.legislation.gov.uk/id/uksi/2017/692/regulation/24/1/b" id="regulation-24-1-b">
+<Pnumber>b</Pnumber>
+<P3para>
+<Text>maintain a record in writing of the measures taken under sub-paragraph (a), and in particular, of the training given to its relevant employees.</Text>
+</P3para></P3>
+</P2para>
+</P2>
+<P2 DocumentURI="http://www.legislation.gov.uk/uksi/2017/692/regulation/24/2/made" IdURI="http://www.legislation.gov.uk/id/uksi/2017/692/regulation/24/2" id="regulation-24-2">
+<Pnumber>2</Pnumber>
+<P2para>
+<Text>For the purposes of paragraph (1), a relevant employee is an employee whose work is—</Text>
+<P3 DocumentURI="http://www.legislation.gov.uk/uksi/2017/692/regulation/24/2/a/made" IdURI="http://www.legislation.gov.uk/id/uksi/2017/692/regulation/24/2/a" id="regulation-24-2-a">
+<Pnumber>a</Pnumber>
+<P3para>
+<Text>relevant to the relevant person’s compliance with any requirement in these Regulations, or</Text>
+</P3para></P3>
+<P3 DocumentURI="http://www.legislation.gov.uk/uksi/2017/692/regulation/24/2/b/made" IdURI="http://www.legislation.gov.uk/id/uksi/2017/692/regulation/24/2/b" id="regulation-24-2-b">
+<Pnumber>b</Pnumber>
+<P3para>
+<Text>otherwise capable of contributing to the—</Text>
+<P4 DocumentURI="http://www.legislation.gov.uk/uksi/2017/692/regulation/24/2/b/i/made" IdURI="http://www.legislation.gov.uk/id/uksi/2017/692/regulation/24/2/b/i" id="regulation-24-2-b-i">
+<Pnumber>i</Pnumber>
+<P4para>
+<Text>identification or mitigation of the risk of money laundering and terrorist financing to which the relevant person’s business is subject; or</Text>
+</P4para></P4>
+<P4 DocumentURI="http://www.legislation.gov.uk/uksi/2017/692/regulation/24/2/b/ii/made" IdURI="http://www.legislation.gov.uk/id/uksi/2017/692/regulation/24/2/b/ii" id="regulation-24-2-b-ii">
+<Pnumber>ii</Pnumber>
+<P4para>
+<Text>prevention or detection of money laundering and terrorist financing in relation to the relevant person’s business.</Text>
+</P4para></P4>
+</P3para></P3>
+</P2para>
+</P2>
+<P2 DocumentURI="http://www.legislation.gov.uk/uksi/2017/692/regulation/24/3/made" IdURI="http://www.legislation.gov.uk/id/uksi/2017/692/regulation/24/3" id="regulation-24-3">
+<Pnumber>3</Pnumber>
+<P2para>
+<Text>In determining what measures are appropriate under paragraph <InternalLink Ref="regulation-24-1" id="i00248" IdURI="http://www.legislation.gov.uk/id/uksi/2017/692/regulation/24/1" DocumentURI="http://www.legislation.gov.uk/uksi/2017/692/regulation/24/1/made">(1)</InternalLink>, a relevant person—</Text>
+<P3 DocumentURI="http://www.legislation.gov.uk/uksi/2017/692/regulation/24/3/a/made" IdURI="http://www.legislation.gov.uk/id/uksi/2017/692/regulation/24/3/a" id="regulation-24-3-a">
+<Pnumber>a</Pnumber>
+<P3para>
+<Text>must take account of—</Text>
+<P4 DocumentURI="http://www.legislation.gov.uk/uksi/2017/692/regulation/24/3/a/i/made" IdURI="http://www.legislation.gov.uk/id/uksi/2017/692/regulation/24/3/a/i" id="regulation-24-3-a-i">
+<Pnumber>i</Pnumber>
+<P4para>
+<Text>the nature of its business;</Text>
+</P4para></P4>
+<P4 DocumentURI="http://www.legislation.gov.uk/uksi/2017/692/regulation/24/3/a/ii/made" IdURI="http://www.legislation.gov.uk/id/uksi/2017/692/regulation/24/3/a/ii" id="regulation-24-3-a-ii">
+<Pnumber>ii</Pnumber>
+<P4para>
+<Text>its size;</Text>
+</P4para></P4>
+<P4 DocumentURI="http://www.legislation.gov.uk/uksi/2017/692/regulation/24/3/a/iii/made" IdURI="http://www.legislation.gov.uk/id/uksi/2017/692/regulation/24/3/a/iii" id="regulation-24-3-a-iii">
+<Pnumber>iii</Pnumber>
+<P4para>
+<Text>the nature and extent of the risks of money laundering and terrorist financing to which its business is subject; and</Text>
+</P4para></P4>
+</P3para></P3>
+<P3 DocumentURI="http://www.legislation.gov.uk/uksi/2017/692/regulation/24/3/b/made" IdURI="http://www.legislation.gov.uk/id/uksi/2017/692/regulation/24/3/b" id="regulation-24-3-b">
+<Pnumber>b</Pnumber>
+<P3para>
+<Text>may take into account any guidance which has been—</Text>
+<P4 DocumentURI="http://www.legislation.gov.uk/uksi/2017/692/regulation/24/3/b/i/made" IdURI="http://www.legislation.gov.uk/id/uksi/2017/692/regulation/24/3/b/i" id="regulation-24-3-b-i">
+<Pnumber>i</Pnumber>
+<P4para>
+<Text>issued by the FCA; or</Text>
+</P4para></P4>
+<P4 DocumentURI="http://www.legislation.gov.uk/uksi/2017/692/regulation/24/3/b/ii/made" IdURI="http://www.legislation.gov.uk/id/uksi/2017/692/regulation/24/3/b/ii" id="regulation-24-3-b-ii">
+<Pnumber>ii</Pnumber>
+<P4para>
+<Text>issued by any other supervisory authority or appropriate body and approved by the Treasury.</Text>
+</P4para></P4>
+</P3para></P3>
+</P2para>
+</P2>
+</P1para>
+</P1>
+</P1group>
+<P1group>
+<Title>Supervisory action</Title>
+<P1 DocumentURI="http://www.legislation.gov.uk/uksi/2017/692/regulation/25/made" IdURI="http://www.legislation.gov.uk/id/uksi/2017/692/regulation/25" id="regulation-25">
+<Pnumber>25</Pnumber>
+<P1para>
+<P2 DocumentURI="http://www.legislation.gov.uk/uksi/2017/692/regulation/25/1/made" IdURI="http://www.legislation.gov.uk/id/uksi/2017/692/regulation/25/1" id="regulation-25-1">
+<Pnumber>1</Pnumber>
+<P2para><Text>The supervisory authority must determine whether the additional measures taken under regulation <InternalLink Ref="regulation-20-4" id="i00250" IdURI="http://www.legislation.gov.uk/id/uksi/2017/692/regulation/20/4" DocumentURI="http://www.legislation.gov.uk/uksi/2017/692/regulation/20/4/made">20(4)</InternalLink> by a relevant parent undertaking which is an authorised person or a qualifying parent undertaking (as defined by section 192B of FSMA<FootnoteRef Ref="f00070"/>) are sufficient to handle the risk of money laundering and terrorist financing effectively.</Text>
+</P2para>
+</P2>
+<P2 DocumentURI="http://www.legislation.gov.uk/uksi/2017/692/regulation/25/2/made" IdURI="http://www.legislation.gov.uk/id/uksi/2017/692/regulation/25/2" id="regulation-25-2">
+<Pnumber>2</Pnumber>
+<P2para>
+<Text>If the supervisory authority does not consider the measures referred to in paragraph <InternalLink Ref="regulation-25-1" id="i00251" IdURI="http://www.legislation.gov.uk/id/uksi/2017/692/regulation/25/1" DocumentURI="http://www.legislation.gov.uk/uksi/2017/692/regulation/25/1/made">(1)</InternalLink> to be sufficient, it must consider whether to direct the relevant parent undertaking—</Text>
+<P3 DocumentURI="http://www.legislation.gov.uk/uksi/2017/692/regulation/25/2/a/made" IdURI="http://www.legislation.gov.uk/id/uksi/2017/692/regulation/25/2/a" id="regulation-25-2-a">
+<Pnumber>a</Pnumber>
+<P3para>
+<Text>not to enter into a business relationship with a specified person;</Text>
+</P3para></P3>
+<P3 DocumentURI="http://www.legislation.gov.uk/uksi/2017/692/regulation/25/2/b/made" IdURI="http://www.legislation.gov.uk/id/uksi/2017/692/regulation/25/2/b" id="regulation-25-2-b">
+<Pnumber>b</Pnumber>
+<P3para>
+<Text>not to undertake transactions of a specified description with a specified person;</Text>
+</P3para></P3>
+<P3 DocumentURI="http://www.legislation.gov.uk/uksi/2017/692/regulation/25/2/c/made" IdURI="http://www.legislation.gov.uk/id/uksi/2017/692/regulation/25/2/c" id="regulation-25-2-c">
+<Pnumber>c</Pnumber>
+<P3para>
+<Text>to terminate an existing business relationship with a specified person;</Text>
+</P3para></P3>
+<P3 DocumentURI="http://www.legislation.gov.uk/uksi/2017/692/regulation/25/2/d/made" IdURI="http://www.legislation.gov.uk/id/uksi/2017/692/regulation/25/2/d" id="regulation-25-2-d">
+<Pnumber>d</Pnumber>
+<P3para>
+<Text>to cease any operations in the third country.</Text>
+</P3para></P3>
+<P3 DocumentURI="http://www.legislation.gov.uk/uksi/2017/692/regulation/25/2/e/made" IdURI="http://www.legislation.gov.uk/id/uksi/2017/692/regulation/25/2/e" id="regulation-25-2-e">
+<Pnumber>e</Pnumber>
+<P3para>
+<Text>to ensure that its subsidiary undertaking—</Text>
+<P4 DocumentURI="http://www.legislation.gov.uk/uksi/2017/692/regulation/25/2/e/i/made" IdURI="http://www.legislation.gov.uk/id/uksi/2017/692/regulation/25/2/e/i" id="regulation-25-2-e-i">
+<Pnumber>i</Pnumber>
+<P4para>
+<Text>does not enter into a business relationship with a specified person;</Text>
+</P4para></P4>
+<P4 DocumentURI="http://www.legislation.gov.uk/uksi/2017/692/regulation/25/2/e/ii/made" IdURI="http://www.legislation.gov.uk/id/uksi/2017/692/regulation/25/2/e/ii" id="regulation-25-2-e-ii">
+<Pnumber>ii</Pnumber>
+<P4para>
+<Text>terminates an existing business relationship with a specified person; or</Text>
+</P4para></P4>
+<P4 DocumentURI="http://www.legislation.gov.uk/uksi/2017/692/regulation/25/2/e/iii/made" IdURI="http://www.legislation.gov.uk/id/uksi/2017/692/regulation/25/2/e/iii" id="regulation-25-2-e-iii">
+<Pnumber>iii</Pnumber>
+<P4para>
+<Text>does not undertake transactions of a specified description with a specified person, or ceases any operations in the third country.</Text>
+</P4para></P4>
+</P3para></P3>
+</P2para>
+</P2>
+<P2 DocumentURI="http://www.legislation.gov.uk/uksi/2017/692/regulation/25/3/made" IdURI="http://www.legislation.gov.uk/id/uksi/2017/692/regulation/25/3" id="regulation-25-3">
+<Pnumber>3</Pnumber>
+<P2para>
+<Text>A direction issued under paragraph (2) takes effect—</Text>
+<P3 DocumentURI="http://www.legislation.gov.uk/uksi/2017/692/regulation/25/3/a/made" IdURI="http://www.legislation.gov.uk/id/uksi/2017/692/regulation/25/3/a" id="regulation-25-3-a">
+<Pnumber>a</Pnumber>
+<P3para>
+<Text>immediately, if the notice given under paragraph (6) states that that is the case;</Text>
+</P3para></P3>
+<P3 DocumentURI="http://www.legislation.gov.uk/uksi/2017/692/regulation/25/3/b/made" IdURI="http://www.legislation.gov.uk/id/uksi/2017/692/regulation/25/3/b" id="regulation-25-3-b">
+<Pnumber>b</Pnumber>
+<P3para>
+<Text>on such date as may be specified in the notice; or</Text>
+</P3para></P3>
+<P3 DocumentURI="http://www.legislation.gov.uk/uksi/2017/692/regulation/25/3/c/made" IdURI="http://www.legislation.gov.uk/id/uksi/2017/692/regulation/25/3/c" id="regulation-25-3-c">
+<Pnumber>c</Pnumber>
+<P3para>
+<Text>if no such date is specified in the notice, when the matter to which the notice relates is no longer open to review.</Text>
+</P3para></P3>
+</P2para>
+</P2>
+<P2 DocumentURI="http://www.legislation.gov.uk/uksi/2017/692/regulation/25/4/made" IdURI="http://www.legislation.gov.uk/id/uksi/2017/692/regulation/25/4" id="regulation-25-4">
+<Pnumber>4</Pnumber>
+<P2para>
+<Text>For the purposes of paragraph (3), a matter to which a notice relates is still open to review if—</Text>
+<P3 DocumentURI="http://www.legislation.gov.uk/uksi/2017/692/regulation/25/4/a/made" IdURI="http://www.legislation.gov.uk/id/uksi/2017/692/regulation/25/4/a" id="regulation-25-4-a">
+<Pnumber>a</Pnumber>
+<P3para>
+<Text>the period during which any person may refer the matter to the appropriate tribunal is still running;</Text>
+</P3para></P3>
+<P3 DocumentURI="http://www.legislation.gov.uk/uksi/2017/692/regulation/25/4/b/made" IdURI="http://www.legislation.gov.uk/id/uksi/2017/692/regulation/25/4/b" id="regulation-25-4-b">
+<Pnumber>b</Pnumber>
+<P3para>
+<Text>the matter has been referred to the appropriate tribunal but has not been dealt with;</Text>
+</P3para></P3>
+<P3 DocumentURI="http://www.legislation.gov.uk/uksi/2017/692/regulation/25/4/c/made" IdURI="http://www.legislation.gov.uk/id/uksi/2017/692/regulation/25/4/c" id="regulation-25-4-c">
+<Pnumber>c</Pnumber>
+<P3para>
+<Text>the matter has been referred to the appropriate tribunal and dealt with but the period during which an appeal may be brought against the appropriate tribunal’s decision is still running; or</Text>
+</P3para></P3>
+<P3 DocumentURI="http://www.legislation.gov.uk/uksi/2017/692/regulation/25/4/d/made" IdURI="http://www.legislation.gov.uk/id/uksi/2017/692/regulation/25/4/d" id="regulation-25-4-d">
+<Pnumber>d</Pnumber>
+<P3para>
+<Text>such an appeal has been brought but has not been determined.</Text>
+</P3para></P3>
+</P2para>
+</P2>
+<P2 DocumentURI="http://www.legislation.gov.uk/uksi/2017/692/regulation/25/5/made" IdURI="http://www.legislation.gov.uk/id/uksi/2017/692/regulation/25/5" id="regulation-25-5">
+<Pnumber>5</Pnumber>
+<P2para>
+<Text>Where the FCA proposes to issue a direction under paragraph <InternalLink Ref="regulation-25-2" id="i00252" IdURI="http://www.legislation.gov.uk/id/uksi/2017/692/regulation/25/2" DocumentURI="http://www.legislation.gov.uk/uksi/2017/692/regulation/25/2/made">(2)</InternalLink> to a PRA-authorised person or to a person who has a qualifying relationship with a PRA-authorised person, it must consult the PRA.</Text>
+</P2para>
+</P2>
+<P2 DocumentURI="http://www.legislation.gov.uk/uksi/2017/692/regulation/25/6/made" IdURI="http://www.legislation.gov.uk/id/uksi/2017/692/regulation/25/6" id="regulation-25-6">
+<Pnumber>6</Pnumber>
+<P2para>
+<Text>If the supervisory authority issues a direction under paragraph (2) it must give the relevant parent undertaking (“A”) a notice in writing.</Text>
+</P2para>
+</P2>
+<P2 DocumentURI="http://www.legislation.gov.uk/uksi/2017/692/regulation/25/7/made" IdURI="http://www.legislation.gov.uk/id/uksi/2017/692/regulation/25/7" id="regulation-25-7">
+<Pnumber>7</Pnumber>
+<P2para>
+<Text>The notice must—</Text>
+<P3 DocumentURI="http://www.legislation.gov.uk/uksi/2017/692/regulation/25/7/a/made" IdURI="http://www.legislation.gov.uk/id/uksi/2017/692/regulation/25/7/a" id="regulation-25-7-a">
+<Pnumber>a</Pnumber>
+<P3para>
+<Text>give details of the direction;</Text>
+</P3para></P3>
+<P3 DocumentURI="http://www.legislation.gov.uk/uksi/2017/692/regulation/25/7/b/made" IdURI="http://www.legislation.gov.uk/id/uksi/2017/692/regulation/25/7/b" id="regulation-25-7-b">
+<Pnumber>b</Pnumber>
+<P3para>
+<Text>state the supervisory authority’s reasons for issuing the direction;</Text>
+</P3para></P3>
+<P3 DocumentURI="http://www.legislation.gov.uk/uksi/2017/692/regulation/25/7/c/made" IdURI="http://www.legislation.gov.uk/id/uksi/2017/692/regulation/25/7/c" id="regulation-25-7-c">
+<Pnumber>c</Pnumber>
+<P3para>
+<Text>inform A that A may make representations to the supervisory authority within such period as may be specified in the notice (whether or not A has referred the matter to the appropriate tribunal);</Text>
+</P3para></P3>
+<P3 DocumentURI="http://www.legislation.gov.uk/uksi/2017/692/regulation/25/7/d/made" IdURI="http://www.legislation.gov.uk/id/uksi/2017/692/regulation/25/7/d" id="regulation-25-7-d">
+<Pnumber>d</Pnumber>
+<P3para>
+<Text>inform A of when the direction takes effect; and</Text>
+</P3para></P3>
+<P3 DocumentURI="http://www.legislation.gov.uk/uksi/2017/692/regulation/25/7/e/made" IdURI="http://www.legislation.gov.uk/id/uksi/2017/692/regulation/25/7/e" id="regulation-25-7-e">
+<Pnumber>e</Pnumber>
+<P3para>
+<Text>inform A of A’s right to refer the matter to the appropriate tribunal.</Text>
+</P3para></P3>
+</P2para>
+</P2>
+<P2 DocumentURI="http://www.legislation.gov.uk/uksi/2017/692/regulation/25/8/made" IdURI="http://www.legislation.gov.uk/id/uksi/2017/692/regulation/25/8" id="regulation-25-8">
+<Pnumber>8</Pnumber>
+<P2para>
+<Text>The supervisory authority may extend the period allowed under the notice for making representations.</Text>
+</P2para>
+</P2>
+<P2 DocumentURI="http://www.legislation.gov.uk/uksi/2017/692/regulation/25/9/made" IdURI="http://www.legislation.gov.uk/id/uksi/2017/692/regulation/25/9" id="regulation-25-9">
+<Pnumber>9</Pnumber>
+<P2para>
+<Text>If, having considered any representations made by A, the supervisory authority decides—</Text>
+<P3 DocumentURI="http://www.legislation.gov.uk/uksi/2017/692/regulation/25/9/a/made" IdURI="http://www.legislation.gov.uk/id/uksi/2017/692/regulation/25/9/a" id="regulation-25-9-a">
+<Pnumber>a</Pnumber>
+<P3para>
+<Text>to issue the direction, or</Text>
+</P3para></P3>
+<P3 DocumentURI="http://www.legislation.gov.uk/uksi/2017/692/regulation/25/9/b/made" IdURI="http://www.legislation.gov.uk/id/uksi/2017/692/regulation/25/9/b" id="regulation-25-9-b">
+<Pnumber>b</Pnumber>
+<P3para>
+<Text>if the direction has been issued, not to rescind the direction,</Text>
+</P3para></P3>
+<Text>it must give A notice in writing.</Text>
+</P2para>
+</P2>
+<P2 DocumentURI="http://www.legislation.gov.uk/uksi/2017/692/regulation/25/10/made" IdURI="http://www.legislation.gov.uk/id/uksi/2017/692/regulation/25/10" id="regulation-25-10">
+<Pnumber>10</Pnumber>
+<P2para>
+<Text>If, having considered any representations made by A, the supervisory authority decides—</Text>
+<P3 DocumentURI="http://www.legislation.gov.uk/uksi/2017/692/regulation/25/10/a/made" IdURI="http://www.legislation.gov.uk/id/uksi/2017/692/regulation/25/10/a" id="regulation-25-10-a">
+<Pnumber>a</Pnumber>
+<P3para>
+<Text>not to issue the direction,</Text>
+</P3para></P3>
+<P3 DocumentURI="http://www.legislation.gov.uk/uksi/2017/692/regulation/25/10/b/made" IdURI="http://www.legislation.gov.uk/id/uksi/2017/692/regulation/25/10/b" id="regulation-25-10-b">
+<Pnumber>b</Pnumber>
+<P3para>
+<Text>to issue a different direction, or</Text>
+</P3para></P3>
+<P3 DocumentURI="http://www.legislation.gov.uk/uksi/2017/692/regulation/25/10/c/made" IdURI="http://www.legislation.gov.uk/id/uksi/2017/692/regulation/25/10/c" id="regulation-25-10-c">
+<Pnumber>c</Pnumber>
+<P3para>
+<Text>to rescind a direction which has effect,</Text>
+</P3para></P3>
+<Text>it must give A notice in writing.</Text>
+</P2para>
+</P2>
+<P2 DocumentURI="http://www.legislation.gov.uk/uksi/2017/692/regulation/25/11/made" IdURI="http://www.legislation.gov.uk/id/uksi/2017/692/regulation/25/11" id="regulation-25-11">
+<Pnumber>11</Pnumber>
+<P2para>
+<Text>A notice under paragraph (9) must inform A of A’s right to refer the matter to the appropriate tribunal.</Text>
+</P2para>
+</P2>
+<P2 DocumentURI="http://www.legislation.gov.uk/uksi/2017/692/regulation/25/12/made" IdURI="http://www.legislation.gov.uk/id/uksi/2017/692/regulation/25/12" id="regulation-25-12">
+<Pnumber>12</Pnumber>
+<P2para>
+<Text>A notice under paragraph (10)(b) must comply with paragraph (7).</Text>
+</P2para>
+</P2>
+<P2 DocumentURI="http://www.legislation.gov.uk/uksi/2017/692/regulation/25/13/made" IdURI="http://www.legislation.gov.uk/id/uksi/2017/692/regulation/25/13" id="regulation-25-13">
+<Pnumber>13</Pnumber>
+<P2para>
+<Text>If a notice informs A of A’s right to refer a matter to the appropriate tribunal, it must give an indication of the procedure on such a reference.</Text>
+</P2para>
+</P2>
+<P2 DocumentURI="http://www.legislation.gov.uk/uksi/2017/692/regulation/25/14/made" IdURI="http://www.legislation.gov.uk/id/uksi/2017/692/regulation/25/14" id="regulation-25-14">
+<Pnumber>14</Pnumber>
+<P2para>
+<Text>For the purpose of this regulation—</Text>
+<P3 DocumentURI="http://www.legislation.gov.uk/uksi/2017/692/regulation/25/14/a/made" IdURI="http://www.legislation.gov.uk/id/uksi/2017/692/regulation/25/14/a" id="regulation-25-14-a">
+<Pnumber>a</Pnumber>
+<P3para>
+<Text>“appropriate tribunal” means—</Text>
+<P4 DocumentURI="http://www.legislation.gov.uk/uksi/2017/692/regulation/25/14/a/i/made" IdURI="http://www.legislation.gov.uk/id/uksi/2017/692/regulation/25/14/a/i" id="regulation-25-14-a-i">
+<Pnumber>i</Pnumber>
+<P4para>
+<Text>the Upper Tribunal, in the case of a direction issued by the FCA;</Text>
+</P4para></P4>
+<P4 DocumentURI="http://www.legislation.gov.uk/uksi/2017/692/regulation/25/14/a/ii/made" IdURI="http://www.legislation.gov.uk/id/uksi/2017/692/regulation/25/14/a/ii" id="regulation-25-14-a-ii">
+<Pnumber>ii</Pnumber>
+<P4para>
+<Text>the First-tier or Upper Tribunal, as provided for in regulation <InternalLink Ref="regulation-99" id="i00253" IdURI="http://www.legislation.gov.uk/id/uksi/2017/692/regulation/99" DocumentURI="http://www.legislation.gov.uk/uksi/2017/692/regulation/99/made">99</InternalLink>, in the case of a direction issued by the Commissioners;</Text>
+</P4para></P4>
+</P3para></P3>
+<P3 DocumentURI="http://www.legislation.gov.uk/uksi/2017/692/regulation/25/14/b/made" IdURI="http://www.legislation.gov.uk/id/uksi/2017/692/regulation/25/14/b" id="regulation-25-14-b">
+<Pnumber>b</Pnumber>
+<P3para>
+<Text>“specified” means specified in the direction.</Text>
+</P3para></P3>
+</P2para>
+</P2>
+</P1para>
+</P1>
+</P1group>
+</Chapter></Part></Body></Secondary><Footnotes><Footnote id="f00064">
+<FootnoteText>
+<Para><Text><Citation URI="http://www.legislation.gov.uk/id/ukpga/2005/19" id="c00178" Class="UnitedKingdomPublicGeneralAct" Year="2005" Number="0019">2005 c.19</Citation>.</Text></Para>
+</FootnoteText>
+</Footnote><Footnote id="f00065">
+<FootnoteText>
+<Para><Text><Citation URI="http://www.legislation.gov.uk/id/ukpga/1998/29" id="c00179" Class="UnitedKingdomPublicGeneralAct" Year="1998" Number="0029">1998 c.29</Citation>.</Text></Para>
+</FootnoteText>
+</Footnote><Footnote id="f00066">
+<FootnoteText>
+<Para><Text><Citation URI="http://www.legislation.gov.uk/id/ukpga/1998/29" id="c00180" Class="UnitedKingdomPublicGeneralAct" Year="1998" Number="0029">1998 c.29</Citation>.</Text></Para>
+</FootnoteText>
+</Footnote><Footnote id="f00067">
+<FootnoteText>
+<Para><Text><Citation URI="http://www.legislation.gov.uk/id/ukpga/2000/11" id="c00181" Class="UnitedKingdomPublicGeneralAct" Year="2000" Number="0011">2000 c.11</Citation>.</Text></Para>
+</FootnoteText>
+</Footnote><Footnote id="f00068">
+<FootnoteText>
+<Para><Text><Citation URI="http://www.legislation.gov.uk/id/ukpga/2002/29" id="c00182" Class="UnitedKingdomPublicGeneralAct" Year="2002" Number="0029">2002 c. 29</Citation>.</Text></Para>
+</FootnoteText>
+</Footnote><Footnote id="f00069">
+<FootnoteText>
+<Para><Text><Citation URI="http://www.legislation.gov.uk/id/ukpga/2002/29" id="c00183" Class="UnitedKingdomPublicGeneralAct" Year="2002" Number="0029">2002 c. 29</Citation>. Section 3 was amended by paragraph 111 of Schedule 8 to the Crime and Courts Act <Citation URI="http://www.legislation.gov.uk/id/ukpga/2013/22" id="c00184" Class="UnitedKingdomPublicGeneralAct" Year="2013" Number="0022">2013 (c.22)</Citation>, and by paragraph 120 of Schedule 8 and paragraph 1 of Schedule 14 to the Serious Crime Act <Citation URI="http://www.legislation.gov.uk/id/ukpga/2007/27" id="c00185" Class="UnitedKingdomPublicGeneralAct" Year="2007" Number="0027">2007 (c.27)</Citation>.</Text></Para>
+</FootnoteText>
+</Footnote><Footnote id="f00070">
+<FootnoteText>
+<Para><Text>Section 192B was inserted, with the rest of Part 12A, by section 27 of the Financial Services Act <Citation URI="http://www.legislation.gov.uk/id/ukpga/2012/21" id="c00186" Class="UnitedKingdomPublicGeneralAct" Year="2012" Number="0021">2012 (c.21)</Citation>.</Text></Para>
+</FootnoteText>
+</Footnote></Footnotes></Legislation>

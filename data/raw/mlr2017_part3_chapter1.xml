@@ -1,0 +1,901 @@
+<Legislation xmlns="http://www.legislation.gov.uk/namespaces/legislation" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" DocumentURI="http://www.legislation.gov.uk/uksi/2017/692/made" IdURI="http://www.legislation.gov.uk/id/uksi/2017/692" NumberOfProvisions="252" xsi:schemaLocation="http://www.legislation.gov.uk/namespaces/legislation http://www.legislation.gov.uk/schema/legislation.xsd" SchemaVersion="1.0"><ukm:Metadata xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:dct="http://purl.org/dc/terms/" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:ukm="http://www.legislation.gov.uk/namespaces/metadata">
+					<dc:identifier>http://www.legislation.gov.uk/uksi/2017/692/part/3/chapter/1/made</dc:identifier><dc:title>The Money Laundering, Terrorist Financing and Transfer of Funds (Information on the Payer) Regulations 2017</dc:title><dc:language>en</dc:language><dc:publisher>King's Printer of Acts of Parliament</dc:publisher><dc:modified>2019-11-12</dc:modified><dc:subject scheme="SIheading">FINANCIAL SERVICES</dc:subject>
+					<dc:description>These Regulations replace the Money Laundering Regulations 2007 (S.I. 2007/2157) and the Transfer of Funds (Information on the Payer) Regulations 2007 (S.I. 2007/3298) with updated provisions that implement in part the Fourth Money Laundering Directive 2015/849/EU (“fourth money laundering directive”) of the European Parliament and of the Council of 20th May 2015 on the prevention of the use of the financial system for the purpose of money laundering or terrorist financing (OJ L 141, 05.06.2015, p.73) and the Funds Transfer Regulation 2015/847/EU (“funds transfer regulation”) of the European Parliament and of the Council of 20th May 2015 on information accompanying transfers of funds (OJ L 141, 05.06.2015, p.1).</dc:description>
+					<atom:link rel="self" href="http://www.legislation.gov.uk/uksi/2017/692/part/3/chapter/1/made/data.xml" type="application/xml"/><atom:link rel="http://www.legislation.gov.uk/def/navigation/resources" href="http://www.legislation.gov.uk/uksi/2017/692/resources" title="More Resources"/>
+					<atom:link rel="http://www.legislation.gov.uk/def/navigation/impacts" href="http://www.legislation.gov.uk/uksi/2017/692/impacts" title="Impact Assessments"/>
+					<atom:link rel="http://www.legislation.gov.uk/def/navigation/memorandum" href="http://www.legislation.gov.uk/uksi/2017/692/memorandum" title="Explanatory Memorandum"/><atom:link rel="http://www.legislation.gov.uk/def/navigation/memorandum/toc" href="http://www.legislation.gov.uk/uksi/2017/692/memorandum/contents" title="Explanatory Memorandum Table of Contents"/>
+					
+					<atom:link rel="http://www.legislation.gov.uk/def/navigation/act" href="http://www.legislation.gov.uk/uksi/2017/692/made" title="whole act"/><atom:link rel="http://www.legislation.gov.uk/def/navigation/introduction" href="http://www.legislation.gov.uk/uksi/2017/692/introduction/made" title="introduction"/><atom:link rel="http://www.legislation.gov.uk/def/navigation/signature" href="http://www.legislation.gov.uk/uksi/2017/692/signature/made" title="signature"/><atom:link rel="http://www.legislation.gov.uk/def/navigation/note" href="http://www.legislation.gov.uk/uksi/2017/692/note/made" title="note"/>
+					<atom:link rel="http://www.legislation.gov.uk/def/navigation/body" href="http://www.legislation.gov.uk/uksi/2017/692/body/made" title="body"/>
+					<atom:link rel="http://www.legislation.gov.uk/def/navigation/schedules" href="http://www.legislation.gov.uk/uksi/2017/692/schedules/made" title="schedules"/>
+					
+										
+					
+					
+					
+					<atom:link rel="alternate" type="application/rdf+xml" href="http://www.legislation.gov.uk/uksi/2017/692/part/3/chapter/1/made/data.rdf" title="RDF/XML"/><atom:link rel="alternate" type="application/akn+xml" href="http://www.legislation.gov.uk/uksi/2017/692/part/3/chapter/1/made/data.akn" title="AKN"/><atom:link rel="alternate" type="application/xhtml+xml" href="http://www.legislation.gov.uk/uksi/2017/692/part/3/chapter/1/made/data.xht" title="HTML snippet"/><atom:link rel="alternate" type="text/html" href="http://www.legislation.gov.uk/uksi/2017/692/part/3/chapter/1/made/data.htm" title="Website (XHTML) Default View"/><atom:link rel="alternate" type="text/csv" href="http://www.legislation.gov.uk/uksi/2017/692/part/3/chapter/1/made/data.csv" title="CSV"/><atom:link rel="alternate" type="application/pdf" href="http://www.legislation.gov.uk/uksi/2017/692/part/3/chapter/1/made/data.pdf" title="PDF"/>
+					<atom:link rel="alternate" type="application/akn+xhtml" href="http://www.legislation.gov.uk/uksi/2017/692/part/3/chapter/1/made/data.html" title="HTML5 snippet"/>
+
+					
+					<atom:link rel="http://purl.org/dc/terms/tableOfContents" hreflang="en" href="http://www.legislation.gov.uk/uksi/2017/692/contents/made" title="Table of Contents"/>
+					
+					<atom:link rel="http://purl.org/dc/terms/hasVersion" href="http://www.legislation.gov.uk/uksi/2017/692/part/3/chapter/1/2017-06-26" title="2017-06-26"/><atom:link rel="http://purl.org/dc/terms/hasVersion" href="http://www.legislation.gov.uk/uksi/2017/692/part/3/chapter/1/2019-01-10" title="2019-01-10"/><atom:link rel="http://purl.org/dc/terms/hasVersion" href="http://www.legislation.gov.uk/uksi/2017/692/part/3/chapter/1/2020-01-10" title="2020-01-10"/><atom:link rel="http://purl.org/dc/terms/hasVersion" href="http://www.legislation.gov.uk/uksi/2017/692/part/3/chapter/1/2020-10-06" title="2020-10-06"/><atom:link rel="http://purl.org/dc/terms/hasVersion" href="http://www.legislation.gov.uk/uksi/2017/692/part/3/chapter/1/2020-12-31" title="2020-12-31"/><atom:link rel="http://purl.org/dc/terms/hasVersion" href="http://www.legislation.gov.uk/uksi/2017/692/part/3/chapter/1/2022-03-10" title="2022-03-10"/><atom:link rel="http://purl.org/dc/terms/hasVersion" href="http://www.legislation.gov.uk/uksi/2017/692/part/3/chapter/1/2023-04-01" title="2023-04-01"/><atom:link rel="http://purl.org/dc/terms/hasVersion" href="http://www.legislation.gov.uk/uksi/2017/692/part/3/chapter/1/2023-09-01" title="2023-09-01"/><atom:link rel="http://purl.org/dc/terms/hasVersion" href="http://www.legislation.gov.uk/uksi/2017/692/part/3/chapter/1/2025-11-18" title="2025-11-18"/><atom:link rel="http://purl.org/dc/terms/hasVersion" href="http://www.legislation.gov.uk/uksi/2017/692/part/3/chapter/1/2026-06-30" title="2026-06-30"/><atom:link rel="http://purl.org/dc/terms/hasVersion" href="http://www.legislation.gov.uk/uksi/2017/692/part/3/chapter/1" title="current"/>
+					
+					<atom:link rel="up" href="http://www.legislation.gov.uk/uksi/2017/692/part/3/made" title="Part 3"/><atom:link rel="prev" href="http://www.legislation.gov.uk/uksi/2017/692/part/2/chapter/3/made" title="Chapter; Part 2 Chapter 3"/><atom:link rel="prevInForce" href="http://www.legislation.gov.uk/uksi/2017/692/part/2/chapter/3/made" title="Chapter; Part 2 Chapter 3"/><atom:link rel="next" href="http://www.legislation.gov.uk/uksi/2017/692/part/3/chapter/2/made" title="Chapter; Part 3 Chapter 2"/><atom:link rel="nextInForce" href="http://www.legislation.gov.uk/uksi/2017/692/part/3/chapter/2/made" title="Chapter; Part 3 Chapter 2"/>
+					<ukm:SecondaryMetadata><ukm:DocumentClassification>
+<ukm:DocumentCategory Value="secondary"/>
+<ukm:DocumentMainType Value="UnitedKingdomStatutoryInstrument"/>
+<ukm:DocumentStatus Value="final"/>
+<ukm:DocumentMinorType Value="regulation"/>
+</ukm:DocumentClassification><ukm:Year Value="2017"/><ukm:Number Value="692"/><ukm:Made Date="2017-06-22" Time="09:20:00"/><ukm:Laid Date="2017-06-22" Time="16:30:00" Class="UnitedKingdomParliament"/><ukm:ComingIntoForce>
+<ukm:DateTime Date="2017-06-26"/></ukm:ComingIntoForce><ukm:ISBN Value="9780111158500"/></ukm:SecondaryMetadata>
+					
+
+                    
+									<ukm:Notes><ukm:Note IdURI="http://www.legislation.gov.uk/id/uksi/2017/692/notes"/><ukm:Alternatives><ukm:Alternative URI="http://www.legislation.gov.uk/uksi/2017/692/pdfs/uksiem_20170692_en.pdf" Date="2017-06-22" Title="UK Explanatory Memorandum" Size="77654"/></ukm:Alternatives>       
+								</ukm:Notes> 
+					<ukm:OtherDocuments><ukm:OtherDocument URI="http://www.legislation.gov.uk/uksi/2017/692/pdfs/uksiod_20170692_en.pdf" Date="2022-07-22" Title="Post Implementation Review" Size="238326"/></ukm:OtherDocuments><ukm:Alternatives><ukm:Alternative URI="http://www.legislation.gov.uk/uksi/2017/692/pdfs/uksi_20170692_en.pdf" Date="2017-06-23" Size="672981"/></ukm:Alternatives><ukm:TranspositionNotes><ukm:TranspositionNote URI="http://www.legislation.gov.uk/uksi/2017/692/pdfs/uksitn_20170692_en.pdf" Date="2017-06-22" Title="Transposition Note" Size="386097"/></ukm:TranspositionNotes>
+					<ukm:ImpactAssessments>
+									
+									<ukm:ImpactAssessment URI="http://www.legislation.gov.uk/ukia/2017/118/pdfs/ukia_20170118_en.pdf" Date="2017-07-07" Title="Money Laundering Regulations 2017" Stage="Final" Department="HM Treasury" Year="2017" Number="118" Size="216698"/>
+								</ukm:ImpactAssessments>
+					<ukm:Statistics>
+									<ukm:TotalParagraphs Value="253"/>
+									<ukm:BodyParagraphs Value="111"/>
+									<ukm:ScheduleParagraphs Value="142"/>
+									<ukm:AttachmentParagraphs Value="0"/>
+									<ukm:TotalImages Value="0"/>
+								</ukm:Statistics>
+				</ukm:Metadata><Secondary xmlns:leg="http://www.legislation.gov.uk/namespaces/legislation"><Body DocumentURI="http://www.legislation.gov.uk/uksi/2017/692/body/made" IdURI="http://www.legislation.gov.uk/id/uksi/2017/692/body" NumberOfProvisions="111"><Part DocumentURI="http://www.legislation.gov.uk/uksi/2017/692/part/3/made" IdURI="http://www.legislation.gov.uk/id/uksi/2017/692/part/3" NumberOfProvisions="12" id="part-3"><Number>PART 3</Number><Title id="p00884">Customer Due Diligence</Title><Chapter DocumentURI="http://www.legislation.gov.uk/uksi/2017/692/part/3/chapter/1/made" IdURI="http://www.legislation.gov.uk/id/uksi/2017/692/part/3/chapter/1" NumberOfProvisions="6" id="part-3-chapter-1">
+<Number>CHAPTER 1</Number>
+<Title id="p00918">Customer due diligence: general</Title>
+<P1group>
+<Title>Customer due diligence</Title>
+<P1 DocumentURI="http://www.legislation.gov.uk/uksi/2017/692/regulation/27/made" IdURI="http://www.legislation.gov.uk/id/uksi/2017/692/regulation/27" id="regulation-27">
+<Pnumber>27</Pnumber>
+<P1para>
+<P2 DocumentURI="http://www.legislation.gov.uk/uksi/2017/692/regulation/27/1/made" IdURI="http://www.legislation.gov.uk/id/uksi/2017/692/regulation/27/1" id="regulation-27-1">
+<Pnumber>1</Pnumber>
+<P2para><Text>A relevant person must apply customer due diligence measures if the person—</Text>
+<P3 DocumentURI="http://www.legislation.gov.uk/uksi/2017/692/regulation/27/1/a/made" IdURI="http://www.legislation.gov.uk/id/uksi/2017/692/regulation/27/1/a" id="regulation-27-1-a">
+<Pnumber>a</Pnumber>
+<P3para>
+<Text>establishes a business relationship;</Text>
+</P3para></P3>
+<P3 DocumentURI="http://www.legislation.gov.uk/uksi/2017/692/regulation/27/1/b/made" IdURI="http://www.legislation.gov.uk/id/uksi/2017/692/regulation/27/1/b" id="regulation-27-1-b">
+<Pnumber>b</Pnumber>
+<P3para>
+<Text>carries out an occasional transaction that amounts to a transfer of funds within the meaning of Article 3.9 of the funds transfer regulation exceeding 1,000 euros;</Text>
+</P3para></P3>
+<P3 DocumentURI="http://www.legislation.gov.uk/uksi/2017/692/regulation/27/1/c/made" IdURI="http://www.legislation.gov.uk/id/uksi/2017/692/regulation/27/1/c" id="regulation-27-1-c">
+<Pnumber>c</Pnumber>
+<P3para>
+<Text>suspects money laundering or terrorist financing; or</Text>
+</P3para></P3>
+<P3 DocumentURI="http://www.legislation.gov.uk/uksi/2017/692/regulation/27/1/d/made" IdURI="http://www.legislation.gov.uk/id/uksi/2017/692/regulation/27/1/d" id="regulation-27-1-d">
+<Pnumber>d</Pnumber>
+<P3para>
+<Text>doubts the veracity or adequacy of documents or information previously obtained for the purposes of identification or verification.</Text>
+</P3para></P3>
+</P2para>
+</P2>
+<P2 DocumentURI="http://www.legislation.gov.uk/uksi/2017/692/regulation/27/2/made" IdURI="http://www.legislation.gov.uk/id/uksi/2017/692/regulation/27/2" id="regulation-27-2">
+<Pnumber>2</Pnumber>
+<P2para>
+<Text>A relevant person who is not a high value dealer or a casino must also apply customer due diligence measures if the person carries out an occasional transaction that amounts to 15,000 euros or more, whether the transaction is executed in a single operation or in several operations which appear to be linked.</Text>
+</P2para>
+</P2>
+<P2 DocumentURI="http://www.legislation.gov.uk/uksi/2017/692/regulation/27/3/made" IdURI="http://www.legislation.gov.uk/id/uksi/2017/692/regulation/27/3" id="regulation-27-3">
+<Pnumber>3</Pnumber>
+<P2para>
+<Text>A high value dealer must also apply customer due diligence measures if that dealer carries out an occasional transaction in cash that amounts to 10,000 euros or more, whether the transaction is executed in a single operation or in several operations which appear to be linked.</Text>
+</P2para>
+</P2>
+<P2 DocumentURI="http://www.legislation.gov.uk/uksi/2017/692/regulation/27/4/made" IdURI="http://www.legislation.gov.uk/id/uksi/2017/692/regulation/27/4" id="regulation-27-4">
+<Pnumber>4</Pnumber>
+<P2para>
+<Text>A transaction does not cease to be a “transaction in cash” for the purposes of paragraph (3) if cash is paid by or on behalf of a party to the transaction—</Text>
+<P3 DocumentURI="http://www.legislation.gov.uk/uksi/2017/692/regulation/27/4/a/made" IdURI="http://www.legislation.gov.uk/id/uksi/2017/692/regulation/27/4/a" id="regulation-27-4-a">
+<Pnumber>a</Pnumber>
+<P3para>
+<Text>to a person other than the other party to the transaction for the benefit of the other party, or</Text>
+</P3para></P3>
+<P3 DocumentURI="http://www.legislation.gov.uk/uksi/2017/692/regulation/27/4/b/made" IdURI="http://www.legislation.gov.uk/id/uksi/2017/692/regulation/27/4/b" id="regulation-27-4-b">
+<Pnumber>b</Pnumber>
+<P3para>
+<Text>into a bank account for the benefit of the other party to the transaction.</Text>
+</P3para></P3>
+</P2para>
+</P2>
+<P2 DocumentURI="http://www.legislation.gov.uk/uksi/2017/692/regulation/27/5/made" IdURI="http://www.legislation.gov.uk/id/uksi/2017/692/regulation/27/5" id="regulation-27-5">
+<Pnumber>5</Pnumber>
+<P2para>
+<Text>A casino must also apply customer due diligence measures in relation to any transaction within paragraph (6) that amounts to 2,000 euros or more, whether the transaction is executed in a single operation or in several operations which appear to be linked.</Text>
+</P2para>
+</P2>
+<P2 DocumentURI="http://www.legislation.gov.uk/uksi/2017/692/regulation/27/6/made" IdURI="http://www.legislation.gov.uk/id/uksi/2017/692/regulation/27/6" id="regulation-27-6">
+<Pnumber>6</Pnumber>
+<P2para>
+<Text>A transaction is within this paragraph if it consists of—</Text>
+<P3 DocumentURI="http://www.legislation.gov.uk/uksi/2017/692/regulation/27/6/a/made" IdURI="http://www.legislation.gov.uk/id/uksi/2017/692/regulation/27/6/a" id="regulation-27-6-a">
+<Pnumber>a</Pnumber>
+<P3para>
+<Text>the wagering of a stake, including—</Text>
+<P4 DocumentURI="http://www.legislation.gov.uk/uksi/2017/692/regulation/27/6/a/i/made" IdURI="http://www.legislation.gov.uk/id/uksi/2017/692/regulation/27/6/a/i" id="regulation-27-6-a-i">
+<Pnumber>i</Pnumber>
+<P4para>
+<Text>the purchase from, or exchange with, the casino of tokens for use in gambling at the casino;</Text>
+</P4para></P4>
+<P4 DocumentURI="http://www.legislation.gov.uk/uksi/2017/692/regulation/27/6/a/ii/made" IdURI="http://www.legislation.gov.uk/id/uksi/2017/692/regulation/27/6/a/ii" id="regulation-27-6-a-ii">
+<Pnumber>ii</Pnumber>
+<P4para>
+<Text>payment for use of gaming machines (within the meaning of section 235 of the Gambling Act 2005<FootnoteRef Ref="f00071"/>); and</Text>
+</P4para></P4>
+<P4 DocumentURI="http://www.legislation.gov.uk/uksi/2017/692/regulation/27/6/a/iii/made" IdURI="http://www.legislation.gov.uk/id/uksi/2017/692/regulation/27/6/a/iii" id="regulation-27-6-a-iii">
+<Pnumber>iii</Pnumber>
+<P4para>
+<Text>the deposit of funds required to take part in remote gambling; or</Text>
+</P4para></P4>
+</P3para></P3>
+<P3 DocumentURI="http://www.legislation.gov.uk/uksi/2017/692/regulation/27/6/b/made" IdURI="http://www.legislation.gov.uk/id/uksi/2017/692/regulation/27/6/b" id="regulation-27-6-b">
+<Pnumber>b</Pnumber>
+<P3para>
+<Text>the collection of winnings, including the withdrawal of funds deposited to take part in remote gambling (within the meaning of section 4 of the Gambling Act 2005) or winnings arising from the staking of such funds.</Text>
+</P3para></P3>
+</P2para>
+</P2>
+<P2 DocumentURI="http://www.legislation.gov.uk/uksi/2017/692/regulation/27/7/made" IdURI="http://www.legislation.gov.uk/id/uksi/2017/692/regulation/27/7" id="regulation-27-7">
+<Pnumber>7</Pnumber>
+<P2para>
+<Text>In determining whether a transaction amounts to 2,000 euros or more for the purposes of paragraph (5), no account is to be taken of winnings from a previous transaction which had not been collected from the casino, gaming machine or remote gambling, but are being re-used in the transaction in question.</Text>
+</P2para>
+</P2>
+<P2 DocumentURI="http://www.legislation.gov.uk/uksi/2017/692/regulation/27/8/made" IdURI="http://www.legislation.gov.uk/id/uksi/2017/692/regulation/27/8" id="regulation-27-8">
+<Pnumber>8</Pnumber>
+<P2para>
+<Text>A relevant person must also apply customer due diligence measures—</Text>
+<P3 DocumentURI="http://www.legislation.gov.uk/uksi/2017/692/regulation/27/8/a/made" IdURI="http://www.legislation.gov.uk/id/uksi/2017/692/regulation/27/8/a" id="regulation-27-8-a">
+<Pnumber>a</Pnumber>
+<P3para>
+<Text>at other appropriate times to existing customers on a risk based approach;</Text>
+</P3para></P3>
+<P3 DocumentURI="http://www.legislation.gov.uk/uksi/2017/692/regulation/27/8/b/made" IdURI="http://www.legislation.gov.uk/id/uksi/2017/692/regulation/27/8/b" id="regulation-27-8-b">
+<Pnumber>b</Pnumber>
+<P3para>
+<Text>when the relevant person becomes aware that the circumstances of an existing customer relevant to its risk assessment for that customer have changed.</Text>
+</P3para></P3>
+</P2para>
+</P2>
+<P2 DocumentURI="http://www.legislation.gov.uk/uksi/2017/692/regulation/27/9/made" IdURI="http://www.legislation.gov.uk/id/uksi/2017/692/regulation/27/9" id="regulation-27-9">
+<Pnumber>9</Pnumber>
+<P2para>
+<Text>For the purposes of paragraph (8), in determining when it is appropriate to take customer due diligence measures in relation to existing customers, a relevant person must take into account, among other things—</Text>
+<P3 DocumentURI="http://www.legislation.gov.uk/uksi/2017/692/regulation/27/9/a/made" IdURI="http://www.legislation.gov.uk/id/uksi/2017/692/regulation/27/9/a" id="regulation-27-9-a">
+<Pnumber>a</Pnumber>
+<P3para>
+<Text>any indication that the identity of the customer, or of the customer’s beneficial owner, has changed;</Text>
+</P3para></P3>
+<P3 DocumentURI="http://www.legislation.gov.uk/uksi/2017/692/regulation/27/9/b/made" IdURI="http://www.legislation.gov.uk/id/uksi/2017/692/regulation/27/9/b" id="regulation-27-9-b">
+<Pnumber>b</Pnumber>
+<P3para>
+<Text>any transactions which are not reasonably consistent with the relevant person’s knowledge of the customer;</Text>
+</P3para></P3>
+<P3 DocumentURI="http://www.legislation.gov.uk/uksi/2017/692/regulation/27/9/c/made" IdURI="http://www.legislation.gov.uk/id/uksi/2017/692/regulation/27/9/c" id="regulation-27-9-c">
+<Pnumber>c</Pnumber>
+<P3para>
+<Text>any change in the purpose or intended nature of the relevant person’s relationship with the customer;</Text>
+</P3para></P3>
+<P3 DocumentURI="http://www.legislation.gov.uk/uksi/2017/692/regulation/27/9/d/made" IdURI="http://www.legislation.gov.uk/id/uksi/2017/692/regulation/27/9/d" id="regulation-27-9-d">
+<Pnumber>d</Pnumber>
+<P3para>
+<Text>any other matter which might affect the relevant person’s assessment of the money laundering or terrorist financing risk in relation to the customer.</Text>
+</P3para></P3>
+</P2para>
+</P2>
+</P1para>
+</P1>
+</P1group>
+<P1group>
+<Title>Customer due diligence measures</Title>
+<P1 DocumentURI="http://www.legislation.gov.uk/uksi/2017/692/regulation/28/made" IdURI="http://www.legislation.gov.uk/id/uksi/2017/692/regulation/28" id="regulation-28">
+<Pnumber>28</Pnumber>
+<P1para>
+<P2 DocumentURI="http://www.legislation.gov.uk/uksi/2017/692/regulation/28/1/made" IdURI="http://www.legislation.gov.uk/id/uksi/2017/692/regulation/28/1" id="regulation-28-1">
+<Pnumber>1</Pnumber>
+<P2para><Text>This regulation applies when a relevant person is required by regulation <InternalLink Ref="regulation-27" id="i00269" IdURI="http://www.legislation.gov.uk/id/uksi/2017/692/regulation/27" DocumentURI="http://www.legislation.gov.uk/uksi/2017/692/regulation/27/made">27</InternalLink> to apply customer due diligence measures.</Text>
+</P2para>
+</P2>
+<P2 DocumentURI="http://www.legislation.gov.uk/uksi/2017/692/regulation/28/2/made" IdURI="http://www.legislation.gov.uk/id/uksi/2017/692/regulation/28/2" id="regulation-28-2">
+<Pnumber>2</Pnumber>
+<P2para>
+<Text>The relevant person must—</Text>
+<P3 DocumentURI="http://www.legislation.gov.uk/uksi/2017/692/regulation/28/2/a/made" IdURI="http://www.legislation.gov.uk/id/uksi/2017/692/regulation/28/2/a" id="regulation-28-2-a">
+<Pnumber>a</Pnumber>
+<P3para>
+<Text>identify the customer unless the identity of that customer is known to, and has been verified by, the relevant person;</Text>
+</P3para></P3>
+<P3 DocumentURI="http://www.legislation.gov.uk/uksi/2017/692/regulation/28/2/b/made" IdURI="http://www.legislation.gov.uk/id/uksi/2017/692/regulation/28/2/b" id="regulation-28-2-b">
+<Pnumber>b</Pnumber>
+<P3para>
+<Text>verify the customer’s identity unless the customer’s identity has already been verified by the relevant person; and</Text>
+</P3para></P3>
+<P3 DocumentURI="http://www.legislation.gov.uk/uksi/2017/692/regulation/28/2/c/made" IdURI="http://www.legislation.gov.uk/id/uksi/2017/692/regulation/28/2/c" id="regulation-28-2-c">
+<Pnumber>c</Pnumber>
+<P3para>
+<Text>assess, and where appropriate obtain information on, the purpose and intended nature of the business relationship or occasional transaction.</Text>
+</P3para></P3>
+</P2para>
+</P2>
+<P2 DocumentURI="http://www.legislation.gov.uk/uksi/2017/692/regulation/28/3/made" IdURI="http://www.legislation.gov.uk/id/uksi/2017/692/regulation/28/3" id="regulation-28-3">
+<Pnumber>3</Pnumber>
+<P2para>
+<Text>Where the customer is a body corporate—</Text>
+<P3 DocumentURI="http://www.legislation.gov.uk/uksi/2017/692/regulation/28/3/a/made" IdURI="http://www.legislation.gov.uk/id/uksi/2017/692/regulation/28/3/a" id="regulation-28-3-a">
+<Pnumber>a</Pnumber>
+<P3para>
+<Text>the relevant person must obtain and verify—</Text>
+<P4 DocumentURI="http://www.legislation.gov.uk/uksi/2017/692/regulation/28/3/a/i/made" IdURI="http://www.legislation.gov.uk/id/uksi/2017/692/regulation/28/3/a/i" id="regulation-28-3-a-i">
+<Pnumber>i</Pnumber>
+<P4para>
+<Text>the name of the body corporate;</Text>
+</P4para></P4>
+<P4 DocumentURI="http://www.legislation.gov.uk/uksi/2017/692/regulation/28/3/a/ii/made" IdURI="http://www.legislation.gov.uk/id/uksi/2017/692/regulation/28/3/a/ii" id="regulation-28-3-a-ii">
+<Pnumber>ii</Pnumber>
+<P4para>
+<Text>its company number or other registration number;</Text>
+</P4para></P4>
+<P4 DocumentURI="http://www.legislation.gov.uk/uksi/2017/692/regulation/28/3/a/iii/made" IdURI="http://www.legislation.gov.uk/id/uksi/2017/692/regulation/28/3/a/iii" id="regulation-28-3-a-iii">
+<Pnumber>iii</Pnumber>
+<P4para>
+<Text>the address of its registered office, and if different, its principal place of business;</Text>
+</P4para></P4>
+</P3para></P3>
+<P3 DocumentURI="http://www.legislation.gov.uk/uksi/2017/692/regulation/28/3/b/made" IdURI="http://www.legislation.gov.uk/id/uksi/2017/692/regulation/28/3/b" id="regulation-28-3-b">
+<Pnumber>b</Pnumber>
+<P3para>
+<Text>subject to paragraph (5), the relevant person must take reasonable measures to determine and verify—</Text>
+<P4 DocumentURI="http://www.legislation.gov.uk/uksi/2017/692/regulation/28/3/b/i/made" IdURI="http://www.legislation.gov.uk/id/uksi/2017/692/regulation/28/3/b/i" id="regulation-28-3-b-i">
+<Pnumber>i</Pnumber>
+<P4para>
+<Text>the law to which the body corporate is subject, and its constitution (whether set out in its articles of association or other governing documents);</Text>
+</P4para></P4>
+<P4 DocumentURI="http://www.legislation.gov.uk/uksi/2017/692/regulation/28/3/b/ii/made" IdURI="http://www.legislation.gov.uk/id/uksi/2017/692/regulation/28/3/b/ii" id="regulation-28-3-b-ii">
+<Pnumber>ii</Pnumber>
+<P4para>
+<Text>the full names of the board of directors (or if there is no board, the members of the equivalent management body) and the senior persons responsible for the operations of the body corporate.</Text>
+</P4para></P4>
+</P3para></P3>
+</P2para>
+</P2>
+<P2 DocumentURI="http://www.legislation.gov.uk/uksi/2017/692/regulation/28/4/made" IdURI="http://www.legislation.gov.uk/id/uksi/2017/692/regulation/28/4" id="regulation-28-4">
+<Pnumber>4</Pnumber>
+<P2para>
+<Text>Subject to paragraph (5), where the customer is beneficially owned by another person, the relevant person must—</Text>
+<P3 DocumentURI="http://www.legislation.gov.uk/uksi/2017/692/regulation/28/4/a/made" IdURI="http://www.legislation.gov.uk/id/uksi/2017/692/regulation/28/4/a" id="regulation-28-4-a">
+<Pnumber>a</Pnumber>
+<P3para>
+<Text>identify the beneficial owner;</Text>
+</P3para></P3>
+<P3 DocumentURI="http://www.legislation.gov.uk/uksi/2017/692/regulation/28/4/b/made" IdURI="http://www.legislation.gov.uk/id/uksi/2017/692/regulation/28/4/b" id="regulation-28-4-b">
+<Pnumber>b</Pnumber>
+<P3para>
+<Text>take reasonable measures to verify the identity of the beneficial owner so that the relevant person is satisfied that it knows who the beneficial owner is; and</Text>
+</P3para></P3>
+<P3 DocumentURI="http://www.legislation.gov.uk/uksi/2017/692/regulation/28/4/c/made" IdURI="http://www.legislation.gov.uk/id/uksi/2017/692/regulation/28/4/c" id="regulation-28-4-c">
+<Pnumber>c</Pnumber>
+<P3para>
+<Text>if the beneficial owner is a legal person, trust, company, foundation or similar legal arrangement take reasonable measures to understand the ownership and control structure of that legal person, trust, company, foundation or similar legal arrangement.</Text>
+</P3para></P3>
+</P2para>
+</P2>
+<P2 DocumentURI="http://www.legislation.gov.uk/uksi/2017/692/regulation/28/5/made" IdURI="http://www.legislation.gov.uk/id/uksi/2017/692/regulation/28/5" id="regulation-28-5">
+<Pnumber>5</Pnumber>
+<P2para>
+<Text>Paragraphs (3)(b) and <InternalLink Ref="regulation-28-4" id="i00270" IdURI="http://www.legislation.gov.uk/id/uksi/2017/692/regulation/28/4" DocumentURI="http://www.legislation.gov.uk/uksi/2017/692/regulation/28/4/made">(4)</InternalLink> do not apply where the customer is a company which is listed on a regulated market.</Text>
+</P2para>
+</P2>
+<P2 DocumentURI="http://www.legislation.gov.uk/uksi/2017/692/regulation/28/6/made" IdURI="http://www.legislation.gov.uk/id/uksi/2017/692/regulation/28/6" id="regulation-28-6">
+<Pnumber>6</Pnumber>
+<P2para>
+<Text>If the customer is a body corporate, and paragraph (7) applies, the relevant person may treat the senior person in that body corporate responsible for managing it as its beneficial owner.</Text>
+</P2para>
+</P2>
+<P2 DocumentURI="http://www.legislation.gov.uk/uksi/2017/692/regulation/28/7/made" IdURI="http://www.legislation.gov.uk/id/uksi/2017/692/regulation/28/7" id="regulation-28-7">
+<Pnumber>7</Pnumber>
+<P2para>
+<Text>This paragraph applies if (and only if) the relevant person has exhausted all possible means of identifying the beneficial owner of the body corporate and—</Text>
+<P3 DocumentURI="http://www.legislation.gov.uk/uksi/2017/692/regulation/28/7/a/made" IdURI="http://www.legislation.gov.uk/id/uksi/2017/692/regulation/28/7/a" id="regulation-28-7-a">
+<Pnumber>a</Pnumber>
+<P3para>
+<Text>has not succeeded in doing so, or</Text>
+</P3para></P3>
+<P3 DocumentURI="http://www.legislation.gov.uk/uksi/2017/692/regulation/28/7/b/made" IdURI="http://www.legislation.gov.uk/id/uksi/2017/692/regulation/28/7/b" id="regulation-28-7-b">
+<Pnumber>b</Pnumber>
+<P3para>
+<Text>is not satisfied that the individual identified is in fact the beneficial owner.</Text>
+</P3para></P3>
+</P2para>
+</P2>
+<P2 DocumentURI="http://www.legislation.gov.uk/uksi/2017/692/regulation/28/8/made" IdURI="http://www.legislation.gov.uk/id/uksi/2017/692/regulation/28/8" id="regulation-28-8">
+<Pnumber>8</Pnumber>
+<P2para>
+<Text>If paragraph <InternalLink Ref="regulation-28-7" id="i00271" IdURI="http://www.legislation.gov.uk/id/uksi/2017/692/regulation/28/7" DocumentURI="http://www.legislation.gov.uk/uksi/2017/692/regulation/28/7/made">(7)</InternalLink> applies, the relevant person must keep records in writing of all the actions it has taken to identify the beneficial owner of the body corporate.</Text>
+</P2para>
+</P2>
+<P2 DocumentURI="http://www.legislation.gov.uk/uksi/2017/692/regulation/28/9/made" IdURI="http://www.legislation.gov.uk/id/uksi/2017/692/regulation/28/9" id="regulation-28-9">
+<Pnumber>9</Pnumber>
+<P2para>
+<Text>Relevant persons do not satisfy their requirements under paragraph <InternalLink Ref="regulation-28-4" id="i00272" IdURI="http://www.legislation.gov.uk/id/uksi/2017/692/regulation/28/4" DocumentURI="http://www.legislation.gov.uk/uksi/2017/692/regulation/28/4/made">(4)</InternalLink> by relying solely on the information—</Text>
+<P3 DocumentURI="http://www.legislation.gov.uk/uksi/2017/692/regulation/28/9/a/made" IdURI="http://www.legislation.gov.uk/id/uksi/2017/692/regulation/28/9/a" id="regulation-28-9-a">
+<Pnumber>a</Pnumber>
+<P3para>
+<Text>contained in—</Text>
+<P4 DocumentURI="http://www.legislation.gov.uk/uksi/2017/692/regulation/28/9/a/i/made" IdURI="http://www.legislation.gov.uk/id/uksi/2017/692/regulation/28/9/a/i" id="regulation-28-9-a-i">
+<Pnumber>i</Pnumber>
+<P4para>
+<Text>the register of people with significant control kept by a company under section 790M of the Companies Act 2006 (duty to keep register)<FootnoteRef Ref="f00072"/>;</Text>
+</P4para></P4>
+<P4 DocumentURI="http://www.legislation.gov.uk/uksi/2017/692/regulation/28/9/a/ii/made" IdURI="http://www.legislation.gov.uk/id/uksi/2017/692/regulation/28/9/a/ii" id="regulation-28-9-a-ii">
+<Pnumber>ii</Pnumber>
+<P4para>
+<Text>the register of people with significant control kept by a limited liability partnership under section 790M of the Companies Act 2006 as modified by regulation 31E of the Limited Liability Partnerships (Application of Companies Act 2006) Regulations 2009<FootnoteRef Ref="f00073"/>; or</Text>
+</P4para></P4>
+<P4 DocumentURI="http://www.legislation.gov.uk/uksi/2017/692/regulation/28/9/a/iii/made" IdURI="http://www.legislation.gov.uk/id/uksi/2017/692/regulation/28/9/a/iii" id="regulation-28-9-a-iii">
+<Pnumber>iii</Pnumber>
+<P4para>
+<Text>the register of people with significant control kept by a European Public Limited-Liability Company (within the meaning of the Council Regulation 2157/2001/EC<Character Name="NonBreakingSpace"/>of 8 October 2001 on the Statute for a European Company which is to be, or is, registered in the United Kingdom) under section 790M of the Companies Act 2006 as modified by regulation 5 of the European Public Limited Liability Company (Register of People with Significant Control) Regulations 2016<FootnoteRef Ref="f00074"/>;</Text>
+</P4para></P4>
+</P3para></P3>
+<P3 DocumentURI="http://www.legislation.gov.uk/uksi/2017/692/regulation/28/9/b/made" IdURI="http://www.legislation.gov.uk/id/uksi/2017/692/regulation/28/9/b" id="regulation-28-9-b">
+<Pnumber>b</Pnumber>
+<P3para>
+<Text>referred to in sub-paragraph (a) and delivered to the registrar of companies (within the meaning of section 1060(3) of the Companies Act 2006 (the registrar)) under any enactment; or</Text>
+</P3para></P3>
+<P3 DocumentURI="http://www.legislation.gov.uk/uksi/2017/692/regulation/28/9/c/made" IdURI="http://www.legislation.gov.uk/id/uksi/2017/692/regulation/28/9/c" id="regulation-28-9-c">
+<Pnumber>c</Pnumber>
+<P3para>
+<Text>contained in required particulars in relation to eligible Scottish partnerships delivered to the registrar of companies under regulation 19 of the Scottish Partnerships (Register of People with Significant Control) Regulations 2017<FootnoteRef Ref="f00075"/>.</Text>
+</P3para></P3>
+</P2para>
+</P2>
+<P2 DocumentURI="http://www.legislation.gov.uk/uksi/2017/692/regulation/28/10/made" IdURI="http://www.legislation.gov.uk/id/uksi/2017/692/regulation/28/10" id="regulation-28-10">
+<Pnumber>10</Pnumber>
+<P2para>
+<Text>Where a person (“A”) purports to act on behalf of the customer, the relevant person must—</Text>
+<P3 DocumentURI="http://www.legislation.gov.uk/uksi/2017/692/regulation/28/10/a/made" IdURI="http://www.legislation.gov.uk/id/uksi/2017/692/regulation/28/10/a" id="regulation-28-10-a">
+<Pnumber>a</Pnumber>
+<P3para>
+<Text>verify that A is authorised to act on the customer’s behalf;</Text>
+</P3para></P3>
+<P3 DocumentURI="http://www.legislation.gov.uk/uksi/2017/692/regulation/28/10/b/made" IdURI="http://www.legislation.gov.uk/id/uksi/2017/692/regulation/28/10/b" id="regulation-28-10-b">
+<Pnumber>b</Pnumber>
+<P3para>
+<Text>identify A; and</Text>
+</P3para></P3>
+<P3 DocumentURI="http://www.legislation.gov.uk/uksi/2017/692/regulation/28/10/c/made" IdURI="http://www.legislation.gov.uk/id/uksi/2017/692/regulation/28/10/c" id="regulation-28-10-c">
+<Pnumber>c</Pnumber>
+<P3para>
+<Text>verify A’s identity on the basis of documents or information in either case obtained from a reliable source which is independent of both A and the customer.</Text>
+</P3para></P3>
+</P2para>
+</P2>
+<P2 DocumentURI="http://www.legislation.gov.uk/uksi/2017/692/regulation/28/11/made" IdURI="http://www.legislation.gov.uk/id/uksi/2017/692/regulation/28/11" id="regulation-28-11">
+<Pnumber>11</Pnumber>
+<P2para>
+<Text>The relevant person must conduct ongoing monitoring of a business relationship, including—</Text>
+<P3 DocumentURI="http://www.legislation.gov.uk/uksi/2017/692/regulation/28/11/a/made" IdURI="http://www.legislation.gov.uk/id/uksi/2017/692/regulation/28/11/a" id="regulation-28-11-a">
+<Pnumber>a</Pnumber>
+<P3para>
+<Text>scrutiny of transactions undertaken throughout the course of the relationship (including, where necessary, the source of funds) to ensure that the transactions are consistent with the relevant person’s knowledge of the customer, the customer’s business and risk profile;</Text>
+</P3para></P3>
+<P3 DocumentURI="http://www.legislation.gov.uk/uksi/2017/692/regulation/28/11/b/made" IdURI="http://www.legislation.gov.uk/id/uksi/2017/692/regulation/28/11/b" id="regulation-28-11-b">
+<Pnumber>b</Pnumber>
+<P3para>
+<Text>undertaking reviews of existing records and keeping the documents or information obtained for the purpose of applying customer due diligence measures up-to-date.</Text>
+</P3para></P3>
+</P2para>
+</P2>
+<P2 DocumentURI="http://www.legislation.gov.uk/uksi/2017/692/regulation/28/12/made" IdURI="http://www.legislation.gov.uk/id/uksi/2017/692/regulation/28/12" id="regulation-28-12">
+<Pnumber>12</Pnumber>
+<P2para>
+<Text>The ways in which a relevant person complies with the requirement to take customer due diligence measures, and the extent of the measures taken—</Text>
+<P3 DocumentURI="http://www.legislation.gov.uk/uksi/2017/692/regulation/28/12/a/made" IdURI="http://www.legislation.gov.uk/id/uksi/2017/692/regulation/28/12/a" id="regulation-28-12-a">
+<Pnumber>a</Pnumber>
+<P3para>
+<Text>must reflect—</Text>
+<P4 DocumentURI="http://www.legislation.gov.uk/uksi/2017/692/regulation/28/12/a/i/made" IdURI="http://www.legislation.gov.uk/id/uksi/2017/692/regulation/28/12/a/i" id="regulation-28-12-a-i">
+<Pnumber>i</Pnumber>
+<P4para>
+<Text>the risk assessment carried out by the relevant person under regulation <InternalLink Ref="regulation-18-1" id="i00273" IdURI="http://www.legislation.gov.uk/id/uksi/2017/692/regulation/18/1" DocumentURI="http://www.legislation.gov.uk/uksi/2017/692/regulation/18/1/made">18(1)</InternalLink>;</Text>
+</P4para></P4>
+<P4 DocumentURI="http://www.legislation.gov.uk/uksi/2017/692/regulation/28/12/a/ii/made" IdURI="http://www.legislation.gov.uk/id/uksi/2017/692/regulation/28/12/a/ii" id="regulation-28-12-a-ii">
+<Pnumber>ii</Pnumber>
+<P4para>
+<Text>its assessment of the level of risk arising in any particular case;</Text>
+</P4para></P4>
+</P3para></P3>
+<P3 DocumentURI="http://www.legislation.gov.uk/uksi/2017/692/regulation/28/12/b/made" IdURI="http://www.legislation.gov.uk/id/uksi/2017/692/regulation/28/12/b" id="regulation-28-12-b">
+<Pnumber>b</Pnumber>
+<P3para>
+<Text>may differ from case to case.</Text>
+</P3para></P3>
+</P2para>
+</P2>
+<P2 DocumentURI="http://www.legislation.gov.uk/uksi/2017/692/regulation/28/13/made" IdURI="http://www.legislation.gov.uk/id/uksi/2017/692/regulation/28/13" id="regulation-28-13">
+<Pnumber>13</Pnumber>
+<P2para>
+<Text>In assessing the level of risk in a particular case, the relevant person must take account of factors including, among other things—</Text>
+<P3 DocumentURI="http://www.legislation.gov.uk/uksi/2017/692/regulation/28/13/a/made" IdURI="http://www.legislation.gov.uk/id/uksi/2017/692/regulation/28/13/a" id="regulation-28-13-a">
+<Pnumber>a</Pnumber>
+<P3para>
+<Text>the purpose of an account, transaction or business relationship;</Text>
+</P3para></P3>
+<P3 DocumentURI="http://www.legislation.gov.uk/uksi/2017/692/regulation/28/13/b/made" IdURI="http://www.legislation.gov.uk/id/uksi/2017/692/regulation/28/13/b" id="regulation-28-13-b">
+<Pnumber>b</Pnumber>
+<P3para>
+<Text>the level of assets to be deposited by a customer or the size of the transactions undertaken by the customer;</Text>
+</P3para></P3>
+<P3 DocumentURI="http://www.legislation.gov.uk/uksi/2017/692/regulation/28/13/c/made" IdURI="http://www.legislation.gov.uk/id/uksi/2017/692/regulation/28/13/c" id="regulation-28-13-c">
+<Pnumber>c</Pnumber>
+<P3para>
+<Text>the regularity and duration of the business relationship.</Text>
+</P3para></P3>
+</P2para>
+</P2>
+<P2 DocumentURI="http://www.legislation.gov.uk/uksi/2017/692/regulation/28/14/made" IdURI="http://www.legislation.gov.uk/id/uksi/2017/692/regulation/28/14" id="regulation-28-14">
+<Pnumber>14</Pnumber>
+<P2para>
+<Text>If paragraph (15) applies, a relevant person is not required to continue to apply customer due diligence measures under paragraph <InternalLink Ref="regulation-28-2" id="i00274" IdURI="http://www.legislation.gov.uk/id/uksi/2017/692/regulation/28/2" DocumentURI="http://www.legislation.gov.uk/uksi/2017/692/regulation/28/2/made">(2)</InternalLink> or <InternalLink Ref="regulation-28-10" id="i00275" IdURI="http://www.legislation.gov.uk/id/uksi/2017/692/regulation/28/10" DocumentURI="http://www.legislation.gov.uk/uksi/2017/692/regulation/28/10/made">(10)</InternalLink> in respect of a customer.</Text>
+</P2para>
+</P2>
+<P2 DocumentURI="http://www.legislation.gov.uk/uksi/2017/692/regulation/28/15/made" IdURI="http://www.legislation.gov.uk/id/uksi/2017/692/regulation/28/15" id="regulation-28-15">
+<Pnumber>15</Pnumber>
+<P2para>
+<Text>This paragraph applies if all the following conditions are met—</Text>
+<P3 DocumentURI="http://www.legislation.gov.uk/uksi/2017/692/regulation/28/15/a/made" IdURI="http://www.legislation.gov.uk/id/uksi/2017/692/regulation/28/15/a" id="regulation-28-15-a">
+<Pnumber>a</Pnumber>
+<P3para>
+<Text>a relevant person has taken customer due diligence measures in relation to a customer;</Text>
+</P3para></P3>
+<P3 DocumentURI="http://www.legislation.gov.uk/uksi/2017/692/regulation/28/15/b/made" IdURI="http://www.legislation.gov.uk/id/uksi/2017/692/regulation/28/15/b" id="regulation-28-15-b">
+<Pnumber>b</Pnumber>
+<P3para>
+<Text>the relevant person makes a disclosure required by—</Text>
+<P4 DocumentURI="http://www.legislation.gov.uk/uksi/2017/692/regulation/28/15/b/i/made" IdURI="http://www.legislation.gov.uk/id/uksi/2017/692/regulation/28/15/b/i" id="regulation-28-15-b-i">
+<Pnumber>i</Pnumber>
+<P4para>
+<Text>Part 3 of the Terrorism Act 2000<FootnoteRef Ref="f00076"/>, or</Text>
+</P4para></P4>
+<P4 DocumentURI="http://www.legislation.gov.uk/uksi/2017/692/regulation/28/15/b/ii/made" IdURI="http://www.legislation.gov.uk/id/uksi/2017/692/regulation/28/15/b/ii" id="regulation-28-15-b-ii">
+<Pnumber>ii</Pnumber>
+<P4para>
+<Text>Part 7 of the Proceeds of Crime Act 2002<FootnoteRef Ref="f00077"/>; and</Text>
+</P4para></P4>
+</P3para></P3>
+<P3 DocumentURI="http://www.legislation.gov.uk/uksi/2017/692/regulation/28/15/c/made" IdURI="http://www.legislation.gov.uk/id/uksi/2017/692/regulation/28/15/c" id="regulation-28-15-c">
+<Pnumber>c</Pnumber>
+<P3para>
+<Text>continuing to apply customer due diligence measures in relation to that customer would result in the commission of an offence by the relevant person under—</Text>
+<P4 DocumentURI="http://www.legislation.gov.uk/uksi/2017/692/regulation/28/15/c/i/made" IdURI="http://www.legislation.gov.uk/id/uksi/2017/692/regulation/28/15/c/i" id="regulation-28-15-c-i">
+<Pnumber>i</Pnumber>
+<P4para>
+<Text>section 21D of the Terrorism Act 2000 (tipping off: regulated sector)<FootnoteRef Ref="f00078"/>; or</Text>
+</P4para></P4>
+<P4 DocumentURI="http://www.legislation.gov.uk/uksi/2017/692/regulation/28/15/c/ii/made" IdURI="http://www.legislation.gov.uk/id/uksi/2017/692/regulation/28/15/c/ii" id="regulation-28-15-c-ii">
+<Pnumber>ii</Pnumber>
+<P4para>
+<Text>section 333A of the Proceeds of Crime Act 2002 (tipping off: regulated sector)<FootnoteRef Ref="f00079"/>.</Text>
+</P4para></P4>
+</P3para></P3>
+</P2para>
+</P2>
+<P2 DocumentURI="http://www.legislation.gov.uk/uksi/2017/692/regulation/28/16/made" IdURI="http://www.legislation.gov.uk/id/uksi/2017/692/regulation/28/16" id="regulation-28-16">
+<Pnumber>16</Pnumber>
+<P2para>
+<Text>The relevant person must be able to demonstrate to its supervisory authority that the extent of the measures it has taken to satisfy its requirements under this regulation are appropriate in view of the risks of money laundering and terrorist financing, including risks—</Text>
+<P3 DocumentURI="http://www.legislation.gov.uk/uksi/2017/692/regulation/28/16/a/made" IdURI="http://www.legislation.gov.uk/id/uksi/2017/692/regulation/28/16/a" id="regulation-28-16-a">
+<Pnumber>a</Pnumber>
+<P3para>
+<Text>identified by the risk assessment carried out by the relevant person under regulation <InternalLink Ref="regulation-18-1" id="i00276" IdURI="http://www.legislation.gov.uk/id/uksi/2017/692/regulation/18/1" DocumentURI="http://www.legislation.gov.uk/uksi/2017/692/regulation/18/1/made">18(1)</InternalLink>;</Text>
+</P3para></P3>
+<P3 DocumentURI="http://www.legislation.gov.uk/uksi/2017/692/regulation/28/16/b/made" IdURI="http://www.legislation.gov.uk/id/uksi/2017/692/regulation/28/16/b" id="regulation-28-16-b">
+<Pnumber>b</Pnumber>
+<P3para>
+<Text>identified by its supervisory authority and in information made available to the relevant person under regulations <InternalLink Ref="regulation-17-9" id="i00277" IdURI="http://www.legislation.gov.uk/id/uksi/2017/692/regulation/17/9" DocumentURI="http://www.legislation.gov.uk/uksi/2017/692/regulation/17/9/made">17(9)</InternalLink> and <InternalLink Ref="regulation-47" id="i00278" IdURI="http://www.legislation.gov.uk/id/uksi/2017/692/regulation/47" DocumentURI="http://www.legislation.gov.uk/uksi/2017/692/regulation/47/made">47</InternalLink>.</Text>
+</P3para></P3>
+</P2para>
+</P2>
+<P2 DocumentURI="http://www.legislation.gov.uk/uksi/2017/692/regulation/28/17/made" IdURI="http://www.legislation.gov.uk/id/uksi/2017/692/regulation/28/17" id="regulation-28-17">
+<Pnumber>17</Pnumber>
+<P2para>
+<Text>Paragraph <InternalLink Ref="regulation-28-16" id="i00279" IdURI="http://www.legislation.gov.uk/id/uksi/2017/692/regulation/28/16" DocumentURI="http://www.legislation.gov.uk/uksi/2017/692/regulation/28/16/made">(16)</InternalLink> does not apply to the National Savings Bank or the Director of Savings.</Text>
+</P2para>
+</P2>
+<P2 DocumentURI="http://www.legislation.gov.uk/uksi/2017/692/regulation/28/18/made" IdURI="http://www.legislation.gov.uk/id/uksi/2017/692/regulation/28/18" id="regulation-28-18">
+<Pnumber>18</Pnumber>
+<P2para>
+<Text>For the purposes of this regulation—</Text>
+<P3 DocumentURI="http://www.legislation.gov.uk/uksi/2017/692/regulation/28/18/a/made" IdURI="http://www.legislation.gov.uk/id/uksi/2017/692/regulation/28/18/a" id="regulation-28-18-a">
+<Pnumber>a</Pnumber>
+<P3para>
+<Text>except in paragraph <InternalLink Ref="regulation-28-10" id="i00280" IdURI="http://www.legislation.gov.uk/id/uksi/2017/692/regulation/28/10" DocumentURI="http://www.legislation.gov.uk/uksi/2017/692/regulation/28/10/made">(10)</InternalLink>, “verify” means verify on the basis of documents or information in either case obtained from a reliable source which is independent of the person whose identity is being verified;</Text>
+</P3para></P3>
+<P3 DocumentURI="http://www.legislation.gov.uk/uksi/2017/692/regulation/28/18/b/made" IdURI="http://www.legislation.gov.uk/id/uksi/2017/692/regulation/28/18/b" id="regulation-28-18-b">
+<Pnumber>b</Pnumber>
+<P3para>
+<Text>documents issued or made available by an official body are to be regarded as being independent of a person even if they are provided or made available to the relevant person by or on behalf of that person.</Text>
+</P3para></P3>
+</P2para>
+</P2>
+</P1para>
+</P1>
+</P1group>
+<P1group>
+<Title>Additional customer due diligence measures: credit institutions and financial institutions</Title>
+<P1 DocumentURI="http://www.legislation.gov.uk/uksi/2017/692/regulation/29/made" IdURI="http://www.legislation.gov.uk/id/uksi/2017/692/regulation/29" id="regulation-29">
+<Pnumber>29</Pnumber>
+<P1para>
+<P2 DocumentURI="http://www.legislation.gov.uk/uksi/2017/692/regulation/29/1/made" IdURI="http://www.legislation.gov.uk/id/uksi/2017/692/regulation/29/1" id="regulation-29-1">
+<Pnumber>1</Pnumber>
+<P2para><Text>This regulation applies in addition to regulation <InternalLink Ref="regulation-28" id="i00282" IdURI="http://www.legislation.gov.uk/id/uksi/2017/692/regulation/28" DocumentURI="http://www.legislation.gov.uk/uksi/2017/692/regulation/28/made">28</InternalLink> where a relevant person is a credit institution or a financial institution.</Text>
+</P2para>
+</P2>
+<P2 DocumentURI="http://www.legislation.gov.uk/uksi/2017/692/regulation/29/2/made" IdURI="http://www.legislation.gov.uk/id/uksi/2017/692/regulation/29/2" id="regulation-29-2">
+<Pnumber>2</Pnumber>
+<P2para>
+<Text>Paragraphs <InternalLink Ref="regulation-29-3" id="i00283" IdURI="http://www.legislation.gov.uk/id/uksi/2017/692/regulation/29/3" DocumentURI="http://www.legislation.gov.uk/uksi/2017/692/regulation/29/3/made">(3)</InternalLink> to <InternalLink Ref="regulation-29-5" id="i00284" IdURI="http://www.legislation.gov.uk/id/uksi/2017/692/regulation/29/5" DocumentURI="http://www.legislation.gov.uk/uksi/2017/692/regulation/29/5/made">(5)</InternalLink> apply if the relevant person is providing a customer with a contract of long-term insurance (“the insurance policy”).</Text>
+</P2para>
+</P2>
+<P2 DocumentURI="http://www.legislation.gov.uk/uksi/2017/692/regulation/29/3/made" IdURI="http://www.legislation.gov.uk/id/uksi/2017/692/regulation/29/3" id="regulation-29-3">
+<Pnumber>3</Pnumber>
+<P2para>
+<Text>As soon as the beneficiaries of the insurance policy are identified or designated, the relevant person must—</Text>
+<P3 DocumentURI="http://www.legislation.gov.uk/uksi/2017/692/regulation/29/3/a/made" IdURI="http://www.legislation.gov.uk/id/uksi/2017/692/regulation/29/3/a" id="regulation-29-3-a">
+<Pnumber>a</Pnumber>
+<P3para>
+<Text>if the beneficiary is a named person or legal arrangement, take the full name of the person or arrangement; or</Text>
+</P3para></P3>
+<P3 DocumentURI="http://www.legislation.gov.uk/uksi/2017/692/regulation/29/3/b/made" IdURI="http://www.legislation.gov.uk/id/uksi/2017/692/regulation/29/3/b" id="regulation-29-3-b">
+<Pnumber>b</Pnumber>
+<P3para>
+<Text>if the beneficiaries are designated by specified characteristics, as a class or in any other way, obtain sufficient information about the beneficiaries to satisfy itself that it will be able to establish the identity of the beneficiary before any payment is made under the insurance policy.</Text>
+</P3para></P3>
+</P2para>
+</P2>
+<P2 DocumentURI="http://www.legislation.gov.uk/uksi/2017/692/regulation/29/4/made" IdURI="http://www.legislation.gov.uk/id/uksi/2017/692/regulation/29/4" id="regulation-29-4">
+<Pnumber>4</Pnumber>
+<P2para>
+<Text>The relevant person must verify the identity of the beneficiaries (on the basis of documents or information in either case obtained from a reliable source which is independent of the customer and the beneficiaries, and regulation <InternalLink Ref="regulation-28-18-b" id="i00285" IdURI="http://www.legislation.gov.uk/id/uksi/2017/692/regulation/28/18/b" DocumentURI="http://www.legislation.gov.uk/uksi/2017/692/regulation/28/18/b/made">28(18)(b)</InternalLink> applies for the purpose of determining whether a source satisfies this requirement) before any payment is made under the insurance policy.</Text>
+</P2para>
+</P2>
+<P2 DocumentURI="http://www.legislation.gov.uk/uksi/2017/692/regulation/29/5/made" IdURI="http://www.legislation.gov.uk/id/uksi/2017/692/regulation/29/5" id="regulation-29-5">
+<Pnumber>5</Pnumber>
+<P2para>
+<Text>When the relevant person becomes aware that all or part of the rights under the insurance policy are being, or have been, assigned to an individual, body corporate, trust or other legal arrangement which is receiving the value or part of the value of the insurance policy for its own benefit (“the new beneficiary”), the relevant person must identify the new beneficiary as soon as possible after becoming aware of the assignment, and in any case before a payment is made under the policy.</Text>
+</P2para>
+</P2>
+<P2 DocumentURI="http://www.legislation.gov.uk/uksi/2017/692/regulation/29/6/made" IdURI="http://www.legislation.gov.uk/id/uksi/2017/692/regulation/29/6" id="regulation-29-6">
+<Pnumber>6</Pnumber>
+<P2para>
+<Text>The relevant person must not set up an anonymous account or an anonymous passbook for any new or existing customer.</Text>
+</P2para>
+</P2>
+<P2 DocumentURI="http://www.legislation.gov.uk/uksi/2017/692/regulation/29/7/made" IdURI="http://www.legislation.gov.uk/id/uksi/2017/692/regulation/29/7" id="regulation-29-7">
+<Pnumber>7</Pnumber>
+<P2para>
+<Text>The relevant person must apply customer due diligence measures to all anonymous accounts and passbooks in existence on the date on which these Regulations come into force, and in any event before such accounts or passbooks are used in any way.</Text>
+</P2para>
+</P2>
+<P2 DocumentURI="http://www.legislation.gov.uk/uksi/2017/692/regulation/29/8/made" IdURI="http://www.legislation.gov.uk/id/uksi/2017/692/regulation/29/8" id="regulation-29-8">
+<Pnumber>8</Pnumber>
+<P2para>
+<Text>A relevant person which—</Text>
+<P3 DocumentURI="http://www.legislation.gov.uk/uksi/2017/692/regulation/29/8/a/made" IdURI="http://www.legislation.gov.uk/id/uksi/2017/692/regulation/29/8/a" id="regulation-29-8-a">
+<Pnumber>a</Pnumber>
+<P3para>
+<Text>is an open-ended investment company within the meaning of regulation 2(1) of the Open-Ended Investment Companies Regulations 2001<FootnoteRef Ref="f00080"/>; and</Text>
+</P3para></P3>
+<P3 DocumentURI="http://www.legislation.gov.uk/uksi/2017/692/regulation/29/8/b/made" IdURI="http://www.legislation.gov.uk/id/uksi/2017/692/regulation/29/8/b" id="regulation-29-8-b">
+<Pnumber>b</Pnumber>
+<P3para>
+<Text>is authorised on or after the date on which these Regulations come into force,</Text>
+</P3para></P3>
+<Text>may not issue shares evidenced by a share certificate (or any other documentary evidence) indicating that the holder of the certificate or document is entitled to the shares specified in it.</Text>
+</P2para>
+</P2>
+<P2 DocumentURI="http://www.legislation.gov.uk/uksi/2017/692/regulation/29/9/made" IdURI="http://www.legislation.gov.uk/id/uksi/2017/692/regulation/29/9" id="regulation-29-9">
+<Pnumber>9</Pnumber>
+<P2para>
+<Text>Paragraph (8) does not apply to an open-ended investment company if—</Text>
+<P3 DocumentURI="http://www.legislation.gov.uk/uksi/2017/692/regulation/29/9/a/made" IdURI="http://www.legislation.gov.uk/id/uksi/2017/692/regulation/29/9/a" id="regulation-29-9-a">
+<Pnumber>a</Pnumber>
+<P3para>
+<Text>an application for an authorisation order under regulation 12 of the Open-ended Investment Companies Regulations 2001 was made in relation to that open-ended investment company before the date on which these Regulations come into force; and</Text>
+</P3para></P3>
+<P3 DocumentURI="http://www.legislation.gov.uk/uksi/2017/692/regulation/29/9/b/made" IdURI="http://www.legislation.gov.uk/id/uksi/2017/692/regulation/29/9/b" id="regulation-29-9-b">
+<Pnumber>b</Pnumber>
+<P3para>
+<Text>that application was not determined until a date on or after the date on which these Regulations come into force.</Text>
+</P3para></P3>
+</P2para>
+</P2>
+</P1para>
+</P1>
+</P1group>
+<P1group>
+<Title>Timing of verification</Title>
+<P1 DocumentURI="http://www.legislation.gov.uk/uksi/2017/692/regulation/30/made" IdURI="http://www.legislation.gov.uk/id/uksi/2017/692/regulation/30" id="regulation-30">
+<Pnumber>30</Pnumber>
+<P1para>
+<P2 DocumentURI="http://www.legislation.gov.uk/uksi/2017/692/regulation/30/1/made" IdURI="http://www.legislation.gov.uk/id/uksi/2017/692/regulation/30/1" id="regulation-30-1">
+<Pnumber>1</Pnumber>
+<P2para><Text>This regulation applies when a relevant person is required to take any measures under regulation <InternalLink Ref="regulation-27" id="i00287" IdURI="http://www.legislation.gov.uk/id/uksi/2017/692/regulation/27" DocumentURI="http://www.legislation.gov.uk/uksi/2017/692/regulation/27/made">27</InternalLink>, <InternalLink Ref="regulation-28" id="i00288" IdURI="http://www.legislation.gov.uk/id/uksi/2017/692/regulation/28" DocumentURI="http://www.legislation.gov.uk/uksi/2017/692/regulation/28/made">28</InternalLink> or <InternalLink Ref="regulation-29" id="i00289" IdURI="http://www.legislation.gov.uk/id/uksi/2017/692/regulation/29" DocumentURI="http://www.legislation.gov.uk/uksi/2017/692/regulation/29/made">29</InternalLink>.</Text>
+</P2para>
+</P2>
+<P2 DocumentURI="http://www.legislation.gov.uk/uksi/2017/692/regulation/30/2/made" IdURI="http://www.legislation.gov.uk/id/uksi/2017/692/regulation/30/2" id="regulation-30-2">
+<Pnumber>2</Pnumber>
+<P2para>
+<Text>Subject to paragraph <InternalLink Ref="regulation-30-3" id="i00290" IdURI="http://www.legislation.gov.uk/id/uksi/2017/692/regulation/30/3" DocumentURI="http://www.legislation.gov.uk/uksi/2017/692/regulation/30/3/made">(3)</InternalLink> or <InternalLink Ref="regulation-30-4" id="i00291" IdURI="http://www.legislation.gov.uk/id/uksi/2017/692/regulation/30/4" DocumentURI="http://www.legislation.gov.uk/uksi/2017/692/regulation/30/4/made">(4)</InternalLink>, a relevant person must comply with the requirement to verify the identity of the customer, any person purporting to act on behalf of the customer and any beneficial owner of the customer before the establishment of a business relationship or the carrying out of the transaction.</Text>
+</P2para>
+</P2>
+<P2 DocumentURI="http://www.legislation.gov.uk/uksi/2017/692/regulation/30/3/made" IdURI="http://www.legislation.gov.uk/id/uksi/2017/692/regulation/30/3" id="regulation-30-3">
+<Pnumber>3</Pnumber>
+<P2para>
+<Text>Provided that the verification is completed as soon as practicable after contact is first established, the verification of the customer, any person purporting to act on behalf of the customer and the customer’s beneficial owner, may be completed during the establishment of a business relationship if—</Text>
+<P3 DocumentURI="http://www.legislation.gov.uk/uksi/2017/692/regulation/30/3/a/made" IdURI="http://www.legislation.gov.uk/id/uksi/2017/692/regulation/30/3/a" id="regulation-30-3-a">
+<Pnumber>a</Pnumber>
+<P3para>
+<Text>this is necessary not to interrupt the normal conduct of business; and</Text>
+</P3para></P3>
+<P3 DocumentURI="http://www.legislation.gov.uk/uksi/2017/692/regulation/30/3/b/made" IdURI="http://www.legislation.gov.uk/id/uksi/2017/692/regulation/30/3/b" id="regulation-30-3-b">
+<Pnumber>b</Pnumber>
+<P3para>
+<Text>there is little risk of money laundering and terrorist financing.</Text>
+</P3para></P3>
+</P2para>
+</P2>
+<P2 DocumentURI="http://www.legislation.gov.uk/uksi/2017/692/regulation/30/4/made" IdURI="http://www.legislation.gov.uk/id/uksi/2017/692/regulation/30/4" id="regulation-30-4">
+<Pnumber>4</Pnumber>
+<P2para>
+<Text>The verification by a credit institution or a financial institution of the identity of a customer opening an account, any person purporting to act on behalf of the customer and any beneficial owner of the customer, may take place after the account has been opened provided that there are adequate safeguards in place to ensure that no transactions are carried out by or on behalf of the customer before verification has been completed.</Text>
+</P2para>
+</P2>
+<P2 DocumentURI="http://www.legislation.gov.uk/uksi/2017/692/regulation/30/5/made" IdURI="http://www.legislation.gov.uk/id/uksi/2017/692/regulation/30/5" id="regulation-30-5">
+<Pnumber>5</Pnumber>
+<P2para>
+<Text>For the purposes of paragraph <InternalLink Ref="regulation-30-4" id="i00292" IdURI="http://www.legislation.gov.uk/id/uksi/2017/692/regulation/30/4" DocumentURI="http://www.legislation.gov.uk/uksi/2017/692/regulation/30/4/made">(4)</InternalLink> “account” includes an account which permits transactions in transferable securities.</Text>
+</P2para>
+</P2>
+<P2 DocumentURI="http://www.legislation.gov.uk/uksi/2017/692/regulation/30/6/made" IdURI="http://www.legislation.gov.uk/id/uksi/2017/692/regulation/30/6" id="regulation-30-6">
+<Pnumber>6</Pnumber>
+<P2para>
+<Text>Paragraph <InternalLink Ref="regulation-30-7" id="i00293" IdURI="http://www.legislation.gov.uk/id/uksi/2017/692/regulation/30/7" DocumentURI="http://www.legislation.gov.uk/uksi/2017/692/regulation/30/7/made">(7)</InternalLink> applies if—</Text>
+<P3 DocumentURI="http://www.legislation.gov.uk/uksi/2017/692/regulation/30/6/a/made" IdURI="http://www.legislation.gov.uk/id/uksi/2017/692/regulation/30/6/a" id="regulation-30-6-a">
+<Pnumber>a</Pnumber>
+<P3para>
+<Text>the relevant person is required to apply customer due diligence measures in the case of a trust, a legal entity (other than a body corporate) or a legal arrangement (other than a trust); and</Text>
+</P3para></P3>
+<P3 DocumentURI="http://www.legislation.gov.uk/uksi/2017/692/regulation/30/6/b/made" IdURI="http://www.legislation.gov.uk/id/uksi/2017/692/regulation/30/6/b" id="regulation-30-6-b">
+<Pnumber>b</Pnumber>
+<P3para>
+<Text>the beneficiaries of that trust, entity or arrangement are designated as a class, or by reference to particular characteristics.</Text>
+</P3para></P3>
+</P2para>
+</P2>
+<P2 DocumentURI="http://www.legislation.gov.uk/uksi/2017/692/regulation/30/7/made" IdURI="http://www.legislation.gov.uk/id/uksi/2017/692/regulation/30/7" id="regulation-30-7">
+<Pnumber>7</Pnumber>
+<P2para>
+<Text>If this paragraph applies, the relevant person must establish and verify the identity of any beneficiary before—</Text>
+<P3 DocumentURI="http://www.legislation.gov.uk/uksi/2017/692/regulation/30/7/a/made" IdURI="http://www.legislation.gov.uk/id/uksi/2017/692/regulation/30/7/a" id="regulation-30-7-a">
+<Pnumber>a</Pnumber>
+<P3para>
+<Text>any payment is made to the beneficiary; or</Text>
+</P3para></P3>
+<P3 DocumentURI="http://www.legislation.gov.uk/uksi/2017/692/regulation/30/7/b/made" IdURI="http://www.legislation.gov.uk/id/uksi/2017/692/regulation/30/7/b" id="regulation-30-7-b">
+<Pnumber>b</Pnumber>
+<P3para>
+<Text>the beneficiary exercises its vested rights in the trust, legal entity or legal arrangement.</Text>
+</P3para></P3>
+</P2para>
+</P2>
+</P1para>
+</P1>
+</P1group>
+<P1group>
+<Title>Requirement to cease transactions etc</Title>
+<P1 DocumentURI="http://www.legislation.gov.uk/uksi/2017/692/regulation/31/made" IdURI="http://www.legislation.gov.uk/id/uksi/2017/692/regulation/31" id="regulation-31">
+<Pnumber>31</Pnumber>
+<P1para>
+<P2 DocumentURI="http://www.legislation.gov.uk/uksi/2017/692/regulation/31/1/made" IdURI="http://www.legislation.gov.uk/id/uksi/2017/692/regulation/31/1" id="regulation-31-1">
+<Pnumber>1</Pnumber>
+<P2para><Text>Where, in relation to any customer, a relevant person is unable to apply customer due diligence measures as required by regulation <InternalLink Ref="regulation-28" id="i00295" IdURI="http://www.legislation.gov.uk/id/uksi/2017/692/regulation/28" DocumentURI="http://www.legislation.gov.uk/uksi/2017/692/regulation/28/made">28</InternalLink>, that person—</Text>
+<P3 DocumentURI="http://www.legislation.gov.uk/uksi/2017/692/regulation/31/1/a/made" IdURI="http://www.legislation.gov.uk/id/uksi/2017/692/regulation/31/1/a" id="regulation-31-1-a">
+<Pnumber>a</Pnumber>
+<P3para>
+<Text>must not carry out any transaction through a bank account with the customer or on behalf of the customer;</Text>
+</P3para></P3>
+<P3 DocumentURI="http://www.legislation.gov.uk/uksi/2017/692/regulation/31/1/b/made" IdURI="http://www.legislation.gov.uk/id/uksi/2017/692/regulation/31/1/b" id="regulation-31-1-b">
+<Pnumber>b</Pnumber>
+<P3para>
+<Text>must not establish a business relationship or carry out a transaction with the customer otherwise than through a bank account;</Text>
+</P3para></P3>
+<P3 DocumentURI="http://www.legislation.gov.uk/uksi/2017/692/regulation/31/1/c/made" IdURI="http://www.legislation.gov.uk/id/uksi/2017/692/regulation/31/1/c" id="regulation-31-1-c">
+<Pnumber>c</Pnumber>
+<P3para>
+<Text>must terminate any existing business relationship with the customer;</Text>
+</P3para></P3>
+<P3 DocumentURI="http://www.legislation.gov.uk/uksi/2017/692/regulation/31/1/d/made" IdURI="http://www.legislation.gov.uk/id/uksi/2017/692/regulation/31/1/d" id="regulation-31-1-d">
+<Pnumber>d</Pnumber>
+<P3para>
+<Text>must consider whether the relevant person is required to make a disclosure (or to make further disclosure) by—</Text>
+<P4 DocumentURI="http://www.legislation.gov.uk/uksi/2017/692/regulation/31/1/d/i/made" IdURI="http://www.legislation.gov.uk/id/uksi/2017/692/regulation/31/1/d/i" id="regulation-31-1-d-i">
+<Pnumber>i</Pnumber>
+<P4para>
+<Text>Part 3 of the Terrorism Act 2000<FootnoteRef Ref="f00081"/>; or</Text>
+</P4para></P4>
+<P4 DocumentURI="http://www.legislation.gov.uk/uksi/2017/692/regulation/31/1/d/ii/made" IdURI="http://www.legislation.gov.uk/id/uksi/2017/692/regulation/31/1/d/ii" id="regulation-31-1-d-ii">
+<Pnumber>ii</Pnumber>
+<P4para>
+<Text>Part 7 of the Proceeds of Crime Act 2002<FootnoteRef Ref="f00082"/>.</Text>
+</P4para></P4>
+</P3para></P3>
+</P2para>
+</P2>
+<P2 DocumentURI="http://www.legislation.gov.uk/uksi/2017/692/regulation/31/2/made" IdURI="http://www.legislation.gov.uk/id/uksi/2017/692/regulation/31/2" id="regulation-31-2">
+<Pnumber>2</Pnumber>
+<P2para>
+<Text>Paragraph (1)(a) does not prevent money deposited in an account being repaid to the person who deposited it, provided that, in any case where a disclosure is required by the legislation referred in paragraph (1)(d), the relevant person has—</Text>
+<P3 DocumentURI="http://www.legislation.gov.uk/uksi/2017/692/regulation/31/2/a/made" IdURI="http://www.legislation.gov.uk/id/uksi/2017/692/regulation/31/2/a" id="regulation-31-2-a">
+<Pnumber>a</Pnumber>
+<P3para>
+<Text>consent (within the meaning of section 21ZA of the Terrorism Act 2000 (arrangements with prior consent))<FootnoteRef Ref="f00083"/> to the transaction, or</Text>
+</P3para></P3>
+<P3 DocumentURI="http://www.legislation.gov.uk/uksi/2017/692/regulation/31/2/b/made" IdURI="http://www.legislation.gov.uk/id/uksi/2017/692/regulation/31/2/b" id="regulation-31-2-b">
+<Pnumber>b</Pnumber>
+<P3para>
+<Text>the appropriate consent (within the meaning of section 335 of the Proceeds of Crime Act 2002 (appropriate consent)) to the transaction.</Text>
+</P3para></P3>
+</P2para>
+</P2>
+<P2 DocumentURI="http://www.legislation.gov.uk/uksi/2017/692/regulation/31/3/made" IdURI="http://www.legislation.gov.uk/id/uksi/2017/692/regulation/31/3" id="regulation-31-3">
+<Pnumber>3</Pnumber>
+<P2para>
+<Text>Paragraph <InternalLink Ref="regulation-31-1" id="i00296" IdURI="http://www.legislation.gov.uk/id/uksi/2017/692/regulation/31/1" DocumentURI="http://www.legislation.gov.uk/uksi/2017/692/regulation/31/1/made">(1)</InternalLink> does not apply where an independent legal professional or other professional adviser is in the course of ascertaining the legal position for a client or performing the task of defending or representing that client in, or concerning, legal proceedings, including giving advice on the institution or avoidance of proceedings.</Text>
+</P2para>
+</P2>
+<P2 DocumentURI="http://www.legislation.gov.uk/uksi/2017/692/regulation/31/4/made" IdURI="http://www.legislation.gov.uk/id/uksi/2017/692/regulation/31/4" id="regulation-31-4">
+<Pnumber>4</Pnumber>
+<P2para>
+<Text>In paragraph (3), “other professional adviser” means an auditor, external accountant or tax adviser who is a member of a professional body which is established for any such persons and which makes provision for—</Text>
+<P3 DocumentURI="http://www.legislation.gov.uk/uksi/2017/692/regulation/31/4/a/made" IdURI="http://www.legislation.gov.uk/id/uksi/2017/692/regulation/31/4/a" id="regulation-31-4-a">
+<Pnumber>a</Pnumber>
+<P3para>
+<Text>testing the competence of those seeking admission to membership of such a body as a condition for such admission; and</Text>
+</P3para></P3>
+<P3 DocumentURI="http://www.legislation.gov.uk/uksi/2017/692/regulation/31/4/b/made" IdURI="http://www.legislation.gov.uk/id/uksi/2017/692/regulation/31/4/b" id="regulation-31-4-b">
+<Pnumber>b</Pnumber>
+<P3para>
+<Text>imposing and maintaining professional and ethical standards for its members, as well as imposing sanctions for non-compliance with those standards.</Text>
+</P3para></P3>
+</P2para>
+</P2>
+<P2 DocumentURI="http://www.legislation.gov.uk/uksi/2017/692/regulation/31/5/made" IdURI="http://www.legislation.gov.uk/id/uksi/2017/692/regulation/31/5" id="regulation-31-5">
+<Pnumber>5</Pnumber>
+<P2para>
+<Text>Paragraph <InternalLink Ref="regulation-31-1" id="i00297" IdURI="http://www.legislation.gov.uk/id/uksi/2017/692/regulation/31/1" DocumentURI="http://www.legislation.gov.uk/uksi/2017/692/regulation/31/1/made">(1)</InternalLink>(a) to (c) does not apply where an insolvency practitioner has been appointed by the court as administrator or liquidator of a company, provided that—</Text>
+<P3 DocumentURI="http://www.legislation.gov.uk/uksi/2017/692/regulation/31/5/a/made" IdURI="http://www.legislation.gov.uk/id/uksi/2017/692/regulation/31/5/a" id="regulation-31-5-a">
+<Pnumber>a</Pnumber>
+<P3para>
+<Text>the insolvency practitioner has taken all reasonable steps to satisfy the requirements set out in regulation <InternalLink Ref="regulation-28-2" id="i00298" IdURI="http://www.legislation.gov.uk/id/uksi/2017/692/regulation/28/2" DocumentURI="http://www.legislation.gov.uk/uksi/2017/692/regulation/28/2/made">28(2)</InternalLink> and (10), and</Text>
+</P3para></P3>
+<P3 DocumentURI="http://www.legislation.gov.uk/uksi/2017/692/regulation/31/5/b/made" IdURI="http://www.legislation.gov.uk/id/uksi/2017/692/regulation/31/5/b" id="regulation-31-5-b">
+<Pnumber>b</Pnumber>
+<P3para>
+<Text>the resignation of the insolvency practitioner would be prejudicial to the interests of the creditors of the company.</Text>
+</P3para></P3>
+</P2para>
+</P2>
+</P1para>
+</P1>
+</P1group>
+<P1group>
+<Title>Exception for trustees of debt issues</Title>
+<P1 DocumentURI="http://www.legislation.gov.uk/uksi/2017/692/regulation/32/made" IdURI="http://www.legislation.gov.uk/id/uksi/2017/692/regulation/32" id="regulation-32">
+<Pnumber>32</Pnumber>
+<P1para>
+<P2 DocumentURI="http://www.legislation.gov.uk/uksi/2017/692/regulation/32/1/made" IdURI="http://www.legislation.gov.uk/id/uksi/2017/692/regulation/32/1" id="regulation-32-1">
+<Pnumber>1</Pnumber>
+<P2para><Text>A relevant person—</Text>
+<P3 DocumentURI="http://www.legislation.gov.uk/uksi/2017/692/regulation/32/1/a/made" IdURI="http://www.legislation.gov.uk/id/uksi/2017/692/regulation/32/1/a" id="regulation-32-1-a">
+<Pnumber>a</Pnumber>
+<P3para>
+<Text>who is appointed by the issuer of instruments or securities specified in paragraph <InternalLink Ref="regulation-32-2" id="i00300" IdURI="http://www.legislation.gov.uk/id/uksi/2017/692/regulation/32/2" DocumentURI="http://www.legislation.gov.uk/uksi/2017/692/regulation/32/2/made">(2)</InternalLink> as trustee of an issue of such instruments or securities; or</Text>
+</P3para></P3>
+<P3 DocumentURI="http://www.legislation.gov.uk/uksi/2017/692/regulation/32/1/b/made" IdURI="http://www.legislation.gov.uk/id/uksi/2017/692/regulation/32/1/b" id="regulation-32-1-b">
+<Pnumber>b</Pnumber>
+<P3para>
+<Text>whose customer is a trustee of an issue of such instruments or securities,</Text>
+</P3para></P3>
+<Text>is not required to apply the customer due diligence measure referred to in regulation <InternalLink Ref="regulation-28-3" id="i00301" IdURI="http://www.legislation.gov.uk/id/uksi/2017/692/regulation/28/3" DocumentURI="http://www.legislation.gov.uk/uksi/2017/692/regulation/28/3/made">28(3)</InternalLink> and (4) in respect of the holders of such instruments or securities.</Text>
+</P2para>
+</P2>
+<P2 DocumentURI="http://www.legislation.gov.uk/uksi/2017/692/regulation/32/2/made" IdURI="http://www.legislation.gov.uk/id/uksi/2017/692/regulation/32/2" id="regulation-32-2">
+<Pnumber>2</Pnumber>
+<P2para>
+<Text>The specified instruments and securities are—</Text>
+<P3 DocumentURI="http://www.legislation.gov.uk/uksi/2017/692/regulation/32/2/a/made" IdURI="http://www.legislation.gov.uk/id/uksi/2017/692/regulation/32/2/a" id="regulation-32-2-a">
+<Pnumber>a</Pnumber>
+<P3para>
+<Text>instruments which fall within article 77 or 77A of the Financial Services and Markets Act 2000 (Regulated Activities) Order 2001<FootnoteRef Ref="f00084"/>; and</Text>
+</P3para></P3>
+<P3 DocumentURI="http://www.legislation.gov.uk/uksi/2017/692/regulation/32/2/b/made" IdURI="http://www.legislation.gov.uk/id/uksi/2017/692/regulation/32/2/b" id="regulation-32-2-b">
+<Pnumber>b</Pnumber>
+<P3para>
+<Text>securities which fall within article 78 of that Order<FootnoteRef Ref="f00085"/>.</Text>
+</P3para></P3>
+</P2para>
+</P2>
+</P1para>
+</P1>
+</P1group>
+</Chapter></Part></Body></Secondary><Footnotes><Footnote id="f00071">
+<FootnoteText>
+<Para><Text><Citation URI="http://www.legislation.gov.uk/id/ukpga/2005/19" id="c00187" Class="UnitedKingdomPublicGeneralAct" Year="2005" Number="0019">2005 c.19</Citation>.</Text></Para>
+</FootnoteText>
+</Footnote><Footnote id="f00072">
+<FootnoteText>
+<Para><Text><Citation URI="http://www.legislation.gov.uk/id/ukpga/2006/46" id="c00188" Class="UnitedKingdomPublicGeneralAct" Year="2006" Number="0046">2006 c.46</Citation>. Section 790M was inserted, with the rest of Part 21A, by paragraph 1 of Schedule 3 to the Small Business, Enterprise and Employment Act <Citation URI="http://www.legislation.gov.uk/id/ukpga/2015/26" id="c00189" Class="UnitedKingdomPublicGeneralAct" Year="2015" Number="0026">2015 (c.26)</Citation>.</Text></Para>
+</FootnoteText>
+</Footnote><Footnote id="f00073">
+<FootnoteText>
+<Para><Text><Citation URI="http://www.legislation.gov.uk/id/uksi/2009/1804" id="c00190" Class="UnitedKingdomStatutoryInstrument" Year="2009" Number="1804">S.I. 2009/1804</Citation>. Regulation 31E was inserted by <Citation URI="http://www.legislation.gov.uk/id/uksi/2016/340" id="c00191" Class="UnitedKingdomStatutoryInstrument" Year="2016" Number="0340">S.I. 2016/340</Citation>.</Text></Para>
+</FootnoteText>
+</Footnote><Footnote id="f00074">
+<FootnoteText>
+<Para><Text><Citation URI="http://www.legislation.gov.uk/id/uksi/2016/375" id="c00192" Class="UnitedKingdomStatutoryInstrument" Year="2016" Number="0375">S.I. 2016/375</Citation>.</Text></Para>
+</FootnoteText>
+</Footnote><Footnote id="f00075">
+<FootnoteText>
+<Para><Text><Citation URI="http://www.legislation.gov.uk/id/uksi/2017/694" id="c00193" Class="UnitedKingdomStatutoryInstrument" Year="2017" Number="0694">S.I. 2017/694</Citation>.</Text></Para>
+</FootnoteText>
+</Footnote><Footnote id="f00076">
+<FootnoteText>
+<Para><Text><Citation URI="http://www.legislation.gov.uk/id/ukpga/2000/11" id="c00194" Class="UnitedKingdomPublicGeneralAct" Year="2000" Number="0011">2000 c.11</Citation>.</Text></Para>
+</FootnoteText>
+</Footnote><Footnote id="f00077">
+<FootnoteText>
+<Para><Text><Citation URI="http://www.legislation.gov.uk/id/ukpga/2002/29" id="c00195" Class="UnitedKingdomPublicGeneralAct" Year="2002" Number="0029">2002 c.29</Citation>.</Text></Para>
+</FootnoteText>
+</Footnote><Footnote id="f00078">
+<FootnoteText>
+<Para><Text>Section 21D was inserted by <Citation URI="http://www.legislation.gov.uk/id/uksi/2007/3398" id="c00196" Class="UnitedKingdomStatutoryInstrument" Year="2007" Number="3398">S.I. 2007/3398</Citation>.</Text></Para>
+</FootnoteText>
+</Footnote><Footnote id="f00079">
+<FootnoteText>
+<Para><Text>Section 333A was inserted by <Citation URI="http://www.legislation.gov.uk/id/uksi/2007/3398" id="c00197" Class="UnitedKingdomStatutoryInstrument" Year="2007" Number="3398">S.I. 2007/3398</Citation>.</Text></Para>
+</FootnoteText>
+</Footnote><Footnote id="f00080">
+<FootnoteText>
+<Para><Text><Citation URI="http://www.legislation.gov.uk/id/uksi/2001/1228" id="c00198" Class="UnitedKingdomStatutoryInstrument" Year="2001" Number="1228">S.I. 2001/1228</Citation>.</Text></Para>
+</FootnoteText>
+</Footnote><Footnote id="f00081">
+<FootnoteText>
+<Para><Text><Citation URI="http://www.legislation.gov.uk/id/ukpga/2000/11" id="c00199" Class="UnitedKingdomPublicGeneralAct" Year="2000" Number="0011">2000 c.11</Citation>.</Text></Para>
+</FootnoteText>
+</Footnote><Footnote id="f00082">
+<FootnoteText>
+<Para><Text><Citation URI="http://www.legislation.gov.uk/id/ukpga/2002/29" id="c00200" Class="UnitedKingdomPublicGeneralAct" Year="2002" Number="0029">2002 c. 29</Citation>.</Text></Para>
+</FootnoteText>
+</Footnote><Footnote id="f00083">
+<FootnoteText>
+<Para><Text>Section 21ZA was inserted by <Citation URI="http://www.legislation.gov.uk/id/uksi/2007/3398" id="c00201" Class="UnitedKingdomStatutoryInstrument" Year="2007" Number="3398">S.I. 2007/3398</Citation>.</Text></Para>
+</FootnoteText>
+</Footnote><Footnote id="f00084">
+<FootnoteText>
+<Para><Text><Citation URI="http://www.legislation.gov.uk/id/uksi/2001/544" id="c00202" Class="UnitedKingdomStatutoryInstrument" Year="2001" Number="0544">S.I. 2001/544</Citation>. Article 77 was amended by <Citation URI="http://www.legislation.gov.uk/id/uksi/2010/86" id="c00203" Class="UnitedKingdomStatutoryInstrument" Year="2010" Number="0086">S.I. 2010/86</Citation>, <Citation URI="http://www.legislation.gov.uk/id/uksi/2011/133" id="c00204" Class="UnitedKingdomStatutoryInstrument" Year="2011" Number="0133">2011/133</Citation>. Article 77A was inserted by <Citation URI="http://www.legislation.gov.uk/id/uksi/2010/86" id="c00205" Class="UnitedKingdomStatutoryInstrument" Year="2010" Number="0086">S.I. 2010/86</Citation> and amended by <Citation URI="http://www.legislation.gov.uk/id/uksi/2011/133" id="c00206" Class="UnitedKingdomStatutoryInstrument" Year="2011" Number="0133">S.I. 2011/133</Citation>.</Text></Para>
+</FootnoteText>
+</Footnote><Footnote id="f00085">
+<FootnoteText>
+<Para><Text>Article 78 was amended by <Citation URI="http://www.legislation.gov.uk/id/uksi/2010/86" id="c00207" Class="UnitedKingdomStatutoryInstrument" Year="2010" Number="0086">S.I. 2010/86</Citation>.</Text></Para>
+</FootnoteText>
+</Footnote></Footnotes></Legislation>
