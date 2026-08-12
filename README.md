@@ -171,13 +171,15 @@ pip install google-genai python-dotenv pandas numpy matplotlib streamlit
 (Google account, no credit card, ~2 minutes).
 
 **4. Set up your `.env` file** - in the project root (not inside `src/`),
-create a file named exactly `.env` containing:
+copy the example file and fill in your own key:
 
-```
-GEMINI_API_KEY=your-key-here
+```bash
+cp .env.example .env
 ```
 
-This file is gitignored - it stays on your machine and is never committed.
+Then open `.env` and replace `your-key-here` with the key from step 3. `.env`
+is gitignored - it stays on your machine and is never committed; only
+`.env.example` (with a placeholder, not a real key) is checked in.
 
 **5. Run the scripts in order**, from inside `src/`:
 
@@ -200,6 +202,7 @@ other script (`rag.py`, `evaluate.py`, `app.py`) just reads them.
 ```
 README.md
 .env                                 (gitignored - you create this yourself)
+.env.example                         (checked in - shows the required variable name)
 data/
   raw/                                (180KB - small enough to commit, unlike a raw dataset)
     mlr2017_part2_chapter2.xml
