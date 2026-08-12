@@ -2,16 +2,11 @@
 A local UI on top of rag.py - not deployed anywhere, just a nicer way to run
 and demo the system than the command line. Run with:
     streamlit run app.py
-
-Shows the estimated cost of each query at paid-tier pricing (see
-PRICE_PER_1M_TOKENS in rag.py) - this project runs on the free tier, so the
-real cost is $0, but showing what a business actually paying for the API
-would spend per query is the more useful number to understand.
 """
 
 import streamlit as st
 
-from rag import GENERATION_MODEL, EMBEDDING_MODEL, PRICE_PER_1M_TOKENS, RegulationRAG
+from rag import GENERATION_MODEL, EMBEDDING_MODEL, RegulationRAG
 
 EXAMPLE_QUESTIONS = [
     "What risk factors must a relevant person take into account when carrying out a risk assessment?",
@@ -24,42 +19,74 @@ TEAL = "#087c7f"
 TEAL_DARK = "#05363d"
 CORAL = "#ff6f61"
 LEMON = "#f4c95d"
+PAPER = "#f8fbf9"
+INK = "#102428"
+MUTED = "#5a6c70"
 
 st.set_page_config(page_title="Banking Regulation Q&A", page_icon="\U0001F4D8", layout="wide")
 
+# Same typeface as the rest of the portfolio (sarayurkotha.github.io) - Inter,
+# via Google Fonts - so this demo reads as part of the same body of work
+# rather than a one-off tool with a different visual identity.
 st.markdown(
-    f"""
-    <style>
-    .stApp {{ background-color: #f8fbf9; }}
-    .block-container {{ padding-top: 1.5rem; max-width: 1200px; }}
+    f"""<style>
+    @import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap');
+
+    html, body, [class*="css"] {{ font-family: 'Inter', system-ui, sans-serif; }}
+    .stApp {{ background-color: {PAPER}; }}
+    .block-container {{ padding-top: 1.5rem; max-width: 1220px; }}
+
+    h1, h2, h3, h4 {{ font-family: 'Inter', system-ui, sans-serif; letter-spacing: -0.01em; }}
 
     .hero {{
         background: linear-gradient(120deg, {TEAL_DARK} 0%, {TEAL} 100%);
-        color: white; border-radius: 12px; padding: 28px 32px; margin-bottom: 24px;
+        color: white; border-radius: 14px; padding: 32px 36px; margin-bottom: 26px;
+        box-shadow: 0 20px 50px rgba(5, 54, 61, 0.25);
     }}
-    .hero h1 {{ margin: 0 0 6px 0; font-size: 2.1rem; font-weight: 800; }}
-    .hero p {{ margin: 0; opacity: 0.9; font-size: 1.02rem; }}
+    .hero h1 {{ margin: 0 0 8px 0 !important; font-size: 2.2rem !important; font-weight: 800 !important; color: white !important; }}
+    .hero p {{ margin: 0 !important; opacity: 0.92; font-size: 1.04rem !important; color: white !important; max-width: 780px; }}
 
     .panel {{
-        background: white; border: 1px solid rgba(5,54,61,0.08); border-radius: 10px;
-        padding: 18px 20px; margin-bottom: 14px;
+        background: white; border: 1px solid rgba(5,54,61,0.08); border-radius: 12px;
+        padding: 20px 22px; margin-bottom: 16px; box-shadow: 0 10px 30px rgba(5,54,61,0.06);
     }}
-    .panel h4 {{ margin-top: 0; color: {TEAL_DARK}; }}
+    .panel h4 {{ margin-top: 0; margin-bottom: 12px; color: {TEAL_DARK}; font-size: 1.05rem; }}
+    .panel p {{ color: {MUTED}; font-size: 0.92rem; line-height: 1.55; }}
+    .panel code {{ background: rgba(8,124,127,0.08); color: {TEAL_DARK}; padding: 1px 6px; border-radius: 5px; font-size: 0.85em; }}
+
     .tag {{
         display: inline-block; background: rgba(8,124,127,0.1); color: {TEAL};
-        padding: 3px 10px; border-radius: 999px; font-size: 0.75rem; font-weight: 700;
-        margin: 2px 4px 2px 0;
+        padding: 4px 12px; border-radius: 999px; font-size: 0.74rem; font-weight: 700;
+        text-transform: uppercase; letter-spacing: 0.02em; margin: 3px 5px 0 0;
     }}
 
-    .cost-row {{
-        display: flex; justify-content: space-between; align-items: center;
-        background-color: {TEAL_DARK}; color: white; border-radius: 8px;
-        padding: 10px 18px; margin-top: 14px; font-size: 0.85rem;
-        white-space: nowrap; overflow-x: auto; gap: 16px;
+    section[data-testid="stTextInput"] input {{
+        border-radius: 10px !important; border: 1.5px solid rgba(5,54,61,0.15) !important;
+        padding: 12px 14px !important; font-size: 0.98rem !important;
     }}
-    .cost-row .label {{ flex-shrink: 0; }}
-    .cost-row .amount {{ font-size: 1.15rem; font-weight: 800; color: {LEMON}; flex-shrink: 0; }}
-    .cost-row .breakdown {{ opacity: 0.75; font-size: 0.78rem; }}
+    section[data-testid="stTextInput"] input:focus {{
+        border-color: {TEAL} !important; box-shadow: 0 0 0 3px rgba(8,124,127,0.15) !important;
+    }}
+
+    div[data-testid="stButton"] button {{
+        border-radius: 10px !important; border: 1.5px solid rgba(5,54,61,0.15) !important;
+        background: white !important; color: {INK} !important; font-weight: 600 !important;
+        transition: all 0.15s ease; padding: 10px 14px !important;
+    }}
+    div[data-testid="stButton"] button:hover {{
+        border-color: {TEAL} !important; color: {TEAL_DARK} !important;
+        background: rgba(8,124,127,0.06) !important;
+    }}
+
+    .stAlert {{ border-radius: 10px !important; font-size: 0.98rem !important; }}
+
+    div[data-testid="stMetric"] {{
+        background: rgba(8,124,127,0.06); border-radius: 10px; padding: 10px 14px;
+    }}
+    div[data-testid="stMetricLabel"] {{ color: {MUTED} !important; }}
+    div[data-testid="stMetricValue"] {{ color: {TEAL_DARK} !important; }}
+
+    details {{ border-radius: 10px !important; border: 1px solid rgba(5,54,61,0.1) !important; }}
     </style>
     """,
     unsafe_allow_html=True,
@@ -71,8 +98,7 @@ def load_rag() -> RegulationRAG:
     return RegulationRAG()
 
 
-if "total_cost" not in st.session_state:
-    st.session_state.total_cost = 0.0
+if "query_count" not in st.session_state:
     st.session_state.query_count = 0
 
 rag = load_rag()
@@ -91,8 +117,8 @@ st.markdown(
 
 left_col, main_col = st.columns([1, 2.4], gap="large")
 
-# --- Run the query (if any) BEFORE the left panel draws, so its session ---
-# --- stats reflect this run, not the previous one. ------------------------
+# Run the query (if any) BEFORE the left panel draws, so its session stats
+# reflect this run, not the previous one.
 with main_col:
     st.write("**Try an example:**")
     example_cols = st.columns(2)
@@ -111,10 +137,9 @@ with main_col:
 result = None
 if question:
     with st.spinner("Retrieving relevant regulations and generating a grounded answer..."):
-        answer_text, retrieved, cost = rag.answer(question)
-    st.session_state.total_cost += cost.total_cost_usd
+        answer_text, retrieved = rag.answer(question)
     st.session_state.query_count += 1
-    result = (answer_text, retrieved, cost)
+    result = (answer_text, retrieved)
 
 with left_col:
     st.markdown(
@@ -132,25 +157,7 @@ with left_col:
         """,
         unsafe_allow_html=True,
     )
-    st.markdown(
-        f"""
-        <div class="panel">
-          <h4>Pricing (paid tier)</h4>
-          <p style="font-size:0.85rem; color:#5a6c70;">This demo runs on the
-          free tier - actual cost is $0. Prices below are what a business
-          paying for the API would be charged.</p>
-          <p style="font-size:0.85rem;">
-            Embedding: ${PRICE_PER_1M_TOKENS[EMBEDDING_MODEL]['input']:.2f} / 1M tokens<br>
-            Generation input: ${PRICE_PER_1M_TOKENS[GENERATION_MODEL]['input']:.2f} / 1M tokens<br>
-            Generation output: ${PRICE_PER_1M_TOKENS[GENERATION_MODEL]['output']:.2f} / 1M tokens
-          </p>
-        </div>
-        """,
-        unsafe_allow_html=True,
-    )
-    session_cols = st.columns(2)
-    session_cols[0].metric("Queries", st.session_state.query_count)
-    session_cols[1].metric("Session cost", f"${st.session_state.total_cost:.5f}")
+    st.metric("Queries this session", st.session_state.query_count)
 
 with main_col:
     # Prompt and Answer windows are always visible, not just after a question
@@ -158,24 +165,11 @@ with main_col:
     # jumps around and it's always clear where the response will appear.
     st.markdown("### Answer")
     if result:
-        answer_text, retrieved, cost = result
+        answer_text, retrieved = result
         if "don't cover this" in answer_text.lower():
             st.warning(answer_text)
         else:
             st.success(answer_text)
-
-        st.markdown(
-            f"""
-            <div class="cost-row">
-              <span class="label">Est. cost (paid tier)</span>
-              <span class="amount">${cost.total_cost_usd:.6f}</span>
-              <span class="breakdown">embed ${cost.embedding_cost_usd:.6f} + gen ${cost.generation_cost_usd:.6f}
-              &middot; {cost.embedding_tokens}+{cost.generation_input_tokens}+{cost.generation_output_tokens} tokens
-              &middot; this demo runs free</span>
-            </div>
-            """,
-            unsafe_allow_html=True,
-        )
     else:
         st.info(
             "Type a question above, or click an example. The answer will use "
@@ -183,21 +177,11 @@ with main_col:
             "regulation cited - or it'll tell you plainly if the answer "
             "isn't covered, instead of guessing."
         )
-        st.markdown(
-            """
-            <div class="cost-row">
-              <span class="label">Est. cost (paid tier)</span>
-              <span class="amount">$0.000000</span>
-              <span class="breakdown">waiting for a question&hellip;</span>
-            </div>
-            """,
-            unsafe_allow_html=True,
-        )
 
     st.markdown("### Retrieved chunks")
     st.caption("What the model was allowed to use - nothing else.")
     if result:
-        _, retrieved, _ = result
+        _, retrieved = result
         for row in retrieved.itertuples():
             with st.expander(f"{row.citation}  (similarity {row.similarity:.3f})"):
                 st.text(row.text)

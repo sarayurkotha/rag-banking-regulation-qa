@@ -36,20 +36,13 @@ are always visible, even before you've asked anything, so the layout stays
 stable and it's always obvious where the response will show up. Ask
 something the regulations actually cover, and it answers with a citation:
 
-![The app answering a question with a citation and cost breakdown](outputs/screenshots/app_answered_question.png)
+![The app answering a question with a citation](outputs/screenshots/app_answered_question.png)
 
 Ask something they don't cover - here, UK insider trading sentencing, which
 has nothing to do with money laundering regulations - and it refuses instead
 of guessing:
 
 ![The app correctly refusing an out-of-scope question](outputs/screenshots/app_refusal.png)
-
-Each answer shows an estimated cost at Gemini's paid-tier pricing ($0.30/1M
-input tokens, $2.50/1M output tokens for generation; $0.15/1M for
-embeddings) - this project runs entirely on the free tier, so the real cost
-is $0, but seeing what a business actually paying for the API would spend
-per query (a fraction of a cent, here) is the more useful number to
-understand than an abstract "it's free."
 
 ## The corpus
 

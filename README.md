@@ -73,10 +73,8 @@ same question every time, not vary by luck. See `src/rag.py`.
 
 `src/app.py` is a small local UI (Streamlit) on top of `rag.py` - not
 deployed anywhere, just a nicer way to run the system than the command line.
-It also shows the estimated cost of each query at Gemini's paid-tier
-pricing: this project runs on the free tier so the real cost is $0, but
-seeing what a business actually paying for the API would spend per query
-(a fraction of a cent) is the more useful number.
+Same typeface (Inter) and colour palette as the rest of the portfolio, so it
+reads as part of the same body of work rather than a one-off tool.
 
 ```bash
 cd src
@@ -89,10 +87,9 @@ the response will appear:
 
 ![Empty state - prompt and answer windows always visible](outputs/screenshots/app_empty_state.png)
 
-Ask something the regulations cover, and it answers with a citation and the
-estimated cost, shown in a single row so the answer text gets the space:
+Ask something the regulations cover, and it answers with a citation:
 
-![The app answering a question with a citation and cost breakdown](outputs/screenshots/app_answered_question.png)
+![The app answering a question with a citation](outputs/screenshots/app_answered_question.png)
 
 Ask something out of scope, and it refuses instead of guessing:
 
