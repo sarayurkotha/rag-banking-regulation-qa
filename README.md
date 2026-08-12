@@ -69,6 +69,35 @@ unnecessary refusal on the next, purely from sampling variance at default
 temperature - a regulatory Q&A tool needs to give the same answer to the
 same question every time, not vary by luck. See `src/rag.py`.
 
+## Try it yourself
+
+`src/app.py` is a small local UI (Streamlit) on top of `rag.py` - not
+deployed anywhere, just a nicer way to run the system than the command line.
+It also shows the estimated cost of each query at Gemini's paid-tier
+pricing: this project runs on the free tier so the real cost is $0, but
+seeing what a business actually paying for the API would spend per query
+(a fraction of a cent) is the more useful number.
+
+```bash
+cd src
+streamlit run app.py
+```
+
+The prompt and answer areas are always visible, even before you've asked
+anything - so the layout never jumps around, and it's always clear where
+the response will appear:
+
+![Empty state - prompt and answer windows always visible](outputs/screenshots/app_empty_state.png)
+
+Ask something the regulations cover, and it answers with a citation and the
+estimated cost, shown in a single row so the answer text gets the space:
+
+![The app answering a question with a citation and cost breakdown](outputs/screenshots/app_answered_question.png)
+
+Ask something out of scope, and it refuses instead of guessing:
+
+![The app correctly refusing an out-of-scope question](outputs/screenshots/app_refusal.png)
+
 ## Evaluation
 
 `data/eval_questions.csv` has 14 real test questions: 10 answerable from the
@@ -125,17 +154,49 @@ directly.
 
 ## Reproducing this project
 
+**1. Clone the repo**
+
 ```bash
-pip install google-genai python-dotenv pandas numpy matplotlib
-# 1. Get a free API key at https://aistudio.google.com (no credit card)
-# 2. Create a .env file in the project root: GEMINI_API_KEY=your-key-here
+git clone https://github.com/sarayurkotha/rag-banking-regulation-qa.git
+cd rag-banking-regulation-qa
+```
+
+**2. Install the dependencies** (a virtual environment is optional but keeps
+this separate from other Python projects on your machine)
+
+```bash
+python -m venv venv
+venv\Scripts\activate        # Windows - on macOS/Linux use: source venv/bin/activate
+pip install google-genai python-dotenv pandas numpy matplotlib streamlit
+```
+
+**3. Get a free API key** at [aistudio.google.com](https://aistudio.google.com)
+(Google account, no credit card, ~2 minutes).
+
+**4. Set up your `.env` file** - in the project root (not inside `src/`),
+create a file named exactly `.env` containing:
+
+```
+GEMINI_API_KEY=your-key-here
+```
+
+This file is gitignored - it stays on your machine and is never committed.
+
+**5. Run the scripts in order**, from inside `src/`:
+
+```bash
 cd src
-python prepare_data.py             # -> data/source_regulations.txt (from data/raw/ XML, no API calls)
-python build_index.py              # -> data/chunks.csv + embeddings.npy (~119 embedding calls)
+python prepare_data.py             # -> data/source_regulations.txt (parses data/raw/ XML, no API calls)
+python build_index.py              # -> data/chunks.csv + embeddings.npy (~119 embedding calls, ~1 min)
 python rag.py "your question"      # -> ask a single question from the command line
 python evaluate.py                 # -> results/eval_summary.csv + outputs/*.png (~42 calls, ~4 min)
 python build_explainer_diagram.py  # -> outputs/rag_pipeline_diagram.png (no API calls)
+streamlit run app.py               # -> opens the local UI at http://localhost:8501
 ```
+
+`prepare_data.py` and `build_index.py` only need to be run once - after
+that, `data/chunks.csv` and `data/embeddings.npy` already exist and every
+other script (`rag.py`, `evaluate.py`, `app.py`) just reads them.
 
 ## Repository structure
 
@@ -157,12 +218,17 @@ src/
   rag.py
   evaluate.py
   build_explainer_diagram.py
+  app.py
 results/
   eval_results.csv
   eval_summary.csv
 outputs/
   rag_pipeline_diagram.png
   retrieval_vs_answer_accuracy.png
+  screenshots/
+    app_empty_state.png
+    app_answered_question.png
+    app_refusal.png
 notebooks/
   rag_demo.ipynb
 ```

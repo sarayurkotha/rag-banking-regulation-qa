@@ -67,7 +67,7 @@ def run_evaluation(rag: RegulationRAG, questions: pd.DataFrame, out_path: Path) 
         expected_reg = str(int(q.expected_regulation)) if in_scope else None
 
         for run_index in range(N_RUNS):
-            answer_text, retrieved = _answer_with_retry(rag, q.question, k=5)
+            answer_text, retrieved, _cost = _answer_with_retry(rag, q.question, k=5)
             retrieved_regs = set(retrieved["regulation_number"].astype(str))
 
             if in_scope:

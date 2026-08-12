@@ -10,6 +10,7 @@ completely transparent: embed the question, compare it against every chunk
 embedding, return the closest ones.
 """
 
+from dataclasses import dataclass
 from pathlib import Path
 
 import numpy as np
@@ -22,6 +23,15 @@ load_dotenv()
 EMBEDDING_MODEL = "gemini-embedding-001"
 GENERATION_MODEL = "gemini-3.5-flash-lite"
 DATA_DIR = Path(__file__).resolve().parent.parent / "data"
+
+# Official paid-tier pricing, per 1M tokens, checked against
+# https://ai.google.dev/gemini-api/docs/pricing (August 2026). This project
+# runs on the free tier - these prices are shown for reference only, so you
+# can see what a query would cost a business actually paying for the API.
+PRICE_PER_1M_TOKENS = {
+    "gemini-embedding-001": {"input": 0.15, "output": 0.0},
+    "gemini-3.5-flash-lite": {"input": 0.30, "output": 2.50},
+}
 
 SYSTEM_INSTRUCTION = """\
 You answer questions about UK money laundering regulations using ONLY the
@@ -38,6 +48,29 @@ Rules:
 """
 
 
+@dataclass
+class CostBreakdown:
+    embedding_tokens: int
+    generation_input_tokens: int
+    generation_output_tokens: int
+
+    @property
+    def embedding_cost_usd(self) -> float:
+        return self.embedding_tokens / 1_000_000 * PRICE_PER_1M_TOKENS[EMBEDDING_MODEL]["input"]
+
+    @property
+    def generation_cost_usd(self) -> float:
+        prices = PRICE_PER_1M_TOKENS[GENERATION_MODEL]
+        return (
+            self.generation_input_tokens / 1_000_000 * prices["input"]
+            + self.generation_output_tokens / 1_000_000 * prices["output"]
+        )
+
+    @property
+    def total_cost_usd(self) -> float:
+        return self.embedding_cost_usd + self.generation_cost_usd
+
+
 def _cosine_similarity(query_vec: np.ndarray, chunk_vecs: np.ndarray) -> np.ndarray:
     query_norm = query_vec / np.linalg.norm(query_vec)
     chunk_norms = chunk_vecs / np.linalg.norm(chunk_vecs, axis=1, keepdims=True)
@@ -50,20 +83,25 @@ class RegulationRAG:
         self.chunks = pd.read_csv(DATA_DIR / "chunks.csv")
         self.embeddings = np.load(DATA_DIR / "embeddings.npy")
 
-    def embed_query(self, question: str) -> np.ndarray:
+    def embed_query(self, question: str) -> tuple[np.ndarray, int]:
         response = self.client.models.embed_content(model=EMBEDDING_MODEL, contents=question)
-        return np.array(response.embeddings[0].values, dtype=np.float32)
+        vec = np.array(response.embeddings[0].values, dtype=np.float32)
+        # The embeddings endpoint doesn't return usage_metadata the way
+        # generate_content does - approximate at ~4 chars/token, which is
+        # accurate enough for a cost estimate rather than a bill.
+        token_estimate = max(1, len(question) // 4)
+        return vec, token_estimate
 
-    def retrieve(self, question: str, k: int = 5) -> pd.DataFrame:
-        query_vec = self.embed_query(question)
+    def retrieve(self, question: str, k: int = 5) -> tuple[pd.DataFrame, int]:
+        query_vec, embed_tokens = self.embed_query(question)
         scores = _cosine_similarity(query_vec, self.embeddings)
         top_idx = np.argsort(scores)[::-1][:k]
         results = self.chunks.iloc[top_idx].copy()
         results["similarity"] = scores[top_idx]
-        return results.reset_index(drop=True)
+        return results.reset_index(drop=True), embed_tokens
 
-    def answer(self, question: str, k: int = 5) -> tuple[str, pd.DataFrame]:
-        retrieved = self.retrieve(question, k=k)
+    def answer(self, question: str, k: int = 5) -> tuple[str, pd.DataFrame, CostBreakdown]:
+        retrieved, embed_tokens = self.retrieve(question, k=k)
         context = "\n\n".join(
             f"[{row.citation}]\n{row.text}" for row in retrieved.itertuples()
         )
@@ -78,7 +116,13 @@ class RegulationRAG:
                 system_instruction=SYSTEM_INSTRUCTION, temperature=0.1
             ),
         )
-        return response.text or "", retrieved
+        usage = response.usage_metadata
+        cost = CostBreakdown(
+            embedding_tokens=embed_tokens,
+            generation_input_tokens=usage.prompt_token_count or 0,
+            generation_output_tokens=usage.candidates_token_count or 0,
+        )
+        return response.text or "", retrieved, cost
 
 
 if __name__ == "__main__":
@@ -86,9 +130,11 @@ if __name__ == "__main__":
 
     rag = RegulationRAG()
     question = " ".join(sys.argv[1:]) or "What must a firm do before appointing a money service business agent?"
-    answer_text, sources = rag.answer(question)
+    answer_text, sources, cost = rag.answer(question)
     print(f"Q: {question}\n")
     print(f"A: {answer_text}\n")
     print("Retrieved:")
     for row in sources.itertuples():
         print(f"  {row.citation}  (similarity {row.similarity:.3f})")
+    print(f"\nEstimated cost at paid-tier pricing: ${cost.total_cost_usd:.6f} "
+          f"(embedding ${cost.embedding_cost_usd:.6f} + generation ${cost.generation_cost_usd:.6f})")
