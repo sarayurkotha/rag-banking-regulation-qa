@@ -177,7 +177,12 @@ with main_col:
             unsafe_allow_html=True,
         )
     else:
-        st.info("Ask a question above (or click an example) to see a grounded, cited answer here.")
+        st.info(
+            "Type a question above, or click an example. The answer will use "
+            "only the actual regulation text shown below, with the exact "
+            "regulation cited - or it'll tell you plainly if the answer "
+            "isn't covered, instead of guessing."
+        )
         st.markdown(
             """
             <div class="cost-row">
